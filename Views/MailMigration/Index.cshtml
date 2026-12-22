@@ -1,0 +1,789 @@
+@model SuperMailServers.Mvc.Models.MailMigrationViewModel
+@{
+    ViewData["Title"] = "Mail Server & ESP Migration Services | SuperMailServers.com";
+    ViewData["Description"] = "Move from shared SaaS ESPs or legacy SMTP servers to dedicated SuperMailServers infrastructure with list hygiene, DNS alignment, and a guided 30-day IP warm-up.";
+}
+
+<!-- 1. HERO SECTION (2-Column Split + Hero Visual & Bottom 3-Step Stepper) -->
+<section class="sms-hero" id="migration-hero">
+    <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-lg-6">
+                <span class="sms-tag">
+                    <i class="bi bi-arrow-left-right"></i> SMTP &amp; Campaign Migration
+                </span>
+                <h1 class="sms-hero-title">Move Your Mail Server &amp; Campaigns. Protect Your Sender Reputation.</h1>
+                <p class="sms-hero-desc">
+                    Transitioning off expensive per-subscriber SaaS ESPs or legacy SMTP relays requires careful planning. SuperMailServers helps you migrate opt-in lists, global suppression records, templates, and sending domains onto dedicated SMTP infrastructure with a staged IP warm-up.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3">
+                    <a class="btn btn-sms-primary" href="#migration-form">
+                        Request a Migration Quote <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="sms-hero-trust">
+                    <span><i class="bi bi-check-circle-fill me-1"></i> ESP &amp; MTA migration planning</span>
+                    <span><i class="bi bi-check-circle-fill me-1"></i> Suppression &amp; bounce list preservation</span>
+                    <span><i class="bi bi-check-circle-fill me-1"></i> Guided 30-day IP warm-up &amp; DNS cutover</span>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="sms-hero-media-card">
+                    <img src="~/images/mail-migration-hero.jpg" alt="Dedicated SMTP and campaign mail server migration" class="sms-hero-media-img" />
+                    <div class="sms-hero-top-pill">
+                        <span><i class="bi bi-arrow-repeat text-info me-1"></i> Planned SMTP Transition</span>
+                        <span class="sms-pill-stat">Warm-Up First</span>
+                    </div>
+                    <div class="sms-hero-bottom-stepper">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge text-uppercase" style="background:var(--sms-cyan);font-size:0.65rem;">Migration Journey</span>
+                            <small class="text-light opacity-75">Reputation Protected</small>
+                        </div>
+                        <div class="sms-stepper-grid">
+                            <a href="#what-we-migrate" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">1</span>
+                                <div class="fw-bold">Assessment</div>
+                                <div class="opacity-75">Audit lists &amp; volume</div>
+                            </a>
+                            <a href="#migration-process" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">2</span>
+                                <div class="fw-bold">Data &amp; DNS</div>
+                                <div class="opacity-75">Suppressions &amp; auth</div>
+                            </a>
+                            <a href="#migration-form" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">3</span>
+                                <div class="fw-bold">IP Warm-Up</div>
+                                <div class="opacity-75">Staged traffic ramp</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 2. WHY CHOOSE PROFESSIONAL MAIL MIGRATION? (White Strip) -->
+<section class="sms-strip sms-strip-white pt-4" id="why-migration">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-5">
+                <span class="sms-tag">Why Professional Migration</span>
+                <h2 class="sms-section-title">Switch SMTP Providers Without Wrecking Deliverability</h2>
+                <p class="text-secondary mb-3">
+                    Moving high-volume email takes more than changing an SMTP host and password. Sending unthrottled volume from a cold IP, forgetting suppression lists, or misconfiguring DKIM/PTR can trigger ISP blocks immediately.
+                </p>
+                <p class="text-secondary mb-4">
+                    Our engineers help plan your cutover, transfer suppression and opt-in segments cleanly, verify every authentication record, and ramp traffic gradually onto your new SuperMailServers cluster.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a class="btn btn-sms-primary" href="#migration-form">
+                        Request a Migration Quote <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <a class="btn btn-sms-outline" href="#migration-process">
+                        See How Migration Works
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-clipboard-check"></i></div>
+                            <h3 class="h5 fw-bold mb-2">Migration &amp; Warm-Up Plan</h3>
+                            <p class="small text-secondary mb-0">We review your current ESP, monthly volume, sending domains, and app integrations before cutover begins.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-funnel"></i></div>
+                            <h3 class="h5 fw-bold mb-2">Suppression &amp; List Hygiene</h3>
+                            <p class="small text-secondary mb-0">We prioritise importing hard bounces, unsubscribes, and complaint lists so your new IPs start clean.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-calendar-check"></i></div>
+                            <h3 class="h5 fw-bold mb-2">Coordinated DNS Cutover</h3>
+                            <p class="small text-secondary mb-0">We verify PTR, SPF, 2048-bit DKIM, DMARC, and SSL tracking CNAMEs before routing live campaigns.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-check2-all"></i></div>
+                            <h3 class="h5 fw-bold mb-2">Post-Cutover Verification</h3>
+                            <p class="small text-secondary mb-0">We inspect initial delivery logs, bounce codes, and ISP responses during your staged traffic ramp.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3. WHAT WE CAN MIGRATE (Light Strip + 6 Cards) -->
+<section class="sms-strip sms-strip-light" id="what-we-migrate">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">What We Can Migrate</span>
+            <h2 class="sms-section-title">Move the Sending Assets Your Campaigns Depend On</h2>
+            <p class="sms-section-subtitle">
+                Migratable assets depend on your source ESP or MTA platform, export formats, and confirmed migration scope.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-people"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Opt-In Subscriber Lists &amp; Segments</h3>
+                    <p class="small text-secondary mb-0">Transfer verified opt-in audiences, custom attributes, tags, and engagement segments cleanly.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-shield-x"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Global Suppression &amp; Bounce Lists</h3>
+                    <p class="small text-secondary mb-0">Carry over unsubscribes, hard bounces, and spam complaints so you never re-mail suppressed addresses.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-file-earmark-code"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Email Templates &amp; Assets</h3>
+                    <p class="small text-secondary mb-0">Migrate compatible HTML templates, transactional layouts, and sender profile configurations.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-globe"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Sending Domains &amp; Subdomains</h3>
+                    <p class="small text-secondary mb-0">Map marketing and transactional subdomains cleanly with matching HELO/EHLO and return-path setup.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-plug"></i></div>
+                    <h3 class="h5 fw-bold mb-2">SMTP, REST API &amp; Webhooks</h3>
+                    <p class="small text-secondary mb-0">Align authenticated SMTP ports (587/465), REST API keys &amp; endpoints, and bounce/delivery webhook URLs.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-patch-check"></i></div>
+                    <h3 class="h5 fw-bold mb-2">DNS Auth &amp; Tracking Records</h3>
+                    <p class="small text-secondary mb-0">Prepare SPF, 2048-bit RSA DKIM, DMARC alignment, PTR records, and SSL tracking CNAMEs.</p>
+                </article>
+            </div>
+        </div>
+
+        <div class="mt-4 p-3 rounded-4 bg-white border" style="border-color:var(--sms-border) !important;">
+            <p class="small text-secondary mb-0">
+                <strong style="color:var(--sms-navy);">Note:</strong> Export capabilities vary across SaaS ESPs and self-hosted MTAs. The final migration scope is confirmed after reviewing your source platform.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 4. MAIL MIGRATION TYPES WE HANDLE (White Strip) -->
+<section class="sms-strip sms-strip-white" id="migration-types">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">Supported Platforms</span>
+            <h2 class="sms-section-title">Mail Migration Types We Handle</h2>
+            <p class="sms-section-subtitle">
+                Support for SaaS ESP exits, relay transitions, and self-hosted MTA consolidations—tailored to your sending stack.
+            </p>
+        </div>
+
+        <div class="d-md-none text-end small fw-semibold mb-2" style="color:var(--sms-cyan-dark);">
+            <i class="bi bi-arrow-left-right me-1"></i> Swipe right to view full table
+        </div>
+
+        <div class="sms-table-wrap table-responsive mb-3">
+            <table class="table sms-table">
+                <thead>
+                    <tr>
+                        <th>Migration Type</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">SaaS ESP to Dedicated Mail Server</th><td>Move off per-subscriber platforms (Mailchimp, Brevo, Klaviyo) onto predictable per-server infrastructure.</td></tr>
+                    <tr><th scope="row">Cloud SMTP Relay Migration</th><td>Transition transactional and bulk sending from SendGrid, Amazon SES, Mailgun, or Postmark with webhook parity.</td></tr>
+                    <tr><th scope="row">Legacy VPS / Postfix / Exim / PowerMTA Move</th><td>Consolidate existing self-hosted MTA servers onto high-IOPS NVMe nodes with clean dedicated IPv4s.</td></tr>
+                    <tr><th scope="row">Campaign App Migration (MailWizz / Listmonk / Mautic)</th><td>Transfer campaign databases, templates, subscriber segments, bounce handlers, and cron pipelines.</td></tr>
+                    <tr><th scope="row">Multi-IP Pool &amp; Warm-Up Cutover</th><td>Shift high-volume traffic using a structured 14 to 30-day IP warm-up schedule to protect sender score.</td></tr>
+                    <tr><th scope="row">Transactional vs. Marketing Separation</th><td>Split critical OTPs and receipts onto dedicated subdomains and isolated IP pools away from campaigns.</td></tr>
+                    <tr><th scope="row">Multi-Brand / Agency Consolidation</th><td>Migrate multiple client sending domains into isolated delivery pools under unified cluster governance.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="p-3 rounded-4 bg-light border" style="border-color:var(--sms-border) !important;">
+            <p class="small text-secondary mb-0">
+                <strong style="color:var(--sms-navy);">Important:</strong> Dedicated IPv4s always start with zero prior sending history; high-volume senders follow a staged warm-up plan rather than an instant full-volume switch.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 5. HOW OUR MAIL MIGRATION PROCESS WORKS (Light Strip + 6 Numbered Cards) -->
+<section class="sms-strip sms-strip-light" id="migration-process">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">Step-by-Step Process</span>
+            <h2 class="sms-section-title">How Our Mail Migration Process Works</h2>
+            <p class="sms-section-subtitle">
+                A disciplined sequence from list hygiene audit to staged IP warm-up so your campaigns transition smoothly.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            @{
+                var processSteps = new (int Num, string Title, string Desc)[]
+                {
+                    (1, "Sending & List Audit", "We review your current ESP/MTA, monthly volume, bounce/complaint rates, sending domains, and app connections."),
+                    (2, "Migration & Warm-Up Plan", "We confirm the target Mail Server tier, suppression import approach, DNS changes, and 30-day warm-up ramp."),
+                    (3, "Node & IP Provisioning", "We provision your dedicated NVMe Mail Server, assign clean IPv4 addresses, and verify rDNS (PTR) records."),
+                    (4, "List, Suppression & App Transfer", "We import global suppression lists first, followed by verified opt-in segments, templates, and campaign settings."),
+                    (5, "DNS Auth & SMTP Cutover", "We publish and verify SPF, 2048-bit DKIM, DMARC, and SSL tracking CNAMEs, then connect your SMTP/API apps."),
+                    (6, "Staged IP Warm-Up & Monitoring", "We begin with highest-engagement subscribers and transactional flows, monitoring logs and ramping to full volume.")
+                };
+            }
+            @foreach (var step in processSteps)
+            {
+                <div class="col-lg-4 col-md-6">
+                    <article class="sms-card">
+                        <span class="sms-step-badge mb-3">@step.Num</span>
+                        <h3 class="h5 fw-bold mb-2">@step.Title</h3>
+                        <p class="small text-secondary mb-0">@step.Desc</p>
+                    </article>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- 6. OUR MAIL MIGRATION COMMITMENTS (White Strip + 6 Cards) -->
+<section class="sms-strip sms-strip-white" id="migration-commitments">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">Our Commitments</span>
+            <h2 class="sms-section-title">A Planned Transition With Clear Communication</h2>
+            <p class="sms-section-subtitle">
+                Every migration is scoped to your sending volume and stack. We confirm responsibilities and cutover steps before starting.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-file-earmark-check"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Scope Confirmed Before Migration</h3>
+                    <p class="small text-secondary mb-0">We review your ESP exports, domain list, and volume to confirm the exact migration plan upfront.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-shield-check"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Suppression Hygiene First</h3>
+                    <p class="small text-secondary mb-0">Bounce and unsubscribe suppression lists are loaded before your first test or warm-up send.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-clock-history"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Coordinated DNS &amp; SMTP Cutover</h3>
+                    <p class="small text-secondary mb-0">We schedule DNS and relay cutovers cleanly so transactional notifications stay uninterrupted.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-patch-check"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Authentication Verified End-to-End</h3>
+                    <p class="small text-secondary mb-0">PTR, SPF, 2048-bit DKIM, DMARC, and SSL tracking CNAMEs are tested prior to campaign launch.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-graph-up-arrow"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Guided 30-Day IP Warm-Up</h3>
+                    <p class="small text-secondary mb-0">We provide a structured daily ramp schedule tailored to your IP count and engagement tiers.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="sms-card">
+                    <div class="sms-icon-box"><i class="bi bi-headset"></i></div>
+                    <h3 class="h5 fw-bold mb-2">Post-Cutover Deliverability Care</h3>
+                    <p class="small text-secondary mb-0">We assist with bounce diagnostics, ISP deferral tuning, and questions within the agreed support window.</p>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 7. SCOPED MIGRATION & WHAT WE NEED FROM YOU (Light Strip + 3-Tab Interface + Commitment Card) -->
+<section class="sms-strip sms-strip-light" id="migration-pricing">
+    <div class="container">
+        <div class="sms-section-header text-center mb-4">
+            <span class="sms-tag">Quote-Based Migration</span>
+            <h2 class="sms-section-title">Your Migration, Quoted to Your Exact Scope</h2>
+            <p class="sms-section-subtitle">
+                Every ESP or SMTP transition is different. Share your platform and volume in the form below so our engineers can confirm the exact migration and warm-up scope.
+            </p>
+        </div>
+
+        <div class="sms-card p-3 p-md-4 mb-4 bg-white">
+            <div class="d-flex justify-content-center mb-4">
+                <ul class="nav sms-pill-tabs" id="migrationQuoteTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-btn-calc" data-bs-toggle="pill"
+                                data-bs-target="#tab-pane-calc" type="button" role="tab" aria-controls="tab-pane-calc" aria-selected="true">
+                            <i class="bi bi-calculator me-2"></i>How Your Quote Is Calculated
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-btn-scopes" data-bs-toggle="pill"
+                                data-bs-target="#tab-pane-scopes" type="button" role="tab" aria-controls="tab-pane-scopes" aria-selected="false">
+                            <i class="bi bi-columns-gap me-2"></i>Typical Migration Scopes
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-btn-prep" data-bs-toggle="pill"
+                                data-bs-target="#tab-pane-prep" type="button" role="tab" aria-controls="tab-pane-prep" aria-selected="false">
+                            <i class="bi bi-clipboard-check me-2"></i>What We Need From You
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="tab-content" id="migrationQuoteTabsContent">
+                <!-- Tab 1: How Your Quote Is Calculated -->
+                <div class="tab-pane fade show active" id="tab-pane-calc" role="tabpanel" aria-labelledby="tab-btn-calc">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                        <span class="badge px-3 py-2 rounded-pill" style="background:var(--sms-cyan-bg);color:var(--sms-cyan-dark);">TRANSPARENT FACTORS</span>
+                        <h3 class="fw-bold mb-0">How Your Quote Is Calculated</h3>
+                    </div>
+                    <p class="text-secondary mb-4">
+                        Migration scope depends on your source ESP/MTA, data assets, and warm-up requirements. These are the factors we review:
+                    </p>
+                    <div class="sms-table-wrap table-responsive">
+                        <table class="table sms-table align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th style="width:28%;">What we look at</th>
+                                    <th style="width:36%;">What it means for your move</th>
+                                    <th style="width:36%;">How it affects your scope</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-send-check me-2" style="color:var(--sms-cyan-dark);"></i>Current ESP / SMTP platform</th>
+                                    <td>SendGrid, Amazon SES, Mailgun, Brevo, Mailchimp, or self-hosted Postfix / MailWizz</td>
+                                    <td>Determines export formats, suppression extraction, and webhook/API mapping</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-hdd-rack me-2" style="color:var(--sms-cyan-dark);"></i>Destination Mail Server tier</th>
+                                    <td>Basic, Business, Professional, or Enterprise</td>
+                                    <td>Determines sending limits, domain allocation, and shared vs. dedicated IP provisioning</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-speedometer2 me-2" style="color:var(--sms-cyan-dark);"></i>Monthly email volume</th>
+                                    <td>Combined transactional and opt-in campaign send volume per month</td>
+                                    <td>Shapes IP count, ISP throttling rules, and staged 30-day warm-up pacing</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-people me-2" style="color:var(--sms-cyan-dark);"></i>Subscriber &amp; suppression list size</th>
+                                    <td>Total opt-in contacts, segments, bounce history, and unsubscribes</td>
+                                    <td>Larger databases and multi-segment exports require extra validation and sync time</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-folder2-open me-2" style="color:var(--sms-cyan-dark);"></i>Assets &amp; apps to migrate</th>
+                                    <td>Opt-in lists, suppression lists, templates, campaign DBs, and SMTP/webhook configs</td>
+                                    <td>Confirms whether we migrate a campaign UI database or just relay endpoints</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-clock-history me-2" style="color:var(--sms-cyan-dark);"></i>Warm-up &amp; cutover schedule</th>
+                                    <td>Immediate relay cutover or phased 30-day IP warm-up alongside existing ESP</td>
+                                    <td>Coordinates dual-sending overlap and DNS authentication rollout</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Typical Migration Scopes -->
+                <div class="tab-pane fade" id="tab-pane-scopes" role="tabpanel" aria-labelledby="tab-btn-scopes">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                        <span class="badge px-3 py-2 rounded-pill" style="background:var(--sms-cyan-bg);color:var(--sms-cyan-dark);">SCOPE EXAMPLES</span>
+                        <h3 class="fw-bold mb-0">Typical Migration Scopes <span class="fs-6 fw-normal text-muted">(Informational — not priced plans)</span></h3>
+                    </div>
+                    <p class="text-secondary mb-4">
+                        These examples illustrate how SMTP and campaign migrations are structured. Confirmed scope always depends on your submitted requirements.
+                    </p>
+                    <div class="sms-table-wrap table-responsive">
+                        <table class="table sms-table align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th style="width:22%;">Scope Aspect</th>
+                                    <th style="width:26%;">Basic / Business Move</th>
+                                    <th style="width:26%;">Professional Move</th>
+                                    <th style="width:26%;">Enterprise Move</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Typical case</th>
+                                    <td>1–2 sending domains moving off a shared ESP or app SMTP</td>
+                                    <td>Active opt-in newsletters + transactional alerts moving to 4 IPs</td>
+                                    <td>Multi-brand agency or 5M+/mo sender consolidating onto HA nodes</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Lists &amp; suppressions</th>
+                                    <td>Opt-in CSVs &amp; global bounce/unsubscribe list import</td>
+                                    <td>Segmented lists, templates, suppression DB &amp; webhook parity</td>
+                                    <td>Full campaign DB transfer + automated suppression sync</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Domains &amp; IPs</th>
+                                    <td>1 dedicated IPv4 with PTR, SPF, DKIM &amp; DMARC</td>
+                                    <td>4 dedicated IPv4s with separated transactional/campaign pools</td>
+                                    <td>8+ IPs (/29 or /28) with isolated per-brand delivery pools</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Warm-up &amp; cutover</th>
+                                    <td>Guided DNS cutover &amp; 14–30 day ramp plan</td>
+                                    <td>Coordinated dual-ESP warm-up &amp; ISP throttling rules</td>
+                                    <td>Phased multi-domain cutover with dedicated engineer oversight</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Post-cutover checks</th>
+                                    <td>Bounce handler, FBL &amp; delivery log verification</td>
+                                    <td>Queue health, RBL &amp; engagement ramp review</td>
+                                    <td>Extended cluster monitoring &amp; deliverability handover</td>
+                                </tr>
+                                <tr class="table-light">
+                                    <th scope="row">Scope confirmation</th>
+                                    <td class="fw-bold" style="color:var(--sms-cyan-dark);">Assessed by scope</td>
+                                    <td class="fw-bold" style="color:var(--sms-cyan-dark);">Assessed by scope</td>
+                                    <td class="fw-bold" style="color:var(--sms-cyan-dark);">Tailored to requirements</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab 3: What We Need From You -->
+                <div class="tab-pane fade" id="tab-pane-prep" role="tabpanel" aria-labelledby="tab-btn-prep">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                        <span class="badge px-3 py-2 rounded-pill" style="background:var(--sms-cyan-bg);color:var(--sms-cyan-dark);">PREPARATION</span>
+                        <h3 class="fw-bold mb-0">What We Need From You to Plan Your Migration</h3>
+                    </div>
+                    <p class="text-secondary mb-4">
+                        Having these five details ready helps our engineers confirm compatibility and prepare your warm-up schedule quickly:
+                    </p>
+                    <div class="sms-table-wrap table-responsive">
+                        <table class="table sms-table align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th style="width:28%;">What we need</th>
+                                    <th style="width:36%;">Details</th>
+                                    <th style="width:36%;">Why we ask</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-funnel-fill me-2" style="color:var(--sms-cyan-dark);"></i>Suppression &amp; opt-in exports</th>
+                                    <td>CSV/exports of hard bounces, unsubscribes, complaints, and opt-in subscriber segments</td>
+                                    <td>To protect your new dedicated IPs from mailing previously suppressed contacts</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-globe2 me-2" style="color:var(--sms-cyan-dark);"></i>Sending domains &amp; DNS access</th>
+                                    <td>List of sending domains/subdomains and your DNS admin contact for SPF, DKIM, DMARC &amp; CNAMEs</td>
+                                    <td>To verify full authentication and SSL tracking before any live send</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-speedometer2 me-2" style="color:var(--sms-cyan-dark);"></i>Daily &amp; monthly volume profile</th>
+                                    <td>Typical transactional alerts/day plus campaign batch sizes and send cadence</td>
+                                    <td>To size your Mail Server tier and calibrate a safe 30-day IP warm-up ramp</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-plug-fill me-2" style="color:var(--sms-cyan-dark);"></i>App / CRM / campaign stack info</th>
+                                    <td>Whether you send via WordPress, custom API, MailWizz, Listmonk, Mautic, or CRM SMTP</td>
+                                    <td>To prepare matching SMTP ports, API keys, and bounce webhook endpoints</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><i class="bi bi-calendar-event me-2" style="color:var(--sms-cyan-dark);"></i>Preferred warm-up window</th>
+                                    <td>Target start date and whether you can overlap with your current ESP during warm-up</td>
+                                    <td>To transition high-volume traffic smoothly without abrupt reputation spikes</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Commitment Callout Card -->
+        <div class="sms-card p-3 p-md-4 bg-white">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                        <span class="badge bg-success-subtle text-success fw-bold px-3 py-2 rounded-pill">OUR COMMITMENT</span>
+                        <h3 class="fw-bold mb-0">Support Through the Migration Journey</h3>
+                    </div>
+                    <p class="text-secondary mb-4">Your confirmed migration scope may include:</p>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">Audit of your current ESP/SMTP platform and monthly volume</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">Dedicated node provisioning, IPv4 assignment &amp; PTR setup</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">Global suppression, bounce &amp; opt-in list transfer assistance</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">SPF, 2048-bit DKIM, DMARC &amp; SSL tracking domain verification</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">Guided 30-day IP warm-up schedule &amp; ISP throttling setup</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">Post-cutover log checks and handover guidance within scope</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div class="p-4 bg-light rounded-4 border">
+                        <h4 class="h5 fw-bold mb-2">Ready to Move?</h4>
+                        <p class="text-secondary small mb-3">Share your current ESP, target Mail Server tier, and monthly volume to confirm your migration scope.</p>
+                        <a href="#migration-form" class="btn btn-sms-primary w-100 justify-content-center py-3 rounded-pill">
+                            <i class="bi bi-send-fill me-1"></i> Request Your Migration Quote
+                        </a>
+                        <div class="mt-2 text-muted small">
+                            <i class="bi bi-telephone-fill me-1"></i> Or call: +91 7401 6666 33
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 8. MAIL MIGRATION FAQS (White Strip + Pill Tabs) -->
+<section class="sms-strip sms-strip-white" id="migration-faq">
+    <div class="container">
+        <partial name="_FaqTabsPartial" model="Model.FaqSection" />
+    </div>
+</section>
+
+<!-- 9. REQUEST MAIL MIGRATION FORM (Light Strip + Real Validated MVC Form) -->
+<section class="sms-strip sms-strip-light" id="migration-form">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="sms-form-card">
+                    <div class="text-center mb-4">
+                        <span class="sms-tag">Migration Assessment</span>
+                        <h2 class="h2 fw-bold mb-2">Request Mail Migration</h2>
+                        <p class="text-secondary mb-0">
+                            Share your ESP or SMTP migration requirements. Our deliverability team will review your setup and contact you with the next steps.
+                        </p>
+                    </div>
+
+                    @if (Model.IsSubmittedSuccessfully)
+                    {
+                        <div class="alert alert-success rounded-4 p-4 mb-4" role="alert">
+                            <div class="d-flex align-items-start gap-3">
+                                <i class="bi bi-check-circle-fill fs-2 text-success flex-shrink-0"></i>
+                                <div>
+                                    <h3 class="h5 fw-bold mb-1">Migration Request Received</h3>
+                                    <p class="mb-2">@Model.StatusMessage</p>
+                                    @if (!string.IsNullOrEmpty(Model.ReferenceCode))
+                                    {
+                                        <div class="bg-white border rounded-3 px-3 py-2 d-inline-block">
+                                            <small class="text-uppercase text-muted d-block" style="font-size:0.7rem;">Migration Reference</small>
+                                            <span class="fw-bold font-monospace fs-5" style="color:var(--sms-navy);">@Model.ReferenceCode</span>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    }
+
+                    @if (!ViewData.ModelState.IsValid)
+                    {
+                        <div class="alert alert-danger rounded-4 mb-4" role="alert">
+                            <strong>Please review the highlighted fields below.</strong>
+                            <div asp-validation-summary="ModelOnly" class="small mt-1 mb-0"></div>
+                        </div>
+                    }
+
+                    <form asp-controller="MailMigration" asp-action="Index" method="post" novalidate>
+                        @Html.AntiForgeryToken()
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label asp-for="FullName" class="form-label fw-bold">Full name <span class="text-danger">*</span></label>
+                                <input asp-for="FullName" class="form-control" autocomplete="name" placeholder="e.g. Ananya Roy" required />
+                                <span asp-validation-for="FullName" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="BusinessEmail" class="form-label fw-bold">Email <span class="text-danger">*</span></label>
+                                <input asp-for="BusinessEmail" type="email" class="form-control" autocomplete="email" placeholder="name@@company.com" required />
+                                <span asp-validation-for="BusinessEmail" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="ContactNumber" class="form-label fw-bold">Phone <span class="text-danger">*</span></label>
+                                <input asp-for="ContactNumber" type="tel" class="form-control" autocomplete="tel" placeholder="+91 74016 66633" required />
+                                <span asp-validation-for="ContactNumber" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="CompanyName" class="form-label fw-bold">Company</label>
+                                <input asp-for="CompanyName" class="form-control" autocomplete="organization" placeholder="Company or organization" />
+                                <span asp-validation-for="CompanyName" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="MonthlyEmailVolume" class="form-label fw-bold">Estimated Monthly Email Volume <span class="text-danger">*</span></label>
+                                <input asp-for="MonthlyEmailVolume" class="form-control" placeholder="e.g. 500,000 emails / month" required />
+                                <span asp-validation-for="MonthlyEmailVolume" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="CurrentSmtpProvider" class="form-label fw-bold">Current ESP / SMTP Provider <span class="text-danger">*</span></label>
+                                <select asp-for="CurrentSmtpProvider" class="form-select" required>
+                                    <option value="">-- Select current ESP / SMTP provider --</option>
+                                    @foreach (var p in Model.CurrentProviderOptions)
+                                    {
+                                        <option value="@p">@p</option>
+                                    }
+                                </select>
+                                <span asp-validation-for="CurrentSmtpProvider" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="DestinationMailService" class="form-label fw-bold">Mail Server Tier You Want to Move To <span class="text-danger">*</span></label>
+                                <select asp-for="DestinationMailService" class="form-select" required>
+                                    <option value="">-- Select destination Mail Server tier --</option>
+                                    @foreach (var d in Model.DestinationServiceOptions)
+                                    {
+                                        <option value="@d">@d</option>
+                                    }
+                                </select>
+                                <span asp-validation-for="DestinationMailService" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="ApproximateListSize" class="form-label fw-bold">Approximate Subscriber / List Size</label>
+                                <select asp-for="ApproximateListSize" class="form-select">
+                                    <option value="">-- Select approximate list size --</option>
+                                    @foreach (var s in Model.ListSizeOptions)
+                                    {
+                                        <option value="@s">@s</option>
+                                    }
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="PreferredSchedule" class="form-label fw-bold">Preferred Migration &amp; Warm-Up Schedule</label>
+                                <select asp-for="PreferredSchedule" class="form-select">
+                                    <option value="">-- Select preferred schedule --</option>
+                                    @foreach (var sch in Model.ScheduleOptions)
+                                    {
+                                        <option value="@sch">@sch</option>
+                                    }
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label fw-bold d-block">What would you like to migrate?</label>
+                                <div class="d-flex flex-wrap gap-3">
+                                    @foreach (var dt in Model.DataTypeOptions)
+                                    {
+                                        var isChecked = Model.SelectedDataTypes.Contains(dt);
+                                        var chkId = "migtype-" + dt.Replace(" ", "").Replace("&", "").Replace("/", "").ToLowerInvariant();
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" name="SelectedDataTypes" value="@dt" id="@chkId" checked="@isChecked" />
+                                            <label class="form-check-label small fw-semibold" for="@chkId">@dt</label>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="AdditionalRequirements" class="form-label fw-bold">Additional Requirements / Message</label>
+                                <textarea asp-for="AdditionalRequirements" class="form-control" rows="4" placeholder="Share your sending domains, campaign software (e.g., MailWizz, Listmonk, Mautic), transactional vs. marketing split, or warm-up timeline..."></textarea>
+                                <span asp-validation-for="AdditionalRequirements" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-check mb-4">
+                            <input asp-for="ConsentAccepted" class="form-check-input" type="checkbox" id="MigrationConsent" />
+                            <label class="form-check-label small" for="MigrationConsent">
+                                I would like to be contacted about my enquiry, and to receive service updates from SuperMailServers by email and WhatsApp.
+                            </label>
+                        </div>
+
+                        <div class="d-grid d-md-flex justify-content-md-center">
+                            <button type="submit" class="btn btn-sms-primary px-5 py-3">
+                                Submit Migration Enquiry <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 10. FINAL CTA BANNER (White Outer + Gradient Banner) -->
+<section class="sms-strip sms-strip-white" id="migration-cta">
+    <div class="container">
+        <div class="sms-cta-banner">
+            <h2 class="mb-3">Ready to Migrate to Dedicated SMTP Infrastructure?</h2>
+            <p class="mb-4 mx-auto text-white text-opacity-90" style="max-width:660px;">
+                Make your move off shared ESPs with a clean warm-up and authentication plan. Tell us about your current sender setup, target volume, and timeline.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a id="cta-write-btn" class="btn sms-cta-btn-write" href="#migration-form">
+                    <i class="bi bi-envelope-fill" style="color:var(--sms-cyan-dark);"></i> Get in Touch
+                </a>
+                <a class="btn sms-cta-btn-wa" href="https://wa.me/917401666633?text=Hi%20SuperMailServers%20team%2C%20I%20would%20like%20to%20plan%20an%20ESP%20/%20SMTP%20Mail%20Migration%20and%20IP%20warm-up." target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-whatsapp" style="color:#25D366;"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

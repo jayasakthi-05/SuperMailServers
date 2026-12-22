@@ -1,0 +1,626 @@
+@model SuperMailServers.Mvc.Models.MailManagementViewModel
+@{
+    ViewData["Title"] = "Mail Server Management Services | SuperMailServers.com";
+    ViewData["Description"] = "Keep your dedicated SMTP and campaign mail servers healthy, authenticated, and running smoothly. Ongoing IP pool tuning, DKIM rotation, RBL monitoring, and MTA support.";
+}
+
+<!-- 1. HERO SECTION (2-Col Split + Hero Image with Bottom Stepper) -->
+<section class="sms-hero" id="management-hero">
+    <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-lg-6">
+                <span class="sms-tag">
+                    <i class="bi bi-sliders2"></i> Mail Server Management
+                </span>
+                <h1 class="sms-hero-title">Keep Your SMTP &amp; Campaign Servers Healthy, Authenticated, and Running Smoothly</h1>
+                <p class="sms-hero-desc">
+                    Operating high-volume mail servers takes more than initial provisioning. SuperMailServers helps teams manage sending domains, dedicated IP pools, DNS authentication, bounce pipelines, and MTA tuning—so your team can focus on campaigns and products while your sending stack stays clean.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3">
+                    <a class="btn btn-sms-primary" asp-controller="MailServiceEnquiry" asp-action="Index" asp-route-service="mail-management" asp-fragment="contact-form">
+                        Request Mail Management Support <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="sms-hero-trust">
+                    <span><i class="bi bi-check-circle-fill me-1"></i> Dedicated IP &amp; MTA administration</span>
+                    <span><i class="bi bi-check-circle-fill me-1"></i> PTR, SPF, DKIM &amp; DMARC alignment</span>
+                    <span><i class="bi bi-check-circle-fill me-1"></i> Bounce, FBL &amp; RBL monitoring</span>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="sms-hero-media-card">
+                    <img src="~/images/mail-management-hero.jpg" alt="Dedicated SMTP and campaign mail server administration" class="sms-hero-media-img" />
+                    <div class="sms-hero-top-pill">
+                        <span><i class="bi bi-person-gear text-info me-1"></i> Ongoing MTA &amp; IP Care</span>
+                        <span class="sms-pill-stat">Scoped Support</span>
+                    </div>
+                    <div class="sms-hero-bottom-stepper">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge text-uppercase" style="background:var(--sms-cyan);font-size:0.65rem;">How Management Works</span>
+                            <small class="text-light opacity-75">Authorized &amp; Organized</small>
+                        </div>
+                        <div class="sms-stepper-grid">
+                            <a href="#why-management" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">1</span>
+                                <div class="fw-bold">Review Stack</div>
+                                <div class="opacity-75">Confirm MTA &amp; IPs</div>
+                            </a>
+                            <a href="#support-levels" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">2</span>
+                                <div class="fw-bold">Define Scope</div>
+                                <div class="opacity-75">Agree access &amp; guardrails</div>
+                            </a>
+                            <a href="#how-it-works" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">3</span>
+                                <div class="fw-bold">Ongoing Care</div>
+                                <div class="opacity-75">Tuning &amp; monitoring</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 2. WHY MAIL MANAGEMENT (White Strip: Intro Left + CTA, Single 4-Row Feature Card Right) -->
+<section class="sms-strip sms-strip-white pt-4" id="why-management">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+                <span class="sms-tag">Why Mail Management</span>
+                <h2 class="sms-section-title">Less Time Troubleshooting Queues. More Time Shipping Campaigns.</h2>
+                <p class="text-secondary mb-3">
+                    As your sending volume scales, SMTP administration becomes more demanding. New sending domains need DKIM keys and SSL tracking CNAMEs, ISP rate limits shift, bounce queues need tuning, and dedicated IPv4 addresses require consistent reputation monitoring.
+                </p>
+                <p class="text-secondary mb-4">
+                    Our Mail Management service gives your team a clear, accountable process for routine MTA maintenance and deliverability hygiene. We review your sending platform and server permissions to confirm exactly which management tasks we can support.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a class="btn btn-sms-primary" href="#support-levels">
+                        View Support Levels <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="sms-card p-4 p-md-5">
+                    <div class="d-flex align-items-center gap-2 mb-4 pb-3 border-bottom" style="border-color:var(--sms-border) !important;">
+                        <i class="bi bi-check2-all fs-4" style="color:var(--sms-cyan-dark);"></i>
+                        <h3 class="h5 fw-bold mb-0">With SuperMailServers Mail Management</h3>
+                    </div>
+
+                    <div class="d-flex gap-3 mb-4">
+                        <div class="sms-icon-box flex-shrink-0 mb-0" style="width:42px;height:42px;font-size:1.1rem;">
+                            <i class="bi bi-hdd-network"></i>
+                        </div>
+                        <div>
+                            <h4 class="h6 fw-bold mb-1">MTA &amp; Queue Administration</h4>
+                            <p class="small text-secondary mb-0">Get assistance with SMTP relay policies, queue health checks, ISP concurrency, and IP rotation pools.</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-3 mb-4">
+                        <div class="sms-icon-box flex-shrink-0 mb-0" style="width:42px;height:42px;font-size:1.1rem;">
+                            <i class="bi bi-shield-lock"></i>
+                        </div>
+                        <div>
+                            <h4 class="h6 fw-bold mb-1">IP Reputation &amp; RBL Monitoring</h4>
+                            <p class="small text-secondary mb-0">Track dedicated IPv4 health, blacklist (RBL) status, bounce spikes, and feedback-loop signals continuously.</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-3 mb-4">
+                        <div class="sms-icon-box flex-shrink-0 mb-0" style="width:42px;height:42px;font-size:1.1rem;">
+                            <i class="bi bi-patch-check"></i>
+                        </div>
+                        <div>
+                            <h4 class="h6 fw-bold mb-1">DNS, DKIM &amp; Tracking Alignment</h4>
+                            <p class="small text-secondary mb-0">Keep PTR (rDNS), SPF, 2048-bit RSA DKIM rotation, DMARC reports, and SSL tracking domains properly aligned.</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-3">
+                        <div class="sms-icon-box flex-shrink-0 mb-0" style="width:42px;height:42px;font-size:1.1rem;">
+                            <i class="bi bi-headset"></i>
+                        </div>
+                        <div>
+                            <h4 class="h6 fw-bold mb-1">Ongoing Deliverability Support</h4>
+                            <p class="small text-secondary mb-0">Have a dedicated point of contact for SMTP configuration and warm-up requests within your agreed scope.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3. WHAT WE CAN HELP MANAGE (Light Strip: Centered Header + 4x2 Card Grid) -->
+<section class="sms-strip sms-strip-light" id="what-we-manage">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">What We Can Help Manage</span>
+            <h2 class="sms-section-title">Practical Care for Your Dedicated SMTP &amp; Campaign Stack</h2>
+            <p class="sms-section-subtitle">
+                Available tasks depend on your mail server software, administrator permissions, and confirmed management scope.
+            </p>
+        </div>
+
+        @{
+            var manageTasks = new (string Icon, string Title, string Desc)[]
+            {
+                ("bi-globe2", "Sending Domain Onboarding", "Assistance adding new sending domains, verifying HELO/EHLO identity, and preparing SSL tracking CNAMEs."),
+                ("bi-shuffle", "IP Pool & Rotation Tuning", "Support managing dedicated IPv4 pools, domain-to-IP mapping, and ISP-specific outbound rate limits."),
+                ("bi-key", "SPF, DKIM & DMARC Care", "Help with 2048-bit RSA DKIM key rotation, SPF record hygiene, and DMARC policy alignment checks."),
+                ("bi-funnel", "Bounce & FBL Processing", "Tune automated hard/soft bounce classification, complaint feedback loops (FBL), and suppression lists."),
+                ("bi-graph-up-arrow", "30-Day IP Warm-Up Guidance", "Structured daily ramp schedules and throttling adjustments across Gmail, Outlook, and Yahoo."),
+                ("bi-shield-exclamation", "RBL & Blacklist Response", "Monitor dedicated sending IPs against major blacklists and coordinate delisting or queue fixes."),
+                ("bi-sliders", "Campaign Stack & Relay Support", "Assist with SMTP credentials, REST API keys, webhooks, and supported settings in MailWizz, Listmonk, Mautic, or Postal."),
+                ("bi-cpu", "Server & OS Maintenance", "Routine OS security patching, TLS 1.3 certificate renewals, and NVMe queue storage monitoring.")
+            };
+        }
+
+        <div class="row g-4">
+            @foreach (var task in manageTasks)
+            {
+                <div class="col-lg-3 col-md-6">
+                    <article class="sms-card">
+                        <div class="sms-icon-box"><i class="bi @task.Icon"></i></div>
+                        <h3 class="h5 fw-bold mb-2">@task.Title</h3>
+                        <p class="small text-secondary mb-0">@task.Desc</p>
+                    </article>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- 4. CHOOSE THE LEVEL OF SUPPORT (White Strip: Tiered Scope Matrix; ZERO Pricing) -->
+<section class="sms-strip sms-strip-white" id="support-levels">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">Tiered Support Options</span>
+            <h2 class="sms-section-title">Choose the Level of Management</h2>
+            <p class="sms-section-subtitle">
+                Flexible SMTP and deliverability administration structured around node count, IP pools, and supported platform permissions.
+            </p>
+        </div>
+
+        <div class="d-md-none text-end small fw-semibold mb-2" style="color:var(--sms-cyan-dark);">
+            <i class="bi bi-arrow-left-right me-1"></i> Swipe right to compare all tiers
+        </div>
+
+        <div class="sms-table-wrap table-responsive mb-3">
+            <table class="table sms-table align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th style="width:28%;">Administration Scope</th>
+                        <th style="width:24%;" class="text-center">Essential</th>
+                        <th style="width:24%;" class="text-center">Growth</th>
+                        <th style="width:24%;" class="text-center">Complete</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Sending Domain Onboarding</th>
+                        <td class="text-center">New domain &amp; HELO setup</td>
+                        <td class="text-center">Multi-domain &amp; tracking SSL</td>
+                        <td class="text-center">Multi-brand domain governance</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Dedicated IPv4 &amp; PTR Verification</th>
+                        <td class="text-center">Single-IP rDNS checks</td>
+                        <td class="text-center">Multi-IP rotation &amp; PTR care</td>
+                        <td class="text-center">Full /29 or /28 pool governance</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">SPF, DKIM Rotation &amp; DMARC</th>
+                        <td class="text-center">Initial DNS &amp; DKIM checks</td>
+                        <td class="text-center">Scheduled DKIM key rotation</td>
+                        <td class="text-center">DMARC review &amp; full alignment</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Bounce, FBL &amp; Suppression Tuning</th>
+                        <td class="text-center">Standard bounce rule setup</td>
+                        <td class="text-center">FBL &amp; suppression maintenance</td>
+                        <td class="text-center">Proactive hygiene &amp; log audits</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">IP Warm-Up &amp; ISP Throttling</th>
+                        <td class="text-center">Warm-up guide documentation</td>
+                        <td class="text-center">Guided 30-day ramp tuning</td>
+                        <td class="text-center">Custom ISP throttle engineering</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Blacklist (RBL) Monitoring</th>
+                        <td class="text-center">On-request reputation check</td>
+                        <td class="text-center">Continuous RBL alerting</td>
+                        <td class="text-center">Alerting &amp; active remediation</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Campaign App &amp; SMTP Relay Care</th>
+                        <td class="text-center">SMTP, REST API key &amp; port help</td>
+                        <td class="text-center">Webhook &amp; app config support</td>
+                        <td class="text-center">Dedicated cluster coordination</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">OS Patching, TLS &amp; Queue Health</th>
+                        <td class="text-center">Scheduled security updates</td>
+                        <td class="text-center">OS, TLS &amp; queue monitoring</td>
+                        <td class="text-center">HA node &amp; backup verification</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td class="text-center">
+                            <a class="btn btn-sm btn-sms-outline rounded-pill px-3" asp-controller="MailServiceEnquiry" asp-action="Index" asp-route-service="mail-management" asp-route-package="essential" asp-fragment="contact-form">Select Essential</a>
+                        </td>
+                        <td class="text-center">
+                            <a class="btn btn-sm btn-sms-outline rounded-pill px-3" asp-controller="MailServiceEnquiry" asp-action="Index" asp-route-service="mail-management" asp-route-package="growth" asp-fragment="contact-form">Select Growth</a>
+                        </td>
+                        <td class="text-center">
+                            <a class="btn btn-sm btn-sms-outline rounded-pill px-3" asp-controller="MailServiceEnquiry" asp-action="Index" asp-route-service="mail-management" asp-route-package="complete" asp-fragment="contact-form">Select Complete</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="small text-secondary mt-2 mb-0 px-1">
+            * Available tasks, response arrangements, and service inclusions depend on your MTA/campaign stack, administrator permissions, and confirmed service scope.
+        </p>
+    </div>
+</section>
+
+<!-- 5. WHO IS IT FOR? & WHY CHOOSE US? (Light Strip: 2-Pill Tab Switcher) -->
+<section class="sms-strip sms-strip-light" id="who-benefits">
+    <div class="container">
+        <div class="text-center mb-5">
+            <ul class="nav sms-pill-tabs" id="managementAudienceApproachTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="mm-who-tab" data-bs-toggle="pill" data-bs-target="#mm-who-pane" type="button" role="tab" aria-controls="mm-who-pane" aria-selected="true">
+                        <i class="bi bi-people-fill me-2"></i> Who Is It For?
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="mm-why-tab" data-bs-toggle="pill" data-bs-target="#mm-why-pane" type="button" role="tab" aria-controls="mm-why-pane" aria-selected="false">
+                        <i class="bi bi-shield-check me-2"></i> Why Choose Us?
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content">
+            <!-- Tab 1: Who Is It For? -->
+            <div class="tab-pane fade show active" id="mm-who-pane" role="tabpanel" aria-labelledby="mm-who-tab">
+                <div class="sms-section-header">
+                    <span class="sms-tag">Mail Management for Your Team</span>
+                    <h2 class="sms-section-title">Deliverability Support Built Around How You Send</h2>
+                    <p class="sms-section-subtitle">Structured MTA and IP pool care tailored to opt-in senders, SaaS platforms, and multi-brand teams.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-bag-check"></i></div>
+                            <h3 class="h5 fw-bold mb-2">E-Commerce &amp; D2C Brands</h3>
+                            <p class="small text-secondary mb-0">Keep transactional receipts and opt-in promotional servers tuned without hiring a full-time MTA engineer.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-code-square"></i></div>
+                            <h3 class="h5 fw-bold mb-2">SaaS &amp; Product Teams</h3>
+                            <p class="small text-secondary mb-0">Keep OTP, billing, and notification SMTP relays patched, authenticated, and monitored around the clock.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-megaphone"></i></div>
+                            <h3 class="h5 fw-bold mb-2">Marketing Agencies</h3>
+                            <p class="small text-secondary mb-0">Manage isolated client sending domains, custom tracking SSLs, and dedicated IP pools cleanly.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-newspaper"></i></div>
+                            <h3 class="h5 fw-bold mb-2">High-Volume Publishers</h3>
+                            <p class="small text-secondary mb-0">Maintain consistent ISP throttling rules, bounce hygiene, and queue throughput for regular editions.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: Why Choose Us? -->
+            <div class="tab-pane fade" id="mm-why-pane" role="tabpanel" aria-labelledby="mm-why-tab">
+                <div class="sms-section-header">
+                    <span class="sms-tag">Our Approach</span>
+                    <h2 class="sms-section-title">Clear Scope. Disciplined Deliverability. Practical Engineering.</h2>
+                    <p class="sms-section-subtitle">Every server change follows agreed permissions, anti-spam hygiene, and clear status reporting.</p>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <div class="col-lg-4 col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-person-check"></i></div>
+                            <h3 class="h5 fw-bold mb-2">Defined Server Access</h3>
+                            <p class="small text-secondary mb-0">We operate strictly within the server, DNS, and MTA permissions agreed with your team.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-check2-square"></i></div>
+                            <h3 class="h5 fw-bold mb-2">Authorised Changes</h3>
+                            <p class="small text-secondary mb-0">IP pool updates, DKIM rotations, and throttle adjustments follow your approved request workflow.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-cpu"></i></div>
+                            <h3 class="h5 fw-bold mb-2">MTA-Aware Engineering</h3>
+                            <p class="small text-secondary mb-0">We evaluate queue depth, ISP deferrals, and bounce patterns before recommending configuration changes.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-chat-left-text"></i></div>
+                            <h3 class="h5 fw-bold mb-2">Clear Communication</h3>
+                            <p class="small text-secondary mb-0">We explain DNS updates needed from your side, completed server tasks, and reputation trends plainly.</p>
+                        </article>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <article class="sms-card">
+                            <div class="sms-icon-box"><i class="bi bi-file-text"></i></div>
+                            <h3 class="h5 fw-bold mb-2">Support With a Defined Scope</h3>
+                            <p class="small text-secondary mb-0">Covered nodes, response windows, and monthly administrative tasks are confirmed upfront.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 6. SELF-MANAGED OR MANAGED COMPARISON (White Strip; ZERO pricing) -->
+<section class="sms-strip sms-strip-white" id="self-vs-managed">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">Comparison</span>
+            <h2 class="sms-section-title">Self-Managed or Managed Mail Server? Pick What Suits You</h2>
+            <p class="sms-section-subtitle">
+                Compare internal MTA administration with structured Ongoing Mail Management from our deliverability team.
+            </p>
+        </div>
+
+        <div class="d-md-none text-end small fw-semibold mb-2" style="color:var(--sms-cyan-dark);">
+            <i class="bi bi-arrow-left-right me-1"></i> Swipe right to compare options
+        </div>
+
+        <div class="sms-table-wrap table-responsive mb-3">
+            <table class="table sms-table">
+                <thead>
+                    <tr>
+                        <th style="width:26%;">Criteria</th>
+                        <th style="width:37%;"><i class="bi bi-sliders me-2 opacity-75"></i> Self-Managed Mail Server</th>
+                        <th style="width:37%;"><i class="bi bi-shield-check me-2 opacity-75"></i> Ongoing Mail Management</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Who administers the MTA &amp; IPs</th>
+                        <td>Your internal DevOps or systems administrator</td>
+                        <td>SuperMailServers engineers handle approved MTA &amp; IP tasks</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">New sending domain &amp; DKIM setup</th>
+                        <td>Configured internally for each new domain or subdomain</td>
+                        <td>Assisted domain onboarding, DKIM keys &amp; SSL tracking CNAMEs</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">IP warm-up &amp; ISP throttling</th>
+                        <td>Daily ramp caps and deferrals tuned manually</td>
+                        <td>Guided 30-day warm-up schedule &amp; ISP-aware rate tuning</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">RBL &amp; bounce monitoring</th>
+                        <td>Checked manually via logs or third-party scripts</td>
+                        <td>Continuous RBL alerting, bounce spike checks &amp; FBL tuning</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">OS patching &amp; TLS certificates</th>
+                        <td>Maintained and renewed directly by your team</td>
+                        <td>Scheduled OS security updates, TLS renewals &amp; queue checks</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Day-to-day operational effort</th>
+                        <td>Ongoing engineering time for routine queue &amp; DNS care</td>
+                        <td>Reduced deliverability ops overhead for your product &amp; marketing teams</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Best suited for</th>
+                        <td>Teams with dedicated in-house Linux/MTA administrators</td>
+                        <td>Businesses wanting accountable deliverability engineering support</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="p-3 rounded-4 bg-light border" style="border-color:var(--sms-border) !important;">
+            <p class="small text-secondary mb-0">
+                <strong style="color:var(--sms-navy);">Note:</strong> Available administration tasks depend on your MTA software, administrator permissions, and confirmed service scope.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 7. HOW MAIL MANAGEMENT WORKS (Light Strip + 5 Numbered Steps) -->
+<section class="sms-strip sms-strip-light" id="how-it-works">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">How Mail Management Works</span>
+            <h2 class="sms-section-title">A Straightforward Process for Ongoing SMTP &amp; IP Care</h2>
+            <p class="sms-section-subtitle">From auditing your sending stack to keeping queues, DNS, and IP reputation clean.</p>
+        </div>
+
+        @{
+            var steps = new (int Num, string Title, string Desc)[]
+            {
+                (1, "Audit Your Sending Setup", "We review your Mail Server tiers, dedicated IPs, sending domains, monthly volume, and campaign software."),
+                (2, "Agree on Scope & Guardrails", "We confirm which MTA, DNS, and warm-up tasks are covered, along with authorised request contacts."),
+                (3, "Configure Monitoring & Access", "We set up RBL checks, bounce/FBL pipelines, and the agreed administrative workflow."),
+                (4, "Handle Requests & Tuning", "Our team executes approved domain additions, DKIM rotations, ISP rate adjustments, and OS patching."),
+                (5, "Report Reputation & Outcomes", "We confirm completed changes and highlight any list hygiene or DNS actions needed from your team.")
+            };
+        }
+
+        <div class="row g-4 justify-content-center">
+            @foreach (var s in steps)
+            {
+                <div class="col-lg-4 col-md-6">
+                    <article class="sms-card">
+                        <span class="sms-step-badge mb-3">@s.Num</span>
+                        <h3 class="h5 fw-bold mb-2">@s.Title</h3>
+                        <p class="small text-secondary mb-0">@s.Desc</p>
+                    </article>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- 8. MAIL MANAGEMENT FAQS (Lavender Base Strip + Pill Tabs) -->
+<section class="sms-strip sms-strip-white" id="faq">
+    <div class="container">
+        <partial name="_FaqTabsPartial" model="Model.FaqSection" />
+    </div>
+</section>
+
+<!-- 9. FINAL CALL TO ACTION (Light Outer + Gradient Banner -> Get in Touch & WhatsApp Us) -->
+<section class="sms-strip sms-strip-light" id="management-cta">
+    <div class="container">
+        <div class="sms-cta-banner">
+            <h2 class="mb-3">Need Help Managing Your SMTP &amp; Campaign Mail Servers?</h2>
+            <p class="mb-4 mx-auto text-white text-opacity-90" style="max-width:660px;">
+                Spend less time babysitting mail queues and DNS records and more time growing your opt-in campaigns. Tell us what support you need, and our team will help scope the right Mail Management plan.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a id="cta-write-btn" class="btn sms-cta-btn-write" href="#management-form">
+                    <i class="bi bi-envelope-fill" style="color:var(--sms-cyan-dark);"></i> Get in Touch
+                </a>
+                <a class="btn sms-cta-btn-wa" href="https://wa.me/917401666633?text=Hi%20SuperMailServers%20team%2C%20I%20need%20assistance%20with%20ongoing%20Mail%20Server%20Management%20and%20deliverability%20care." target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-whatsapp" style="color:#25D366;"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 10. REQUEST MANAGED MAIL SERVER ONBOARDING FORM (Before Footer) -->
+<section class="sms-strip sms-strip-white" id="management-form">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="sms-form-card">
+                    <div class="text-center mb-4">
+                        <h2 class="h2 fw-bold mb-2">Request Managed Mail Server Onboarding</h2>
+                        <p class="text-secondary mb-0">
+                            Tell us your current mail provider and preferred support tier.
+                        </p>
+                    </div>
+
+                    @if (Model.IsSubmittedSuccessfully)
+                    {
+                        <div class="alert alert-success rounded-4 p-4 mb-4" role="alert">
+                            <div class="d-flex align-items-start gap-3">
+                                <i class="bi bi-check-circle-fill fs-2 text-success flex-shrink-0"></i>
+                                <div>
+                                    <h3 class="h5 fw-bold mb-1">Onboarding Request Received</h3>
+                                    <p class="mb-2">@Model.StatusMessage</p>
+                                    @if (!string.IsNullOrEmpty(Model.ReferenceCode))
+                                    {
+                                        <div class="bg-white border rounded-3 px-3 py-2 d-inline-block">
+                                            <small class="text-uppercase text-muted d-block" style="font-size:0.7rem;">Onboarding Reference</small>
+                                            <span class="fw-bold font-monospace fs-5" style="color:var(--sms-navy);">@Model.ReferenceCode</span>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    }
+
+                    @if (!ViewData.ModelState.IsValid)
+                    {
+                        <div class="alert alert-danger rounded-4 mb-4" role="alert">
+                            <strong>Please review the highlighted fields below.</strong>
+                            <div asp-validation-summary="ModelOnly" class="small mt-1 mb-0"></div>
+                        </div>
+                    }
+
+                    <form asp-controller="MailManagement" asp-action="Index" method="post" novalidate>
+                        @Html.AntiForgeryToken()
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label asp-for="FullName" class="form-label fw-bold">Full Name <span class="text-danger">*</span></label>
+                                <input asp-for="FullName" class="form-control" autocomplete="name" required />
+                                <span asp-validation-for="FullName" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="BusinessEmail" class="form-label fw-bold">Email <span class="text-danger">*</span></label>
+                                <input asp-for="BusinessEmail" type="email" class="form-control" autocomplete="email" required />
+                                <span asp-validation-for="BusinessEmail" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="ContactNumber" class="form-label fw-bold">Phone Number <span class="text-danger">*</span></label>
+                                <input asp-for="ContactNumber" type="tel" class="form-control" autocomplete="tel" required />
+                                <span asp-validation-for="ContactNumber" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="CurrentMailProvider" class="form-label fw-bold">Current Mail Provider</label>
+                                <select asp-for="CurrentMailProvider" class="form-select">
+                                    @foreach (var p in Model.ProviderOptions)
+                                    {
+                                        <option value="@p">@p</option>
+                                    }
+                                </select>
+                                <span asp-validation-for="CurrentMailProvider" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="SupportLevel" class="form-label fw-bold">Support Level</label>
+                                <select asp-for="SupportLevel" class="form-select">
+                                    @foreach (var lvl in Model.SupportLevelOptions)
+                                    {
+                                        <option value="@lvl">@lvl</option>
+                                    }
+                                </select>
+                                <span asp-validation-for="SupportLevel" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="WorkloadNotes" class="form-label fw-bold">Mail Server &amp; Deliverability Notes</label>
+                                <textarea asp-for="WorkloadNotes" class="form-control" rows="4" placeholder="MTA or campaign app (if any), number of mail server nodes/IPs, sending domains, or urgent deliverability pain points..."></textarea>
+                                <span asp-validation-for="WorkloadNotes" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="d-grid d-md-flex justify-content-md-center">
+                            <button type="submit" class="btn btn-sms-primary px-5 py-3">
+                                Request Engineer Callback <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

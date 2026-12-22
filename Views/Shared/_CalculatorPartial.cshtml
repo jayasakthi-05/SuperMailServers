@@ -1,0 +1,155 @@
+@using System.Globalization
+@using System.Text.Json
+@using System.Text.RegularExpressions
+@model SuperMailServers.Mvc.Models.MailServiceOffering
+
+@functions {
+    private static decimal ParseMonthlyRate(string? raw)
+    {
+        if (string.IsNullOrWhiteSpace(raw) || raw.Contains("Custom", StringComparison.OrdinalIgnoreCase))
+        {
+            return 0m;
+        }
+        var m = Regex.Match(raw.Replace(",", ""), @"\d+(?:\.\d+)?");
+        return m.Success && decimal.TryParse(m.Value, NumberStyles.Any, CultureInfo.InvariantCulture, out var val)
+            ? val
+            : 0m;
+    }
+}
+
+@{
+    var activePlatform = Model;
+    var activePlan = activePlatform.Packages.FirstOrDefault(p => p.IsHighlighted)
+        ?? activePlatform.Packages.First();
+
+    var initRateInr = ParseMonthlyRate(activePlan.PriceDisplay);
+    var initAnnualInr = initRateInr * 10m;
+    var initEffMonthlyInr = Math.Round(initAnnualInr / 12m);
+    var initSaveInr = (initRateInr * 12m) - initAnnualInr;
+
+    var calcCatalog = new[]
+    {
+        new
+        {
+            slug = activePlatform.Slug,
+            name = activePlatform.Name,
+            unitLabel = "server",
+            packages = activePlatform.Packages.Select(p => new
+            {
+                slug = p.Slug,
+                name = p.Name,
+                throughput = p.ThroughputCapacity,
+                storage = p.StorageCapacity,
+                rateInr = ParseMonthlyRate(p.PriceDisplay),
+                rateUsd = ParseMonthlyRate(p.UsdPriceDisplay),
+                priceDisplay = p.PriceDisplay,
+                usdPriceDisplay = p.UsdPriceDisplay ?? p.PriceDisplay,
+                isCustomQuote = p.PriceDisplay.Contains("Custom", StringComparison.OrdinalIgnoreCase)
+            })
+        }
+    };
+    var calcJson = JsonSerializer.Serialize(calcCatalog);
+}
+
+<div class="sms-section-header">
+    <span class="sms-tag">@activePlatform.Name Sizing &amp; Pricing</span>
+    <h2 class="sms-section-title">Interactive @activePlatform.Name Price Calculator</h2>
+    <p class="sms-section-subtitle">
+        Select your dedicated SMTP &amp; Campaign Mail Server tier and cluster node count to estimate your monthly and annual server investment.
+    </p>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <div class="sms-estimator-card" data-default-service="@activePlatform.Slug" id="sms-calculator-card">
+            <script type="application/json" id="sms-calc-catalog-json">@Html.Raw(calcJson)</script>
+
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-7">
+                    <!-- 1. Platform (Fixed to Current Page matching SuperEmailServers model) -->
+                    <div class="mb-3">
+                        <label class="fw-bold mb-1 d-block">
+                            <i class="bi bi-grid-1x2-fill text-info me-2"></i> Mail Server Platform
+                        </label>
+                        <div class="form-control fw-semibold d-flex align-items-center">@activePlatform.Name</div>
+                        <input type="hidden" id="calc-platform-select" value="@activePlatform.Slug" />
+                    </div>
+
+                    <!-- 2. Server Tier -->
+                    <div class="mb-3">
+                        <label for="calc-plan-select" class="fw-bold mb-1 d-block">
+                            <i class="bi bi-layers-fill text-info me-2"></i> Server Tier &amp; Throughput Edition
+                        </label>
+                        <select id="calc-plan-select" class="form-select fw-semibold">
+                            @foreach (var pkg in activePlatform.Packages)
+                            {
+                                <option value="@pkg.Slug" selected="@(string.Equals(pkg.Slug, activePlan.Slug, StringComparison.OrdinalIgnoreCase))">
+                                    @pkg.Name (@pkg.ThroughputCapacity · @pkg.StorageCapacity)
+                                </option>
+                            }
+                        </select>
+                    </div>
+
+                    <!-- 3. Dedicated Server Nodes Slider -->
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                            <label for="calc-servers-slider" class="fw-bold mb-0">
+                                <i class="bi bi-hdd-rack-fill text-info me-2"></i> Dedicated Mail Servers / Nodes
+                            </label>
+                            <span id="calc-servers-val" class="badge px-2 py-1" style="background:var(--sms-cyan);color:#EFF6FF;font-size:0.82rem;">1 Server</span>
+                        </div>
+                        <input type="range" class="form-range sms-range" id="calc-servers-slider" min="1" max="10" step="1" value="1" />
+                        <div class="d-flex justify-content-between small" style="color:#DDD6FE;">
+                            <span>1 Server</span>
+                            <span>3 Servers</span>
+                            <span>5 Servers</span>
+                            <span>10 Servers</span>
+                        </div>
+                    </div>
+
+                    <!-- 4. Monthly / Yearly Billing Toggle -->
+                    <div class="mb-1">
+                        <label class="fw-bold mb-1 d-block">
+                            <i class="bi bi-calendar2-check-fill text-info me-2"></i> Billing Cycle
+                        </label>
+                        <div class="btn-group w-100" role="group" aria-label="Calculator Billing Cycle">
+                            <button type="button" class="btn btn-outline-light fw-bold sms-billing-btn" data-billing-cycle="monthly" aria-pressed="false">
+                                Monthly
+                            </button>
+                            <button type="button" class="btn btn-info text-white fw-bold sms-billing-btn active" data-billing-cycle="yearly" aria-pressed="true">
+                                Yearly (Save 17% · 2 Months Free)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Estimated Investment Summary Column -->
+                <div class="col-lg-5">
+                    <div class="sms-estimator-summary text-center">
+                        <span class="text-uppercase small fw-bold" style="color:#D8B4FE;letter-spacing:0.08em;">Estimated Investment</span>
+                        <div class="my-3" id="calc-price-wrap">
+                            <span class="fs-2 fw-bold" style="color:#D8B4FE;" id="calc-currency-symbol">₹</span>
+                            <span class="display-4 fw-bold text-white" id="calc-total-price">@initEffMonthlyInr.ToString("N0", CultureInfo.InvariantCulture)</span>
+                            <span class="small" style="color:#EDE9FE;" id="calc-period-label">/ month (annual)</span>
+                        </div>
+                        <div class="small fw-semibold mb-2" style="color:#D8B4FE;" id="calc-yearly-total">
+                            Billed ₹@Math.Round(initAnnualInr).ToString("N0", CultureInfo.InvariantCulture) / year (Save ₹@Math.Round(initSaveInr).ToString("N0", CultureInfo.InvariantCulture) — 2 months free)
+                        </div>
+                        <div class="badge sms-calc-plan-badge px-3 py-2 mb-3 mx-auto text-wrap" id="calc-rec-plan">
+                            @activePlatform.Name — @activePlan.Name
+                        </div>
+                        <p class="small mb-2" style="color:#EDE9FE;" id="calc-per-unit">
+                            Base rate: @activePlan.PriceDisplay · 1 server · @activePlan.ThroughputCapacity · @activePlan.StorageCapacity
+                        </p>
+                        <p class="small mb-4" style="color:#DDD6FE;">
+                            Includes unlimited subscribers, unlimited email lists, segmentation, bounce/unsubscribe handling, preconfigured SMTP &amp; REST API. Excl. 18% GST.
+                        </p>
+                        <a href="/contact?service=@activePlatform.Slug&package=@activePlan.Slug&servers=1#contact-form" class="btn btn-sms-primary w-100 justify-content-center" id="calc-apply-btn">
+                            Start with This Plan <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

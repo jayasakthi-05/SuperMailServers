@@ -1,0 +1,294 @@
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\bin\Debug\net10.0\appsettings.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.staticwebassets.runtime.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.staticwebassets.endpoints.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.exe
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.deps.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.runtimeconfig.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.pdb
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.AssemblyInfoInputs.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.AssemblyInfo.cs
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.csproj.CoreCompileInputs.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.RazorAssemblyInfo.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.RazorAssemblyInfo.cs
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\scopedcss\bundle\SuperMailServers.Mvc.styles.css
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\m8vlhm0m4w-{0}-ab8bqazan5-ab8bqazan5.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\a6sccb4srr-{0}-ajcrdvy8h0-ajcrdvy8h0.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\ebx1oimxp9-{0}-gkzrhqx79e-gkzrhqx79e.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wxsfkxka03-{0}-lkasn3gm09-lkasn3gm09.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\w9kgwi56lp-{0}-89hbokhatx-89hbokhatx.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\e14t6umxf2-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\woo0c1a65v-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\t2howo0vot-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\zer1a82vbk-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\we1zxtcqif-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\b9ctge8pkg-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\4nt59jqqsy-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wm46099pwd-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\xu8qelixa0-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\zcxap38b2n-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mxhtzvvfyr-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\l1zn5is641-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\iu30b9lkdt-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\js01fwhfda-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\hyym9otjn5-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\78fbgkpgg0-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wjara1z426-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mu1ipfwdww-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\7hx55mwtyj-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\hizx9um742-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wooh7dw5fm-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\3wwso0jpun-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\vl9mu8qj44-{0}-06098lyss8-06098lyss8.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mdas2n6lrf-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\6p8twcdtdz-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\o6rc07oa71-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\4ltbvvspta-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\9wfrr5w3lm-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\3lf9f4kxzl-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\majz3tkxq4-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\chccj0vw16-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\xaadp2pk6p-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\eyf890f5xm-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\pu4dtalmnv-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\79m5qeod3p-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\whmzbijjhl-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\7xduyiug7c-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\72q1vlsti3-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\cs1sucx1ob-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mdmti2m3gm-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\rps0ex72f6-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\7dpoc1e66b-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\rtyukv55d3-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\llk26vbju8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\27uv4l2x4b-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\pchwr18u66-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\cobuxc9fnt-{0}-356vix0kms-356vix0kms.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\jzoz5hygtd-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\028bfrnqa2-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\yq71snhrma-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mu85t2u4jx-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\sbn97a4lgi-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\s0hcduvwnn-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\87fv8p5peg-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wvmvk2f0dm-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\7gne42zli3-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\9z5l1g9t52-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\n925ytqk7o-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\35kjw0416j-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\refint\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.pdb
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.genruntimeconfig.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\SuperMailServers\SuperMailServers.Mvc\obj\Debug\net10.0\ref\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\bin\Debug\net10.0\appsettings.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.staticwebassets.endpoints.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.staticwebassets.runtime.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.exe
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.deps.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.runtimeconfig.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\bin\Debug\net10.0\SuperMailServers.Mvc.pdb
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.AssemblyInfoInputs.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.AssemblyInfo.cs
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.csproj.CoreCompileInputs.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.RazorAssemblyInfo.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.RazorAssemblyInfo.cs
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\scopedcss\bundle\SuperMailServers.Mvc.styles.css
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\ebx1oimxp9-{0}-gkzrhqx79e-gkzrhqx79e.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\e14t6umxf2-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\woo0c1a65v-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\t2howo0vot-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\zer1a82vbk-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\we1zxtcqif-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\b9ctge8pkg-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\4nt59jqqsy-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wm46099pwd-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\xu8qelixa0-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\zcxap38b2n-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mxhtzvvfyr-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\l1zn5is641-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\iu30b9lkdt-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\js01fwhfda-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\hyym9otjn5-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\78fbgkpgg0-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wjara1z426-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mu1ipfwdww-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\7hx55mwtyj-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\hizx9um742-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wooh7dw5fm-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\3wwso0jpun-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\vl9mu8qj44-{0}-06098lyss8-06098lyss8.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mdas2n6lrf-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\6p8twcdtdz-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\o6rc07oa71-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\4ltbvvspta-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\9wfrr5w3lm-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\3lf9f4kxzl-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\majz3tkxq4-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\chccj0vw16-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\xaadp2pk6p-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\eyf890f5xm-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\pu4dtalmnv-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\79m5qeod3p-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\whmzbijjhl-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\7xduyiug7c-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\72q1vlsti3-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\cs1sucx1ob-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mdmti2m3gm-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\rps0ex72f6-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\7dpoc1e66b-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\rtyukv55d3-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\llk26vbju8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\27uv4l2x4b-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\pchwr18u66-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\cobuxc9fnt-{0}-356vix0kms-356vix0kms.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\jzoz5hygtd-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\028bfrnqa2-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\yq71snhrma-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\mu85t2u4jx-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\sbn97a4lgi-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\s0hcduvwnn-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\87fv8p5peg-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wvmvk2f0dm-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\7gne42zli3-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\9z5l1g9t52-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\n925ytqk7o-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\35kjw0416j-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\refint\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.pdb
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\SuperMailServers.Mvc.genruntimeconfig.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\ref\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\brain\8d5a184d-389b-47f9-ae0c-f80b8f974e4f\scratch\verify-build\appsettings.Development.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\8d5a184d-389b-47f9-ae0c-f80b8f974e4f\scratch\verify-build\appsettings.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\8d5a184d-389b-47f9-ae0c-f80b8f974e4f\scratch\verify-build\SuperMailServers.Mvc.staticwebassets.runtime.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\8d5a184d-389b-47f9-ae0c-f80b8f974e4f\scratch\verify-build\SuperMailServers.Mvc.staticwebassets.endpoints.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\8d5a184d-389b-47f9-ae0c-f80b8f974e4f\scratch\verify-build\SuperMailServers.Mvc.exe
+C:\Users\SAKTHI\.gemini\antigravity\brain\8d5a184d-389b-47f9-ae0c-f80b8f974e4f\scratch\verify-build\SuperMailServers.Mvc.deps.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\8d5a184d-389b-47f9-ae0c-f80b8f974e4f\scratch\verify-build\SuperMailServers.Mvc.runtimeconfig.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\8d5a184d-389b-47f9-ae0c-f80b8f974e4f\scratch\verify-build\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\brain\8d5a184d-389b-47f9-ae0c-f80b8f974e4f\scratch\verify-build\SuperMailServers.Mvc.pdb
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\a6sccb4srr-{0}-vxhyde6rmn-vxhyde6rmn.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\wxsfkxka03-{0}-imot7ii3tx-imot7ii3tx.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\m8vlhm0m4w-{0}-g1izey1qqq-g1izey1qqq.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers.Mvc\obj\Debug\net10.0\compressed\w9kgwi56lp-{0}-894zro5e2q-894zro5e2q.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\bin\Debug\net10.0\appsettings.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\bin\Debug\net10.0\SuperMailServers.Mvc.staticwebassets.endpoints.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\bin\Debug\net10.0\SuperMailServers.Mvc.staticwebassets.runtime.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\bin\Debug\net10.0\SuperMailServers.Mvc.exe
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\bin\Debug\net10.0\SuperMailServers.Mvc.deps.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\bin\Debug\net10.0\SuperMailServers.Mvc.runtimeconfig.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\bin\Debug\net10.0\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\bin\Debug\net10.0\SuperMailServers.Mvc.pdb
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.AssemblyInfoInputs.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.AssemblyInfo.cs
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.csproj.CoreCompileInputs.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.RazorAssemblyInfo.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.RazorAssemblyInfo.cs
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\scopedcss\bundle\SuperMailServers.Mvc.styles.css
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\m8vlhm0m4w-{0}-g1izey1qqq-g1izey1qqq.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\a6sccb4srr-{0}-vxhyde6rmn-vxhyde6rmn.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\ebx1oimxp9-{0}-gkzrhqx79e-gkzrhqx79e.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\wxsfkxka03-{0}-imot7ii3tx-imot7ii3tx.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\w9kgwi56lp-{0}-894zro5e2q-894zro5e2q.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\e14t6umxf2-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\woo0c1a65v-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\t2howo0vot-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\zer1a82vbk-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\we1zxtcqif-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\b9ctge8pkg-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\4nt59jqqsy-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\wm46099pwd-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\xu8qelixa0-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\zcxap38b2n-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\mxhtzvvfyr-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\l1zn5is641-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\iu30b9lkdt-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\js01fwhfda-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\hyym9otjn5-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\78fbgkpgg0-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\wjara1z426-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\mu1ipfwdww-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\7hx55mwtyj-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\hizx9um742-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\wooh7dw5fm-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\3wwso0jpun-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\vl9mu8qj44-{0}-06098lyss8-06098lyss8.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\mdas2n6lrf-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\6p8twcdtdz-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\o6rc07oa71-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\4ltbvvspta-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\9wfrr5w3lm-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\3lf9f4kxzl-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\majz3tkxq4-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\chccj0vw16-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\xaadp2pk6p-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\eyf890f5xm-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\pu4dtalmnv-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\79m5qeod3p-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\whmzbijjhl-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\7xduyiug7c-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\72q1vlsti3-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\cs1sucx1ob-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\mdmti2m3gm-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\rps0ex72f6-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\7dpoc1e66b-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\rtyukv55d3-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\llk26vbju8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\27uv4l2x4b-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\pchwr18u66-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\cobuxc9fnt-{0}-356vix0kms-356vix0kms.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\jzoz5hygtd-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\028bfrnqa2-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\yq71snhrma-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\mu85t2u4jx-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\sbn97a4lgi-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\s0hcduvwnn-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\87fv8p5peg-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\wvmvk2f0dm-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\7gne42zli3-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\9z5l1g9t52-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\n925ytqk7o-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\compressed\35kjw0416j-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\refint\SuperMailServers.Mvc.dll
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.pdb
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.Mvc.genruntimeconfig.cache
+C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\ref\SuperMailServers.Mvc.dll

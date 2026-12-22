@@ -1,0 +1,185 @@
+@using System.Globalization
+@using System.Text.RegularExpressions
+@model SuperMailServers.Mvc.Models.MailServiceOffering
+
+@functions {
+    private static decimal ParseMonthlyRate(string? raw)
+    {
+        if (string.IsNullOrWhiteSpace(raw) || raw.Contains("Custom", StringComparison.OrdinalIgnoreCase))
+        {
+            return 0m;
+        }
+        var m = Regex.Match(raw.Replace(",", ""), @"\d+(?:\.\d+)?");
+        return m.Success && decimal.TryParse(m.Value, NumberStyles.Any, CultureInfo.InvariantCulture, out var val)
+            ? val
+            : 0m;
+    }
+
+    private static string DetectUnitLabel(string? raw)
+    {
+        if (!string.IsNullOrWhiteSpace(raw) && raw.Contains("server", StringComparison.OrdinalIgnoreCase))
+        {
+            return "server";
+        }
+        return "server";
+    }
+}
+
+@{
+    var maxSavePkg = Model.Packages
+        .Where(p => !p.PriceDisplay.Contains("Custom", StringComparison.OrdinalIgnoreCase))
+        .OrderByDescending(p => ParseMonthlyRate(p.PriceDisplay))
+        .FirstOrDefault();
+    var maxAnnualSaveInr = maxSavePkg != null ? ParseMonthlyRate(maxSavePkg.PriceDisplay) * 2m : 0m;
+    var maxAnnualSaveUsd = maxSavePkg != null ? ParseMonthlyRate(maxSavePkg.UsdPriceDisplay) * 2m : 0m;
+    var maxUnitLabel = DetectUnitLabel(maxSavePkg?.PriceDisplay);
+    var maxSaveInrText = maxAnnualSaveInr > 0
+        ? $"Save up to ₹{Math.Round(maxAnnualSaveInr).ToString("N0", CultureInfo.InvariantCulture)} / {maxUnitLabel} / year"
+        : "Transparent custom annual volume quotes";
+    var maxSaveUsdText = maxAnnualSaveUsd > 0
+        ? $"Save up to ${Math.Round(maxAnnualSaveUsd).ToString("N0", CultureInfo.InvariantCulture)} / {maxUnitLabel} / year"
+        : "Transparent custom annual volume quotes";
+}
+
+<!-- Monthly / Yearly Billing Toggle + 3 Yearly Highlight Pills -->
+<div class="sms-billing-toggle-wrap">
+    <div class="sms-billing-toggle" role="group" aria-label="Billing Cycle Toggle">
+        <button type="button" class="sms-billing-btn" data-billing-cycle="monthly" aria-pressed="false">
+            Monthly
+        </button>
+        <button type="button" class="sms-billing-btn active" data-billing-cycle="yearly" aria-pressed="true">
+            <span>Yearly</span>
+            <span class="sms-yearly-free-badge">Save 17% (2 Months Free)</span>
+        </button>
+    </div>
+
+    <div class="sms-yearly-perks" data-yearly-perks>
+        <div class="sms-yearly-perk-pill">
+            <i class="bi bi-gift" style="color:var(--sms-cyan-dark);"></i>
+            <span>Pay for 10 months, use for 12 (2 Months Free)</span>
+        </div>
+        <div class="sms-yearly-perk-pill">
+            <i class="bi bi-wallet2 text-success"></i>
+            <span data-max-save-inr="@maxSaveInrText" data-max-save-usd="@maxSaveUsdText">@maxSaveInrText</span>
+        </div>
+        <div class="sms-yearly-perk-pill">
+            <i class="bi bi-shield-check" style="color:var(--sms-cyan-dark);"></i>
+            <span>Lock in your price for a full year</span>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 align-items-stretch">
+    @foreach (var pkg in Model.Packages)
+    {
+        var isCustomQuote = pkg.PriceDisplay.Contains("Custom", StringComparison.OrdinalIgnoreCase);
+        var unitLabel = DetectUnitLabel(pkg.PriceDisplay);
+        var monthlyInr = ParseMonthlyRate(pkg.PriceDisplay);
+        var usdRaw = !string.IsNullOrWhiteSpace(pkg.UsdPriceDisplay) ? pkg.UsdPriceDisplay : pkg.PriceDisplay;
+        var monthlyUsd = ParseMonthlyRate(usdRaw);
+
+        var annualInr = monthlyInr * 10m;
+        var fullYearInr = monthlyInr * 12m;
+        var effMonthlyInr = Math.Round(annualInr / 12m);
+        var saveInr = fullYearInr - annualInr;
+
+        <div class="col-xl-3 col-lg-6 col-md-6">
+            <article class="sms-pricing-card @(pkg.IsHighlighted ? "featured" : "")">
+                @if (!string.IsNullOrEmpty(pkg.HighlightBadge))
+                {
+                    <span class="sms-featured-badge">@pkg.HighlightBadge</span>
+                }
+
+                <div class="mb-2">
+                    <h3 class="h4 fw-bold mb-1">@pkg.Name</h3>
+                    <p class="small text-secondary mb-0">@pkg.Tagline</p>
+                </div>
+
+                @if (isCustomQuote)
+                {
+                    <div class="sms-price-box" data-custom-quote="true" data-inr="@pkg.PriceDisplay" data-usd="@usdRaw">
+                        <div class="sms-price-value">@pkg.PriceDisplay</div>
+                        <div class="sms-price-period">@pkg.BillingPeriod</div>
+                    </div>
+                }
+                else
+                {
+                    <div class="sms-price-box"
+                         data-custom-quote="false"
+                         data-unit-label="@unitLabel"
+                         data-inr-monthly="@monthlyInr.ToString(CultureInfo.InvariantCulture)"
+                         data-usd-monthly="@monthlyUsd.ToString(CultureInfo.InvariantCulture)"
+                         data-billing-note="@pkg.BillingPeriod">
+                        <div class="sms-price-value">
+                            <span class="sms-price-amount">₹@effMonthlyInr.ToString("N0", CultureInfo.InvariantCulture)</span>
+                            <span class="fs-6 fw-semibold text-secondary sms-price-unit">/ @unitLabel / month</span>
+                        </div>
+                        <div class="sms-price-billed">
+                            Billed ₹@Math.Round(annualInr).ToString("N0", CultureInfo.InvariantCulture) / year
+                            <span class="sms-price-strike">(₹@Math.Round(fullYearInr).ToString("N0", CultureInfo.InvariantCulture))</span>
+                        </div>
+                        <div class="sms-save-pill">
+                            <i class="bi bi-tag-fill"></i>
+                            <span>Save ₹@Math.Round(saveInr).ToString("N0", CultureInfo.InvariantCulture) — 2 months free (17% off)</span>
+                        </div>
+                        <div class="sms-price-period mt-2">Excl. 18% GST · Paid annually</div>
+                    </div>
+                }
+
+                <div class="sms-spec-grid">
+                    <div>
+                        <span class="sms-spec-label">Mails / Month</span>
+                        <span class="sms-spec-val">@pkg.ThroughputCapacity</span>
+                    </div>
+                    <div>
+                        <span class="sms-spec-label">Hourly / Daily</span>
+                        <span class="sms-spec-val">@pkg.StorageCapacity</span>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="sms-inclusion-pill">
+                        <i class="bi bi-check-circle-fill"></i> @pkg.PlanInclusionBadge
+                    </span>
+                </div>
+
+                <ul class="sms-plan-features">
+                    @foreach (var feat in pkg.IncludedFeatures)
+                    {
+                        <li>
+                            <i class="bi bi-check2-circle"></i>
+                            <span>@feat</span>
+                        </li>
+                    }
+                </ul>
+
+                <div class="sms-plan-meta">
+                    <div><strong>Infrastructure:</strong> @pkg.SecuritySummary</div>
+                    <div class="mt-1"><strong>Provisioning:</strong> @pkg.BackupSummary</div>
+                    <div class="mt-1"><strong>Support:</strong> @pkg.SupportLevel</div>
+                </div>
+
+                <a class="btn @(pkg.IsHighlighted ? "btn-sms-primary" : "btn-sms-outline") w-100 mt-auto"
+                   asp-controller="MailServiceEnquiry"
+                   asp-action="Index"
+                   asp-route-service="@Model.Slug"
+                   asp-route-package="@pkg.Slug"
+                   asp-fragment="contact-form">
+                    Choose This Plan <i class="bi bi-arrow-right"></i>
+                </a>
+            </article>
+        </div>
+    }
+</div>
+
+<div class="mt-4 p-3 p-md-4 rounded-4 bg-white border" style="border-color:var(--sms-border) !important;">
+    <div class="d-flex align-items-start gap-3">
+        <div class="sms-icon-box mb-0 flex-shrink-0" style="width:42px;height:42px;font-size:1.15rem;">
+            <i class="bi bi-info-circle"></i>
+        </div>
+        <div>
+            <h4 class="h6 fw-bold mb-1">Plan &amp; Sending Compliance Scope</h4>
+            <p class="small text-secondary mb-0">@Model.InclusionNote</p>
+        </div>
+    </div>
+</div>

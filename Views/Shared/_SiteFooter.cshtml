@@ -1,0 +1,68 @@
+<footer class="sms-footer" role="contentinfo">
+    <div class="container">
+        <div class="row g-4 justify-content-between">
+            <!-- 1. SuperMailServers (Brand) -->
+            <div class="col-lg-4 col-md-12 mb-3 mb-lg-0">
+                <a class="sms-brand text-white mb-3 d-inline-flex" asp-controller="Home" asp-action="Index">
+                    <span class="sms-brand-mark">
+                        <img src="~/images/logo-mark.svg" alt="SuperMailServers.com logo" width="22" height="22" />
+                    </span>
+                    <span class="sms-brand-text">
+                        <span class="sms-brand-title text-white">Super<em>Mail</em>Servers.com</span>
+                        <span class="sms-brand-badge">Powered by CELEXSA</span>
+                    </span>
+                </a>
+                <p class="mt-2 mb-0 small" style="color:#DDD6FE;max-width:350px;">
+                    SuperMailServers.com delivers dedicated SMTP and email campaign servers built around your sending domains, supported by guided IP warm-up, ongoing mail management, and planned mail migration.
+                </p>
+            </div>
+
+            <!-- 2. Super Suite (SMTP first, FTP second, then remaining) -->
+            <div class="col-lg-3 col-md-4 col-6">
+                <h5>Super Suite</h5>
+                <ul class="sms-footer-links">
+                    <li><a href="https://supermailservers.com/" target="_blank" rel="noopener">SMTP Servers</a></li>
+                    <li><a href="https://superftpservers.com/" target="_blank" rel="noopener">FTP Servers</a></li>
+                    <li><a href="https://supervpsservers.com/" target="_blank" rel="noopener">VPS Servers</a></li>
+                    <li><a href="https://superlinuxservers.com/" target="_blank" rel="noopener">Linux Servers</a></li>
+                    <li><a href="https://superwindowsservers.com/" target="_blank" rel="noopener">Windows Servers</a></li>
+                    <li><a href="https://supercloudservers.com/" target="_blank" rel="noopener">Cloud Servers</a></li>
+                    <li><a href="https://superemailservers.com/" target="_blank" rel="noopener">Email Servers</a></li>
+                </ul>
+            </div>
+
+            <!-- 3. Services -->
+            <div class="col-lg-2 col-md-4 col-6">
+                <h5>Services</h5>
+                <ul class="sms-footer-links">
+                    <li><a asp-controller="MailServer" asp-action="Index">Mail Server</a></li>
+                    <li><a href="/#plans">Plans &amp; Pricing</a></li>
+                    <li><a href="/#calculator">Price Calculator</a></li>
+                    <li><a href="/#features">Deliverability &amp; Auth</a></li>
+                    <li><a href="/#compare">Server Editions</a></li>
+                    <li><a href="/mail-management">Mail Management</a></li>
+                    <li><a href="/mail-migration">Mail Migration</a></li>
+                </ul>
+            </div>
+
+            <!-- 4. Resources -->
+            <div class="col-lg-2 col-md-4 col-12">
+                <h5>Resources</h5>
+                <ul class="sms-footer-links">
+                    <li><a href="/contact">Support</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                    <li><a href="/#faq">FAQ</a></li>
+                    <li><a href="/privacy-policy">Privacy &amp; Policy</a></li>
+                    <li><a href="/terms-and-conditions">Terms &amp; Conditions</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="sms-footer-bottom">
+            <span>&copy; <span id="yr">@DateTime.UtcNow.Year</span> SuperMailServers.com. All rights reserved.</span>
+            <div>
+                <span style="color:#DDD6FE;">Powered by <a href="https://www.celexsa.com/" target="_blank" rel="noopener" style="color:#C4B5FD;font-weight:700;">CELEXSA</a></span>
+            </div>
+        </div>
+    </div>
+</footer>

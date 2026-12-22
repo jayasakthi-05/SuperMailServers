@@ -1,0 +1,180 @@
+@using System.Text.Json
+@model SuperMailServers.Mvc.Models.MailServiceEnquiryViewModel
+@{
+    var catalogPayload = Model.AvailableServices.Select(s => new
+    {
+        slug = s.Slug,
+        name = s.Name,
+        packages = s.Packages.Select(p => new
+        {
+            slug = p.Slug,
+            name = p.Name,
+            priceDisplay = p.PriceDisplay,
+            usdPriceDisplay = p.UsdPriceDisplay ?? p.PriceDisplay,
+            billingPeriod = p.BillingPeriod,
+            planInclusionBadge = p.PlanInclusionBadge
+        })
+    });
+    var selectedServiceObj = Model.AvailableServices.FirstOrDefault(s => s.Slug == Model.SelectedServiceSlug)
+        ?? Model.AvailableServices.First();
+    var isEmbedded = !string.IsNullOrWhiteSpace(Model.ReturnUrl);
+    var useH2Heading = isEmbedded || (ViewData["UseH2ForForm"] as bool? == true);
+    var showSelectedPrefix = Model.HasPreselectedSolution;
+}
+
+<div class="sms-form-card">
+    <div class="text-center mb-4">
+        <span class="sms-tag">Direct Setup</span>
+        @if (useH2Heading)
+        {
+            <h2 class="h2 fw-bold mb-2">Get started</h2>
+        }
+        else
+        {
+            <h1 class="h2 fw-bold mb-2">Get started</h1>
+        }
+        <p class="text-secondary mb-0">
+            Tell us about your sending volume and server needs and our SMTP engineering team will configure your environment and answer your questions. Fields marked <span class="text-danger">*</span> are required.
+        </p>
+    </div>
+
+    @if (Model.IsSubmittedSuccessfully)
+    {
+        <div class="alert alert-success rounded-4 p-4 mb-4" role="alert">
+            <div class="d-flex align-items-start gap-3">
+                <i class="bi bi-check-circle-fill fs-2 text-success flex-shrink-0"></i>
+                <div>
+                    <h3 class="h5 fw-bold mb-1">Enquiry Submitted Successfully</h3>
+                    <p class="mb-2">@Model.StatusMessage</p>
+                    @if (!string.IsNullOrEmpty(Model.ReferenceCode))
+                    {
+                        <div class="bg-white border rounded-3 px-3 py-2 d-inline-block">
+                            <small class="text-uppercase text-muted d-block" style="font-size:0.7rem;">Enquiry Reference</small>
+                            <span class="fw-bold font-monospace fs-5" style="color:var(--sms-navy);">@Model.ReferenceCode</span>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    }
+
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="alert alert-danger rounded-4 mb-4" role="alert">
+            <strong>Please review the highlighted fields below.</strong>
+            <div asp-validation-summary="ModelOnly" class="small mt-1 mb-0"></div>
+        </div>
+    }
+
+    <div class="sms-selected-summary mb-4">
+        <div class="row g-3 align-items-center">
+            <div class="col-md-4">
+                <small class="text-uppercase fw-bold d-block" style="color:var(--sms-cyan-dark);font-size:0.7rem;">@(showSelectedPrefix ? "Selected Mail Solution" : "Mail Solution")</small>
+                <span id="summary-service-name" class="fw-bold fs-6" style="color:var(--sms-navy);">@Model.ResolvedServiceName</span>
+            </div>
+            <div class="col-md-4">
+                <small class="text-uppercase fw-bold d-block" style="color:var(--sms-cyan-dark);font-size:0.7rem;">@(showSelectedPrefix ? "Selected Pricing Package" : "Pricing Package")</small>
+                <span id="summary-package-name" class="fw-bold fs-6" style="color:var(--sms-navy);">@Model.ResolvedPackageName</span>
+            </div>
+            <div class="col-md-4">
+                <small class="text-uppercase fw-bold d-block" style="color:var(--sms-cyan-dark);font-size:0.7rem;">@(showSelectedPrefix ? "Selected Package Price" : "Package Price")</small>
+                <span id="summary-package-price" class="fw-bold fs-6" style="color:var(--sms-navy);" data-inr="@Model.ResolvedPackagePrice" data-usd="@Model.ResolvedPackageUsdPrice">@Model.ResolvedPackagePrice</span>
+                <small id="summary-billing-period" class="d-block text-secondary">@Model.ResolvedBillingPeriod</small>
+            </div>
+        </div>
+        <div class="mt-2 pt-2 border-top small fw-semibold" style="border-color:rgba(10,88,202,0.25) !important;color:var(--sms-success);">
+            <i class="bi bi-check-circle-fill me-1"></i>
+            <span id="summary-inclusion-note">@Model.ResolvedInclusionBadge</span>
+        </div>
+    </div>
+
+    <form asp-controller="MailServiceEnquiry" asp-action="Index" method="post" id="smsEnquiryForm" novalidate>
+        @Html.AntiForgeryToken()
+        <input asp-for="ReturnUrl" type="hidden" />
+        <input asp-for="HasPreselectedSolution" type="hidden" />
+        <input asp-for="ServersRequired" type="hidden" />
+
+        <h3 class="h6 text-uppercase fw-bold mb-3" style="color:var(--sms-cyan-dark);letter-spacing:0.06em;">1. @(showSelectedPrefix ? "Selected Solution" : "Solution")</h3>
+        <div class="row g-3 mb-4">
+            <div class="col-md-6">
+                <label asp-for="SelectedServiceSlug" class="form-label fw-bold">@(showSelectedPrefix ? "Selected Mail Solution" : "Mail Solution") <span class="text-danger">*</span></label>
+                @if (isEmbedded)
+                {
+                    <div class="form-control fw-semibold d-flex align-items-center bg-light" style="color:var(--sms-navy);">@selectedServiceObj.Name</div>
+                    <input type="hidden" asp-for="SelectedServiceSlug" id="SelectedServiceSlug" value="@selectedServiceObj.Slug" />
+                }
+                else
+                {
+                    <select asp-for="SelectedServiceSlug" class="form-select" id="SelectedServiceSlug" required>
+                        @foreach (var svc in Model.AvailableServices)
+                        {
+                            <option value="@svc.Slug">@svc.Name</option>
+                        }
+                    </select>
+                }
+                <span asp-validation-for="SelectedServiceSlug" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="SelectedPackageSlug" class="form-label fw-bold">@(showSelectedPrefix ? "Selected Pricing Package" : "Pricing Package")</label>
+                <select asp-for="SelectedPackageSlug" class="form-select" id="SelectedPackageSlug">
+                    @foreach (var pkg in selectedServiceObj.Packages)
+                    {
+                        <option value="@pkg.Slug">@pkg.Name (@pkg.PriceDisplay)</option>
+                    }
+                </select>
+                <span asp-validation-for="SelectedPackageSlug" class="text-danger small"></span>
+            </div>
+        </div>
+
+        <h3 class="h6 text-uppercase fw-bold mb-3" style="color:var(--sms-cyan-dark);letter-spacing:0.06em;">2. Business Contact Details</h3>
+        <div class="row g-3 mb-4">
+            <div class="col-md-6">
+                <label asp-for="FullName" class="form-label fw-bold">Full Name <span class="text-danger">*</span></label>
+                <input asp-for="FullName" class="form-control" autocomplete="name" placeholder="e.g. Rajesh Kumar" required />
+                <span asp-validation-for="FullName" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="BusinessEmail" class="form-label fw-bold">Email <span class="text-danger">*</span></label>
+                <input asp-for="BusinessEmail" type="email" class="form-control" autocomplete="email" placeholder="name@@company.com" required />
+                <span asp-validation-for="BusinessEmail" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="ContactNumber" class="form-label fw-bold">Phone Number <span class="text-danger">*</span></label>
+                <input asp-for="ContactNumber" type="tel" class="form-control" autocomplete="tel" placeholder="+91 74016 66633" required />
+                <span asp-validation-for="ContactNumber" class="text-danger small"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="CompanyName" class="form-label fw-bold">Company Name</label>
+                <input asp-for="CompanyName" class="form-control" autocomplete="organization" placeholder="Company or organization" />
+                <span asp-validation-for="CompanyName" class="text-danger small"></span>
+            </div>
+
+            <div class="col-12">
+                <label asp-for="AdditionalRequirements" class="form-label fw-bold">Message</label>
+                <textarea asp-for="AdditionalRequirements" class="form-control" rows="4" placeholder="Share your sending domain, estimated monthly email volume, IP warm-up needs or technical requirements..."></textarea>
+                <span asp-validation-for="AdditionalRequirements" class="text-danger small"></span>
+            </div>
+        </div>
+
+        <div class="form-check mb-4">
+            <input asp-for="ConsentAccepted" class="form-check-input" type="checkbox" id="ConsentAccepted" />
+            <label class="form-check-label small" for="ConsentAccepted">
+                I would like to be contacted about my enquiry, and to receive service updates from SuperMailServers by email and WhatsApp.
+            </label>
+        </div>
+
+        <div class="d-grid d-md-flex justify-content-md-center">
+            <button type="submit" class="btn btn-sms-primary px-5 py-3">
+                Get started <i class="bi bi-arrow-right"></i>
+            </button>
+        </div>
+    </form>
+
+    <script id="sms-catalog-json" type="application/json">
+        @Html.Raw(JsonSerializer.Serialize(catalogPayload))
+    </script>
+</div>

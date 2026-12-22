@@ -1,0 +1,70 @@
+@{
+    var path = (Context.Request.Path.Value ?? string.Empty).ToLowerInvariant();
+    var isMailServer = path == "/" || path.StartsWith("/mailserver") || path.StartsWith("/mail-server");
+    var isManagement = path.StartsWith("/mail-management") || path.StartsWith("/mailmanagement");
+    var isMigration = path.StartsWith("/mail-migration") || path.StartsWith("/mailmigration");
+    var isContact = path.StartsWith("/contact") || path.StartsWith("/mailserviceenquiry");
+}
+<div class="sms-top-bar">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <div class="d-flex flex-wrap align-items-center gap-2 gap-md-3">
+            <span><i class="bi bi-send-check text-info me-1"></i> Dedicated SMTP &amp; Campaign Mail Servers</span>
+            <span class="d-none d-md-inline opacity-50">|</span>
+            <span class="d-none d-md-inline"><i class="bi bi-shield-check text-info me-1"></i> SPF · DKIM · DMARC · PTR Ready</span>
+            <span class="d-none d-lg-inline opacity-50">|</span>
+            <span class="d-none d-lg-inline"><i class="bi bi-headset text-info me-1"></i> 24x7 Support</span>
+        </div>
+        <div class="d-flex align-items-center gap-2 gap-sm-3 ms-auto">
+            <a href="tel:+917401666633" class="text-light fw-bold">
+                <i class="bi bi-telephone-fill text-info me-1"></i> <span class="d-none d-sm-inline">24x7 Sales: </span>+91 7401 6666 33
+            </a>
+            <span class="opacity-50">|</span>
+            <div class="btn-group btn-group-sm" role="group" aria-label="Currency Switcher">
+                <button type="button" class="btn btn-primary btn-sm px-2 py-0 sms-currency-btn active" data-currency="INR" aria-pressed="true">₹ INR</button>
+                <button type="button" class="btn btn-outline-primary btn-sm px-2 py-0 sms-currency-btn text-white" data-currency="USD" aria-pressed="false">$ USD</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark sms-navbar">
+        <div class="container">
+            <a class="navbar-brand sms-brand" asp-controller="Home" asp-action="Index" aria-label="SuperMailServers.com home">
+                <span class="sms-brand-mark">
+                    <img src="~/images/logo-mark.svg" alt="SuperMailServers.com logo" width="22" height="22" />
+                </span>
+                <span class="sms-brand-text">
+                    <span class="sms-brand-title">Super<em>Mail</em>Servers.com</span>
+                    <span class="sms-brand-badge">Powered by CELEXSA</span>
+                </span>
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#smsNavbar" aria-controls="smsNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="smsNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link @(isMailServer ? "active" : "")" asp-controller="MailServer" asp-action="Index">Mail Server</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link @(isManagement ? "active" : "")" href="/mail-management">Mail Management</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link @(isMigration ? "active" : "")" href="/mail-migration">Mail Migration</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link @(isContact ? "active" : "")" href="/contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center mt-2 mt-lg-0">
+                    <a class="btn btn-sms-primary" href="/contact#contact-form">
+                        Get Started <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>

@@ -1,0 +1,739 @@
+@model SuperMailServers.Mvc.Models.MailServerPageViewModel
+@{
+    ViewData["Title"] = "SMTP & Email Campaign Mail Servers | SuperMailServers.com";
+    ViewData["Description"] = "Dedicated SMTP and email campaign servers built for high-volume opt-in delivery. Explore server tiers, interactive calculator, IP warm-up, deliverability stack and FAQs.";
+
+    var waMessage = "Hi SuperMailServers team, I would like to enquire about Dedicated SMTP / Email Campaign Mail Server infrastructure for my sending domain.";
+    var waHref = $"https://wa.me/917401666633?text={Uri.EscapeDataString(waMessage)}";
+}
+
+<!-- 1. HERO SECTION (2-Column Split + Hero Server Visual & Bottom 3-Step Onboarding Stepper) -->
+<section class="sms-hero" id="overview">
+    <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-lg-6">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                    <img src="@Model.Service.LogoImagePath" alt="@Model.Service.Name logo" class="sms-svc-logo-hero" />
+                    <span class="sms-tag mb-0">
+                        <i class="bi @Model.Service.IconClass"></i> Dedicated SMTP &amp; Campaign Servers
+                    </span>
+                </div>
+                <h1 class="sms-hero-title">@Model.Service.OverviewHeading</h1>
+                <p class="sms-hero-desc">@Model.Service.OverviewBody</p>
+
+                <div class="d-flex flex-wrap gap-3">
+                    <a class="btn btn-sms-primary" href="#plans">
+                        View Mail Server Plans <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="sms-hero-trust">
+                    <span><i class="bi bi-check-circle-fill me-1"></i> Dedicated IPv4 &amp; PTR (rDNS)</span>
+                    <span><i class="bi bi-check-circle-fill me-1"></i> SMTP Relay, REST API &amp; Campaigns</span>
+                    <span><i class="bi bi-check-circle-fill me-1"></i> SPF, DKIM &amp; DMARC alignment</span>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="sms-hero-media-card">
+                    <img src="@Model.Service.HeroImagePath" alt="SuperMailServers dedicated SMTP and email campaign infrastructure" class="sms-hero-media-img" />
+                    <div class="sms-hero-top-pill">
+                        <span class="d-inline-flex align-items-center gap-2">
+                            <img src="@Model.Service.LogoImagePath" alt="@Model.Service.Name logo" class="sms-svc-logo-pill" />
+                            <span>@Model.Service.Name</span>
+                        </span>
+                        <span class="sms-pill-stat"><i class="bi bi-shield-check me-1"></i> IP &amp; Domain Authenticated</span>
+                    </div>
+                    <div class="sms-hero-bottom-stepper">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge text-uppercase" style="background:var(--sms-cyan);font-size:0.65rem;">Onboarding Flow</span>
+                            <small class="text-light opacity-75">3 Simple Steps</small>
+                        </div>
+                        <div class="sms-stepper-grid">
+                            <a href="#plans" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">1</span>
+                                <div class="fw-bold">Choose Plan</div>
+                                <div class="opacity-75">Select volume &amp; IPs</div>
+                            </a>
+                            <a href="#features" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">2</span>
+                                <div class="fw-bold">Authenticate DNS</div>
+                                <div class="opacity-75">Publish PTR, SPF &amp; DKIM</div>
+                            </a>
+                            <a href="#management" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">3</span>
+                                <div class="fw-bold">Warm Up &amp; Send</div>
+                                <div class="opacity-75">Campaigns, SMTP &amp; API live</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 2. KEY BENEFITS SECTION (White Strip, Centered Header + 3x2 Benefit Grid) -->
+<section class="sms-strip sms-strip-white pt-4" id="benefits">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">Key Benefits</span>
+            <h2 class="sms-section-title">Why Choose Dedicated SMTP &amp; Campaign Mail Servers?</h2>
+            <p class="sms-section-subtitle">@Model.Service.ShortDescription</p>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var b in Model.Service.Benefits)
+            {
+                <div class="col-lg-4 col-md-6">
+                    <article class="sms-card">
+                        <div class="sms-icon-box"><i class="bi @b.IconClass"></i></div>
+                        <h3 class="h5 fw-bold mb-2">@b.Title</h3>
+                        <p class="small text-secondary mb-0">@b.Description</p>
+                    </article>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- 3. PLANS & PRICING SECTION (Light Cyan Strip + Billing Toggle + 3 Pricing Cards + Custom Quote Banner) -->
+<section class="sms-strip sms-strip-cyan" id="plans">
+    <div class="container">
+        <div class="sms-section-header">
+            <span class="sms-tag">@Model.Service.Name Plans &amp; Pricing</span>
+            <h2 class="sms-section-title">Clear Pricing Built for SMTP &amp; Campaign Volume</h2>
+            <p class="sms-section-subtitle">@Model.Service.InclusionNote Switch between ₹ INR and $ USD in the top bar.</p>
+        </div>
+
+        <partial name="_PricingCardsPartial" model="Model.Service" />
+
+        <div class="sms-custom-quote-banner">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <span class="badge px-3 py-1 mb-2" style="background:var(--sms-cyan);color:#ffffff;">Custom SMTP Architecture</span>
+                    <h3 class="fw-bold mb-2 text-white">Need dedicated /28 IP pools, separated transactional relays, or higher volume?</h3>
+                    <p class="mb-0" style="color:#DDD6FE;">
+                        We architect multi-node Mail Server clusters, custom IPv4 subnets, ISP-throttled MTA routing and white-label campaign portals tailored to your opt-in sending volume.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="#calculator" class="btn btn-sms-primary">
+                        <i class="bi bi-calculator"></i> Calculate Custom Price
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 4. INTERACTIVE MAIL SERVER PRICE CALCULATOR (White Strip + Dark Navy Calculator Card) -->
+<section class="sms-strip sms-strip-white" id="calculator">
+    <div class="container">
+        <partial name="_CalculatorPartial" model="Model.Service" />
+    </div>
+</section>
+
+<!-- 5. MAIL MANAGEMENT & MAIL MIGRATION TABS (Light Strip + 2-Pill Switcher) -->
+<section class="sms-strip sms-strip-light" id="management">
+    <div class="container">
+        <div class="text-center mb-5">
+            <ul class="nav sms-pill-tabs" id="serviceManagementTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="mgmt-admin-tab" data-bs-toggle="pill" data-bs-target="#mgmt-admin-pane" type="button" role="tab" aria-controls="mgmt-admin-pane" aria-selected="true">
+                        <i class="bi bi-gear-fill me-2"></i> Mail Management
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="mgmt-migration-tab" data-bs-toggle="pill" data-bs-target="#mgmt-migration-pane" type="button" role="tab" aria-controls="mgmt-migration-pane" aria-selected="false">
+                        <i class="bi bi-arrow-left-right me-2"></i> Mail Migration
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content">
+            <!-- Tab 1: Server Management -->
+            <div class="tab-pane fade show active" id="mgmt-admin-pane" role="tabpanel" aria-labelledby="mgmt-admin-tab">
+                <div class="sms-section-header">
+                    <span class="sms-tag">Management Level</span>
+                    <h2 class="sms-section-title">Choose Your Level of Management</h2>
+                    <p class="sms-section-subtitle">Operate your SMTP &amp; campaign stack directly with internal DevOps/marketing staff or add ongoing Managed Deliverability Care.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="sms-card d-flex flex-column" style="border-width:2px;border-color:var(--sms-border-strong);background:linear-gradient(160deg,var(--sms-light-bg) 0%,var(--sms-white) 100%);">
+                            <div>
+                                <span class="sms-tag mb-3"><i class="bi bi-sliders me-1"></i> Self-Managed</span>
+                                <h3 class="h3 fw-bold mb-2">Direct MTA &amp; Campaign Control</h3>
+                                <p class="text-secondary mb-3">Ideal for engineering and growth teams who want full administrative access over sending domains, SMTP credentials, APIs and campaign lists.</p>
+                            </div>
+                            <ul class="sms-plan-features">
+                                <li><i class="bi bi-check2-circle"></i><span>Full access to SMTP relay, queue metrics &amp; campaign UI</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>Manage sending domains, tracking links &amp; rate limits anytime</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>Published PTR, SPF, DKIM &amp; DMARC setup documentation</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>Scale server resources and dedicated IPs as lists expand</span></li>
+                            </ul>
+                            <a class="btn btn-sms-primary w-100 mt-auto" href="#plans">Choose a Plan</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="sms-card d-flex flex-column" style="border-width:2px;border-color:var(--sms-cyan);background:linear-gradient(160deg,var(--sms-cyan-bg) 0%,var(--sms-white) 100%);">
+                            <div>
+                                <span class="sms-tag mb-3"><i class="bi bi-shield-check me-1"></i> Fully Managed</span>
+                                <h3 class="h3 fw-bold mb-2">Ongoing SMTP &amp; Deliverability Care</h3>
+                                <p class="text-secondary mb-3">Ideal for organisations that want proactive deliverability engineering, RBL monitoring, ISP throttling updates and MTA maintenance handled by specialists.</p>
+                            </div>
+                            <ul class="sms-plan-features">
+                                <li><i class="bi bi-check2-circle"></i><span>Guided 30-day IP warm-up schedule &amp; ISP ramp tuning</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>Continuous blacklist (RBL), bounce-rate &amp; FBL monitoring</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>OS security patching, MTA tuning &amp; queue health checks</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>DMARC reporting, DKIM rotation &amp; domain onboarding help</span></li>
+                            </ul>
+                            <a class="btn btn-sms-primary w-100 mt-auto" href="/mail-management">
+                                Explore Mail Management Services <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: ESP Migration & IP Warm-Up -->
+            <div class="tab-pane fade" id="mgmt-migration-pane" role="tabpanel" aria-labelledby="mgmt-migration-tab">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <span class="sms-tag">Planned Transition</span>
+                        <h2 class="sms-section-title">Migrate From Shared ESPs &amp; Warm Up Cleanly</h2>
+                        <p class="text-secondary mb-4">
+                            Moving off expensive per-subscriber SaaS ESPs or congested shared SMTP relays? Our engineers help export suppression lists, prepare your dedicated @Model.Service.Name node, align DNS records and execute a safe volume ramp-up.
+                        </p>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6">
+                                <div class="sms-card p-3">
+                                    <div class="sms-icon-box mb-2" style="width:38px;height:38px;font-size:1rem;"><i class="bi bi-telephone-inbound"></i></div>
+                                    <div class="fw-bold small mb-1" style="color:var(--sms-navy);">Direct Phone Support</div>
+                                    <a href="tel:+917401666633" class="fw-bold small text-decoration-none" style="color:var(--sms-cyan-dark);">+91 7401 6666 33</a>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="sms-card p-3">
+                                    <div class="sms-icon-box mb-2" style="width:38px;height:38px;font-size:1rem;"><i class="bi bi-envelope-check"></i></div>
+                                    <div class="fw-bold small mb-1" style="color:var(--sms-navy);">Enquiry &amp; Support Desk</div>
+                                    <a href="/contact#contact-form" class="small fw-semibold text-decoration-none" style="color:var(--sms-cyan-dark);">Submit Enquiry Form <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-4 border" style="background:var(--sms-light-bg);border-color:rgba(109,40,217,0.35) !important;">
+                            <div class="fw-bold mb-1" style="color:var(--sms-cyan-dark);"><i class="bi bi-box-arrow-in-right me-1"></i> Planning a smooth SMTP or campaign cutover?</div>
+                            <p class="small text-secondary mb-3">
+                                We help transfer opt-in segments, global suppression/bounce lists and SMTP integrations with a controlled warm-up plan to protect sender reputation.
+                            </p>
+                            <a class="btn btn-sms-primary" href="/mail-migration">
+                                View Migration Services &amp; Request Move <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="sms-card p-4 p-md-5">
+                            <h3 class="h5 fw-bold mb-4">How Our Onboarding &amp; Warm-Up Works</h3>
+                            <div class="sms-step-row">
+                                <span class="sms-step-badge">1</span>
+                                <div>
+                                    <div class="fw-bold">Volume &amp; List Hygiene Audit</div>
+                                    <small class="text-secondary">Share your monthly volume, sending apps and opt-in list segments. We verify bounce/suppression hygiene before cutover.</small>
+                                </div>
+                            </div>
+                            <div class="sms-step-row">
+                                <span class="sms-step-badge">2</span>
+                                <div>
+                                    <div class="fw-bold">Provision Node &amp; Dedicated IPs</div>
+                                    <small class="text-secondary">We provision your private Mail Server, assign clean IPv4 addresses and verify reverse DNS (PTR) and HELO records.</small>
+                                </div>
+                            </div>
+                            <div class="sms-step-row">
+                                <span class="sms-step-badge">3</span>
+                                <div>
+                                    <div class="fw-bold">Authenticate DNS &amp; Tracking</div>
+                                    <small class="text-secondary">SPF, 2048-bit RSA DKIM, DMARC alignment, bounce mailboxes and SSL-enabled custom tracking CNAMEs are verified.</small>
+                                </div>
+                            </div>
+                            <div class="sms-step-row">
+                                <span class="sms-step-badge">4</span>
+                                <div>
+                                    <div class="fw-bold">Staged Warm-Up &amp; Full Traffic</div>
+                                    <small class="text-secondary">Begin with your highest-engagement subscribers and transactional flows, ramping daily limits smoothly to full campaign scale.</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 6. DELIVERABILITY & SECURITY, WHAT IS INCLUDED & WHO IS THIS FOR (White Strip + 3-Pill Tabs) -->
+<section class="sms-strip sms-strip-white" id="features">
+    <div class="container">
+        <div class="text-center mb-5">
+            <ul class="nav sms-pill-tabs" id="serviceFeatureTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="svc-security-tab" data-bs-toggle="pill" data-bs-target="#svc-security-pane" type="button" role="tab" aria-controls="svc-security-pane" aria-selected="true">
+                        <i class="bi bi-shield-check me-2"></i> Security &amp; Reliability
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="svc-features-tab" data-bs-toggle="pill" data-bs-target="#svc-features-pane" type="button" role="tab" aria-controls="svc-features-pane" aria-selected="false">
+                        <i class="bi bi-grid-fill me-2"></i> What Is Included
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="svc-audience-tab" data-bs-toggle="pill" data-bs-target="#svc-audience-pane" type="button" role="tab" aria-controls="svc-audience-pane" aria-selected="false">
+                        <i class="bi bi-people-fill me-2"></i> Who Is This For?
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content">
+            <!-- Tab 1: Security & Reliability -->
+            <div class="tab-pane fade show active" id="svc-security-pane" role="tabpanel" aria-labelledby="svc-security-tab">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <span class="sms-tag">Security &amp; Reliability</span>
+                        <h2 class="sms-section-title">Practical Protection &amp; Reliable Delivery Infrastructure</h2>
+                        <p class="text-secondary mb-4">
+                            Strong delivery starts with clean authentication, isolated sending IPs and disciplined list hygiene. SuperMailServers configures every technical guardrail before your first campaign leaves the queue.
+                        </p>
+
+                        <div class="d-flex gap-3 mb-3">
+                            <div class="sms-icon-box flex-shrink-0 mb-0"><i class="bi bi-hdd-network"></i></div>
+                            <div>
+                                <h3 class="h6 fw-bold mb-1">Dedicated IPv4, rDNS (PTR) &amp; Pool Isolation</h3>
+                                <p class="small text-secondary mb-0">Each IPv4 carries verified forward-confirmed reverse DNS matching your mail server hostname, isolating your IP reputation from unrelated senders.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3 mb-3">
+                            <div class="sms-icon-box flex-shrink-0 mb-0"><i class="bi bi-patch-check"></i></div>
+                            <div>
+                                <h3 class="h6 fw-bold mb-1">SPF, DKIM, DMARC &amp; SSL Tracking Domains</h3>
+                                <p class="small text-secondary mb-0">2048-bit RSA DKIM signing paired with aligned SPF, DMARC policies and branded HTTPS open/click tracking domains.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3">
+                            <div class="sms-icon-box flex-shrink-0 mb-0"><i class="bi bi-shield-exclamation"></i></div>
+                            <div>
+                                <h3 class="h6 fw-bold mb-1">API Keys, Bounce, FBL &amp; Rate-Limit Guardrails</h3>
+                                <p class="small text-secondary mb-0">Scoped REST API key authentication, TLS 1.3 transport, automated hard-bounce suppression, real-time webhook alerts and ISP-aware throttling protect sender health.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="sms-card p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3 pb-3 border-bottom" style="border-color:var(--sms-border) !important;">
+                                <div>
+                                    <small class="text-uppercase fw-bold" style="color:var(--sms-cyan-dark);letter-spacing:0.06em;">Platform Architecture</small>
+                                    <h3 class="h4 fw-bold mb-0">@Model.Service.Name at a Glance</h3>
+                                </div>
+                                <i class="bi bi-shield-lock-fill fs-2" style="color:var(--sms-cyan);"></i>
+                            </div>
+                            <div class="row g-3">
+                                @foreach (var spec in Model.Service.TechSpecs.Take(6))
+                                {
+                                    <div class="col-6">
+                                        <div class="sms-stat-tile">
+                                            <div class="fw-bold fs-6 mb-1" style="color:var(--sms-navy);">@spec.Title</div>
+                                            <small class="text-secondary d-block">@spec.Description</small>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: What Is Included -->
+            <div class="tab-pane fade" id="svc-features-pane" role="tabpanel" aria-labelledby="svc-features-tab">
+                <div class="sms-section-header">
+                    <span class="sms-tag">Capabilities In Detail</span>
+                    <h2 class="sms-section-title">What Is Included With Every @Model.Service.Name Plan</h2>
+                    <p class="sms-section-subtitle">Core capabilities available across @Model.Service.Name editions (exact IP counts and storage depend on your confirmed tier).</p>
+                </div>
+
+                <div class="row g-3">
+                    @foreach (var feat in Model.Service.KeyFeatures)
+                    {
+                        <div class="col-lg-6">
+                            <div class="sms-card p-3 d-flex align-items-center gap-3">
+                                <div class="sms-icon-box mb-0 flex-shrink-0" style="width:42px;height:42px;font-size:1.1rem;">
+                                    <i class="bi bi-check2-circle"></i>
+                                </div>
+                                <div class="fw-semibold" style="color:var(--sms-navy);">@feat</div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <!-- Tab 3: Who Is This For? -->
+            <div class="tab-pane fade" id="svc-audience-pane" role="tabpanel" aria-labelledby="svc-audience-tab">
+                <div class="sms-section-header">
+                    <span class="sms-tag">Ideal Use Cases</span>
+                    <h2 class="sms-section-title">Who Is @Model.Service.Name Built For?</h2>
+                    <p class="sms-section-subtitle">@Model.Service.BestSuitedFor</p>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    @foreach (var aud in Model.Service.Audiences)
+                    {
+                        <div class="col-lg-4 col-md-6">
+                            <article class="sms-card">
+                                <div class="sms-icon-box"><i class="bi @aud.IconClass"></i></div>
+                                <h3 class="h5 fw-bold mb-2">@aud.Title</h3>
+                                <p class="small text-secondary mb-0">@aud.Description</p>
+                            </article>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 7. COMPARISON & CORE SERVER ARCHITECTURE TABS (Light Strip + 2-Pill Switcher, ZERO Prices) -->
+<section class="sms-strip sms-strip-light" id="compare">
+    <div class="container">
+        <div class="text-center mb-4">
+            <ul class="nav sms-pill-tabs" id="serviceCompareTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="cmp-packages-tab" data-bs-toggle="pill" data-bs-target="#cmp-packages-pane" type="button" role="tab" aria-controls="cmp-packages-pane" aria-selected="true">
+                        Mail Server Editions
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="cmp-platforms-tab" data-bs-toggle="pill" data-bs-target="#cmp-platforms-pane" type="button" role="tab" aria-controls="cmp-platforms-pane" aria-selected="false">
+                        Email Campaign Software License
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content">
+            <div class="tab-pane fade show active" id="cmp-packages-pane" role="tabpanel" aria-labelledby="cmp-packages-tab">
+                <div class="sms-section-header">
+                    <span class="sms-tag">Feature Comparison</span>
+                    <h2 class="sms-section-title">Compare @Model.Service.Name Packages</h2>
+                    <p class="sms-section-subtitle">Side-by-side comparison of Basic, Business, Professional, and Enterprise packages.</p>
+                </div>
+
+                <div class="d-md-none text-end small fw-semibold mb-2" style="color:var(--sms-cyan-dark);">
+                    <i class="bi bi-arrow-left-right me-1"></i> Swipe right to compare all packages
+                </div>
+
+                <div class="sms-table-wrap table-responsive">
+                    <table class="table sms-table">
+                        <thead>
+                            <tr>
+                                <th>Specification</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <th>@pkg.Name</th>
+                                }
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Focus</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>@pkg.Tagline</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">Mails per Hour</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>@pkg.MailsPerHour</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">Mails per Day</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>@pkg.MailsPerDay</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">Mails per Month</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>@pkg.ThroughputCapacity</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">Subscribers &amp; Lists</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>Unlimited Subscribers &amp; Lists</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">Segmentation &amp; Automation</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>Segmentation, Custom Fields &amp; Autoresponders</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">Bounce, SMTP &amp; Software</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>Bounce/Unsubscribe, Preconfigured SMTP &amp; Campaign UI</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">SMTP &amp; REST API</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>@(pkg.Slug == "enterprise" ? "Dedicated SMTP (587/465), REST API & Real-Time Webhooks" : "TLS SMTP (587/465), REST API Endpoints & API Keys")</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">Own Domains</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>@pkg.SupportedDomains</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">IPs &amp; Server</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>@pkg.IpAllocation IP · @pkg.ServerType Server</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">IP Warmup &amp; Setup</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>@pkg.IpWarmup · @pkg.SetupTime</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">Support Channels</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>@pkg.SupportLevel</td>
+                                }
+                            </tr>
+                            <tr>
+                                <th scope="row">Action</th>
+                                @foreach (var pkg in Model.Service.Packages)
+                                {
+                                    <td>
+                                        <a class="btn btn-sm @(pkg.IsHighlighted ? "btn-sms-primary" : "btn-sms-outline")"
+                                           asp-controller="MailServiceEnquiry"
+                                           asp-action="Index"
+                                           asp-route-service="@Model.Service.Slug"
+                                           asp-route-package="@pkg.Slug"
+                                           asp-fragment="contact-form">
+                                            Choose Edition
+                                        </a>
+                                    </td>
+                                }
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="cmp-platforms-pane" role="tabpanel" aria-labelledby="cmp-platforms-tab">
+                <div class="sms-section-header">
+                    <span class="sms-tag">Included</span>
+                    <h2 class="sms-section-title">Email Campaign Software License</h2>
+                    <p class="sms-section-subtitle">Included email application capabilities engineered for multi-SMTP routing, ISP throttling, queue retries, bounce/suppression hygiene and compliance.</p>
+                </div>
+
+                @{
+                    var licenseFeatures = new[]
+                    {
+                        new { Icon = "bi-award", Name = "High-Volume Email Software License", Badge = "Included", Summary = "Supports multiple SMTPs, REST API keys, IPs, and domains." },
+                        new { Icon = "bi-speedometer2", Name = "ISP-Based Throttling Engine", Badge = "Rate Limiting", Summary = "Gmail, Outlook, Yahoo-specific rate limiting." },
+                        new { Icon = "bi-arrow-repeat", Name = "Queue & Retry Management", Badge = "Delivery Retries", Summary = "Controlled retries for temporary delivery failures." },
+                        new { Icon = "bi-funnel", Name = "Bounce Processing Engine", Badge = "Bounce Handling", Summary = "Automated hard and soft bounce handling." },
+                        new { Icon = "bi-shield-check", Name = "Suppression Management", Badge = "Opt-Out Safety", Summary = "Prevents re-sending to invalid or opted-out addresses." },
+                        new { Icon = "bi-envelope-check", Name = "List-Unsubscribe Header Support", Badge = "Compliance", Summary = "Improves inbox placement and compliance." }
+                    };
+                }
+                <div class="row g-4">
+                    @foreach (var item in licenseFeatures)
+                    {
+                        <div class="col-lg-4 col-md-6">
+                            <article class="sms-card d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <div class="sms-icon-box mb-0"><i class="bi @item.Icon"></i></div>
+                                    <span class="badge bg-light text-dark border">@item.Badge</span>
+                                </div>
+                                <h3 class="h5 fw-bold mt-3 mb-2">@item.Name</h3>
+                                <p class="small text-secondary mb-0">@item.Summary</p>
+                            </article>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 8. TABBED FAQ SECTION (White Strip + Search + Category Pill Tabs + Accordion) -->
+<section class="sms-strip sms-strip-white" id="faq">
+    <div class="container">
+        <partial name="_FaqTabsPartial" model="Model.FaqSection" />
+    </div>
+</section>
+
+<!-- 9. FINAL CTA BANNER (Light Outer Padding + Gradient Banner -> Write to us & Chat on WhatsApp) -->
+<section class="sms-strip sms-strip-light" id="cta">
+    <div class="container">
+        <div class="sms-cta-banner">
+            <div id="cta-selected-plan-pill" class="sms-cta-selection-pill d-none">
+                <i class="bi bi-check-circle-fill text-info"></i>
+                <span id="cta-selected-plan-text">Selected Configuration</span>
+            </div>
+            <h2 class="mb-3">Ready to Launch @Model.Service.Name on Your Sending Domain?</h2>
+            <p class="mb-4 mx-auto text-white text-opacity-90" style="max-width:680px;">
+                Share your sending domain, estimated monthly email volume and transactional or opt-in campaign goals so our deliverability team can recommend the right server and IP setup.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a id="cta-write-btn" class="btn sms-cta-btn-write" href="#contact-enquiry">
+                    <i class="bi bi-envelope-fill" style="color:var(--sms-cyan-dark);"></i> Get in Touch
+                </a>
+                <a id="cta-wa-btn" class="btn sms-cta-btn-wa" href="@waHref" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-whatsapp" style="color:#25D366;"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+@if (Model.EnquiryForm != null)
+{
+    <!-- 10. DIRECT ENQUIRY FORM BEFORE FOOTER -->
+    <section class="sms-strip sms-strip-white" id="contact-enquiry">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <partial name="_EnquiryFormPartial" model="Model.EnquiryForm" />
+                </div>
+            </div>
+        </div>
+    </section>
+}
+
+@{
+    var internationalClients = new[]
+    {
+        new { Name = "Vestas", File = "vestas.png", Wide = true },
+        new { Name = "Star Tower and Parts", File = "star-tower.png", Wide = true },
+        new { Name = "Microsoft", File = "microsoft.png", Wide = true },
+        new { Name = "Red Hat", File = "redhat.png", Wide = true },
+        new { Name = "SUSE", File = "suse.png", Wide = false },
+        new { Name = "ESAB", File = "esab.png", Wide = false },
+        new { Name = "Valeo", File = "valeo.png", Wide = true },
+        new { Name = "NVT Phybridge", File = "nvt-phybridge.png", Wide = true },
+        new { Name = "V SVM", File = "v-svm.png", Wide = true },
+        new { Name = "Western Union", File = "western-union.png", Wide = true },
+        new { Name = "Uzbekistan Airways", File = "uzbekistan-airways.png", Wide = true },
+        new { Name = "Irish Web Solutions", File = "irish-web-solutions.png", Wide = true },
+        new { Name = "VTN VCASH", File = "vtn-vcash.png", Wide = false },
+        new { Name = "TPH The Printing House", File = "tph.png", Wide = false },
+        new { Name = "Clean Cayman", File = "clean-cayman.png", Wide = false }
+    };
+
+    var indianClients = new[]
+    {
+        new { Name = "TVS Motor", File = "tvs.png", Wide = true },
+        new { Name = "Mercedes-Benz India", File = "mercedes-benz.png", Wide = false },
+        new { Name = "Hyundai India", File = "hyundai.png", Wide = true },
+        new { Name = "Vestas India", File = "vestas-india.png", Wide = false },
+        new { Name = "Hindustan Motors", File = "hindustan-motors.png", Wide = false },
+        new { Name = "Zoho", File = "zoho.png", Wide = false },
+        new { Name = "Indian Coast Guard", File = "indian-coast-guard.webp", Wide = false },
+        new { Name = "Indian National Congress", File = "congress.webp", Wide = false },
+        new { Name = "Chennai Super Kings", File = "chennai-super-kings.webp", Wide = false },
+        new { Name = "ExNoRa International", File = "exnora-international.png", Wide = true },
+        new { Name = "Witco", File = "witco.png", Wide = true },
+        new { Name = "Tata Communications", File = "tata-communications.png", Wide = true },
+        new { Name = "Sunbeam Schools", File = "sunbeam-schools.png", Wide = false },
+        new { Name = "Chettinad Group of Companies", File = "chettinad-group.png", Wide = true },
+        new { Name = "Government of Tamil Nadu", File = "govt-tamil-nadu.png", Wide = false },
+        new { Name = "Tamil Nadu Pollution Control Board (TNPCB)", File = "tnpcb.png", Wide = true },
+        new { Name = "Anjappar", File = "anjappar.png", Wide = false },
+        new { Name = "SDB", File = "sdb.png", Wide = false }
+    };
+}
+
+<!-- 11. INTERNATIONAL & INDIAN CLIENTS SHOWCASE (MAIL SERVER PAGE ONLY) -->
+<section class="sms-strip sms-clients-band" id="clients" aria-label="International and Indian Clients">
+    <div class="container">
+        <div class="sms-section-header mb-4">
+            <span class="sms-tag">Our Clientele</span>
+            <h2 class="sms-section-title">International &amp; Indian Clients</h2>
+            <p class="sms-section-subtitle">Organisations across global and Indian markets relying on our business solutions.</p>
+        </div>
+
+        <div class="sms-clients-group">
+            <div class="sms-clients-group-head">
+                <span class="sms-clients-group-label"><i class="bi bi-globe2"></i> International Clients</span>
+            </div>
+            <div class="sms-marquee-viewport">
+                <div class="sms-marquee-track">
+                    @foreach (var client in internationalClients)
+                    {
+                        <div class="sms-client-tile @(client.Wide ? "is-wide" : "")" title="@client.Name">
+                            <img src="~/images/clients/@client.File" alt="@client.Name logo" loading="lazy" />
+                        </div>
+                    }
+                    @foreach (var client in internationalClients)
+                    {
+                        <div class="sms-client-tile @(client.Wide ? "is-wide" : "")" data-clone="true" aria-hidden="true">
+                            <img src="~/images/clients/@client.File" alt="" loading="lazy" />
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="sms-clients-group">
+            <div class="sms-clients-group-head">
+                <span class="sms-clients-group-label"><i class="bi bi-geo-alt-fill"></i> Indian Clients</span>
+            </div>
+            <div class="sms-marquee-viewport">
+                <div class="sms-marquee-track sms-marquee-indian">
+                    @foreach (var client in indianClients)
+                    {
+                        <div class="sms-client-tile @(client.Wide ? "is-wide" : "")" title="@client.Name">
+                            <img src="~/images/clients/@client.File" alt="@client.Name logo" loading="lazy" />
+                        </div>
+                    }
+                    @foreach (var client in indianClients)
+                    {
+                        <div class="sms-client-tile @(client.Wide ? "is-wide" : "")" data-clone="true" aria-hidden="true">
+                            <img src="~/images/clients/@client.File" alt="" loading="lazy" />
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

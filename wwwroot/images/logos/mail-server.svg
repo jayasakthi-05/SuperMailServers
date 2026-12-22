@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mail Server logo">
+  <rect width="64" height="64" rx="14" fill="#1E0F3D"/>
+  <rect x="12" y="14" width="40" height="10" rx="3" fill="#341B6B" stroke="#A78BFA" stroke-width="1.8"/>
+  <rect x="12" y="27" width="40" height="10" rx="3" fill="#341B6B" stroke="#A78BFA" stroke-width="1.8"/>
+  <rect x="12" y="40" width="40" height="10" rx="3" fill="#6D28D9"/>
+  <circle cx="18" cy="19" r="2" fill="#DDD6FE"/>
+  <circle cx="18" cy="32" r="2" fill="#DDD6FE"/>
+  <circle cx="18" cy="45" r="2" fill="#FFFFFF"/>
+  <path d="M38 45l8-3-3 8-1.8-3.2L38 45z" fill="#FFFFFF"/>
+</svg>

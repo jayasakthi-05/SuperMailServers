@@ -1,0 +1,133 @@
+@model SuperMailServers.Mvc.Models.MailServiceEnquiryViewModel
+@{
+    ViewData["Title"] = "Contact & Mail Server Enquiry | SuperMailServers.com";
+    ViewData["Description"] = "Get 24/7 technical assistance for dedicated SMTP servers, PTR/DNS authentication, IP warm-up, or submit a mail server enquiry.";
+    ViewData["UseH2ForForm"] = true;
+}
+
+<!-- 1. HERO SECTION (One-Slide Dark Banner matching every page) -->
+<section class="sms-hero" id="contact-hero">
+    <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-lg-6">
+                <span class="sms-tag">
+                    <i class="bi bi-headset"></i> Support &amp; Enquiries
+                </span>
+                <h1 class="sms-hero-title">Expert SMTP &amp; Deliverability Support, Whenever You Need It</h1>
+                <p class="sms-hero-desc">
+                    Get reliable assistance for your dedicated SMTP server, campaign node provisioning, PTR/rDNS setup, DNS authentication, and migration planning. Submit an enquiry below and our deliverability team will review your request.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="#contact-form" class="btn btn-sms-primary">
+                        Submit an Enquiry <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <a href="https://support.celexsa.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sms-outline">
+                        <i class="bi bi-headset"></i> 24/7 Support Desk
+                    </a>
+                </div>
+
+                <div class="sms-hero-trust">
+                    <span><i class="bi bi-check-circle-fill me-1"></i> 24/7 Ticket &amp; Enquiry Submission</span>
+                    <span><i class="bi bi-check-circle-fill me-1"></i> SMTP &amp; Deliverability Assistance</span>
+                    <span><i class="bi bi-check-circle-fill me-1"></i> Do not share SMTP passwords or keys</span>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="sms-hero-media-card">
+                    <img src="~/images/contact-support.jpg"
+                         alt="SuperMailServers 24/7 SMTP and deliverability support engineers"
+                         class="sms-hero-media-img"
+                         style="object-position:center top;" />
+                    <div class="sms-hero-top-pill">
+                        <span><i class="bi bi-headset text-info me-1"></i> 24/7 Support Desk</span>
+                        <span class="sms-pill-stat"><i class="bi bi-shield-check me-1"></i> Secure Communication</span>
+                    </div>
+                    <div class="sms-hero-bottom-stepper">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge text-uppercase" style="background:var(--sms-cyan);font-size:0.65rem;">Support Flow</span>
+                            <small class="text-light opacity-75">Fast Response</small>
+                        </div>
+                        <div class="sms-stepper-grid">
+                            <a href="#contact-form" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">1</span>
+                                <div class="fw-bold">Submit Enquiry</div>
+                                <div class="opacity-75">Select plan &amp; details</div>
+                            </a>
+                            <a href="#contact-form" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">2</span>
+                                <div class="fw-bold">Technical Review</div>
+                                <div class="opacity-75">DNS, IP &amp; scope check</div>
+                            </a>
+                            <a href="#visit-us" class="sms-stepper-item text-decoration-none">
+                                <span class="sms-stepper-num">3</span>
+                                <div class="fw-bold">Engineer Follow-Up</div>
+                                <div class="opacity-75">Clear next steps</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 2. OUR CONTACT / ENQUIRY FORM -->
+<section class="sms-strip sms-strip-light" id="contact-form">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <partial name="_EnquiryFormPartial" model="Model" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3. VISIT US BLUE CARD -->
+<section class="sms-strip sms-strip-white py-5" id="visit-us">
+    <div class="container">
+        <div class="sms-visit-card">
+            <h2 class="h3 fw-bold text-center text-white mb-0">Visit us</h2>
+            <div class="sms-visit-divider"></div>
+
+            <div class="row g-4 align-items-start">
+                <div class="col-md-4 sms-visit-col">
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-building fs-4 mt-1 text-info"></i>
+                        <div>
+                            <div class="small text-uppercase fw-bold opacity-75 mb-1" style="font-size:0.72rem;letter-spacing:0.06em;">Managed By</div>
+                            <div class="fw-bold fs-6 text-white">CELEXSA Technologies</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-5 sms-visit-col">
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-geo-alt fs-4 mt-1 text-info"></i>
+                        <div>
+                            <div class="small text-uppercase fw-bold opacity-75 mb-1" style="font-size:0.72rem;letter-spacing:0.06em;">Address</div>
+                            <div class="fw-semibold text-white">
+                                2/609, Rajiv Gandhi Salai, Seevaram, Thoraipakkam, Tamil Nadu 600097
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 sms-visit-col">
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-telephone fs-4 mt-1 text-info"></i>
+                        <div>
+                            <div class="small text-uppercase fw-bold opacity-75 mb-1" style="font-size:0.72rem;letter-spacing:0.06em;">Call Us</div>
+                            <a href="tel:+917401666633" class="fw-bold fs-6 text-white text-decoration-none">+91 7401 6666 33</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
