@@ -66,11 +66,11 @@
     </div>
 </section>
 
-<!-- 2. WHY CHOOSE PROFESSIONAL MAIL MIGRATION? (White Strip) -->
+<!-- 2. WHY CHOOSE PROFESSIONAL MAIL MIGRATION? (White Strip: Intro Left + Single 4-Row Safeguards Card Right) -->
 <section class="sms-strip sms-strip-white pt-4" id="why-migration">
     <div class="container">
         <div class="row g-5 align-items-center">
-            <div class="col-lg-5">
+            <div class="col-lg-6">
                 <span class="sms-tag">Why Professional Migration</span>
                 <h2 class="sms-section-title">Switch SMTP Providers Without Wrecking Deliverability</h2>
                 <p class="text-secondary mb-3">
@@ -83,41 +83,57 @@
                     <a class="btn btn-sms-primary" href="#migration-form">
                         Request a Migration Quote <i class="bi bi-arrow-right"></i>
                     </a>
-                    <a class="btn btn-sms-outline" href="#migration-process">
-                        See How Migration Works
+                    <a class="btn btn-sms-outline" href="#what-we-migrate">
+                        What We Can Migrate
                     </a>
                 </div>
             </div>
 
-            <div class="col-lg-7">
-                <div class="row g-3">
-                    <div class="col-md-6">
-                        <article class="sms-card">
-                            <div class="sms-icon-box"><i class="bi bi-clipboard-check"></i></div>
-                            <h3 class="h5 fw-bold mb-2">Migration &amp; Warm-Up Plan</h3>
+            <div class="col-lg-6">
+                <div class="sms-card p-4 p-md-5">
+                    <div class="d-flex align-items-center gap-2 mb-4 pb-3 border-bottom" style="border-color:var(--sms-border) !important;">
+                        <i class="bi bi-shield-check fs-4" style="color:var(--sms-cyan-dark);"></i>
+                        <h3 class="h5 fw-bold mb-0">Our 4 Migration Safeguards</h3>
+                    </div>
+
+                    <div class="d-flex gap-3 mb-4">
+                        <div class="sms-icon-box flex-shrink-0 mb-0" style="width:42px;height:42px;font-size:1.1rem;">
+                            <i class="bi bi-clipboard-check"></i>
+                        </div>
+                        <div>
+                            <h4 class="h6 fw-bold mb-1">1. Migration &amp; Warm-Up Plan</h4>
                             <p class="small text-secondary mb-0">We review your current ESP, monthly volume, sending domains, and app integrations before cutover begins.</p>
-                        </article>
+                        </div>
                     </div>
-                    <div class="col-md-6">
-                        <article class="sms-card">
-                            <div class="sms-icon-box"><i class="bi bi-funnel"></i></div>
-                            <h3 class="h5 fw-bold mb-2">Suppression &amp; List Hygiene</h3>
+
+                    <div class="d-flex gap-3 mb-4">
+                        <div class="sms-icon-box flex-shrink-0 mb-0" style="width:42px;height:42px;font-size:1.1rem;">
+                            <i class="bi bi-funnel"></i>
+                        </div>
+                        <div>
+                            <h4 class="h6 fw-bold mb-1">2. Suppression &amp; List Hygiene</h4>
                             <p class="small text-secondary mb-0">We prioritise importing hard bounces, unsubscribes, and complaint lists so your new IPs start clean.</p>
-                        </article>
+                        </div>
                     </div>
-                    <div class="col-md-6">
-                        <article class="sms-card">
-                            <div class="sms-icon-box"><i class="bi bi-calendar-check"></i></div>
-                            <h3 class="h5 fw-bold mb-2">Coordinated DNS Cutover</h3>
+
+                    <div class="d-flex gap-3 mb-4">
+                        <div class="sms-icon-box flex-shrink-0 mb-0" style="width:42px;height:42px;font-size:1.1rem;">
+                            <i class="bi bi-calendar-check"></i>
+                        </div>
+                        <div>
+                            <h4 class="h6 fw-bold mb-1">3. Coordinated DNS Cutover</h4>
                             <p class="small text-secondary mb-0">We verify PTR, SPF, 2048-bit DKIM, DMARC, and SSL tracking CNAMEs before routing live campaigns.</p>
-                        </article>
+                        </div>
                     </div>
-                    <div class="col-md-6">
-                        <article class="sms-card">
-                            <div class="sms-icon-box"><i class="bi bi-check2-all"></i></div>
-                            <h3 class="h5 fw-bold mb-2">Post-Cutover Verification</h3>
+
+                    <div class="d-flex gap-3">
+                        <div class="sms-icon-box flex-shrink-0 mb-0" style="width:42px;height:42px;font-size:1.1rem;">
+                            <i class="bi bi-check2-all"></i>
+                        </div>
+                        <div>
+                            <h4 class="h6 fw-bold mb-1">4. Post-Cutover Verification</h4>
                             <p class="small text-secondary mb-0">We inspect initial delivery logs, bounce codes, and ISP responses during your staged traffic ramp.</p>
-                        </article>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -148,7 +164,7 @@
                 <article class="sms-card">
                     <div class="sms-icon-box"><i class="bi bi-shield-x"></i></div>
                     <h3 class="h5 fw-bold mb-2">Global Suppression &amp; Bounce Lists</h3>
-                    <p class="small text-secondary mb-0">Carry over unsubscribes, hard bounces, and spam complaints so you never re-mail suppressed addresses.</p>
+                    <p class="small text-secondary mb-0">Carry over unsubscribes, hard bounces, and complaints so you never re-mail them.</p>
                 </article>
             </div>
             <div class="col-lg-4 col-md-6">
@@ -169,7 +185,7 @@
                 <article class="sms-card">
                     <div class="sms-icon-box"><i class="bi bi-plug"></i></div>
                     <h3 class="h5 fw-bold mb-2">SMTP, REST API &amp; Webhooks</h3>
-                    <p class="small text-secondary mb-0">Align authenticated SMTP ports (587/465), REST API keys &amp; endpoints, and bounce/delivery webhook URLs.</p>
+                    <p class="small text-secondary mb-0">Align SMTP ports (587/465), REST API keys &amp; endpoints, and delivery webhook URLs.</p>
                 </article>
             </div>
             <div class="col-lg-4 col-md-6">
@@ -320,7 +336,7 @@
                 <article class="sms-card">
                     <div class="sms-icon-box"><i class="bi bi-headset"></i></div>
                     <h3 class="h5 fw-bold mb-2">Post-Cutover Deliverability Care</h3>
-                    <p class="small text-secondary mb-0">We assist with bounce diagnostics, ISP deferral tuning, and questions within the agreed support window.</p>
+                    <p class="small text-secondary mb-0">We help with bounce diagnostics, deferral tuning, and agreed post-cutover support.</p>
                 </article>
             </div>
         </div>
@@ -366,7 +382,6 @@
                 <!-- Tab 1: How Your Quote Is Calculated -->
                 <div class="tab-pane fade show active" id="tab-pane-calc" role="tabpanel" aria-labelledby="tab-btn-calc">
                     <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-                        <span class="badge px-3 py-2 rounded-pill" style="background:var(--sms-cyan-bg);color:var(--sms-cyan-dark);">TRANSPARENT FACTORS</span>
                         <h3 class="fw-bold mb-0">How Your Quote Is Calculated</h3>
                     </div>
                     <p class="text-secondary mb-4">
@@ -420,7 +435,6 @@
                 <!-- Tab 2: Typical Migration Scopes -->
                 <div class="tab-pane fade" id="tab-pane-scopes" role="tabpanel" aria-labelledby="tab-btn-scopes">
                     <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-                        <span class="badge px-3 py-2 rounded-pill" style="background:var(--sms-cyan-bg);color:var(--sms-cyan-dark);">SCOPE EXAMPLES</span>
                         <h3 class="fw-bold mb-0">Typical Migration Scopes <span class="fs-6 fw-normal text-muted">(Informational — not priced plans)</span></h3>
                     </div>
                     <p class="text-secondary mb-4">
@@ -481,7 +495,6 @@
                 <!-- Tab 3: What We Need From You -->
                 <div class="tab-pane fade" id="tab-pane-prep" role="tabpanel" aria-labelledby="tab-btn-prep">
                     <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-                        <span class="badge px-3 py-2 rounded-pill" style="background:var(--sms-cyan-bg);color:var(--sms-cyan-dark);">PREPARATION</span>
                         <h3 class="fw-bold mb-0">What We Need From You to Plan Your Migration</h3>
                     </div>
                     <p class="text-secondary mb-4">
@@ -584,8 +597,9 @@
                         <a href="#migration-form" class="btn btn-sms-primary w-100 justify-content-center py-3 rounded-pill">
                             <i class="bi bi-send-fill me-1"></i> Request Your Migration Quote
                         </a>
-                        <div class="mt-2 text-muted small">
-                            <i class="bi bi-telephone-fill me-1"></i> Or call: +91 7401 6666 33
+                        <div class="mt-2 small" style="color:var(--sms-text-2);">
+                            <i class="bi bi-telephone-fill me-1" aria-hidden="true"></i> Or call:
+                            <a href="tel:+917401666633" class="fw-semibold text-decoration-none" style="color:var(--sms-cyan-dark);" aria-label="Call SuperMailServers at +91 7401 6666 33">+91 7401 6666 33</a>
                         </div>
                     </div>
                 </div>
@@ -601,8 +615,28 @@
     </div>
 </section>
 
-<!-- 9. REQUEST MAIL MIGRATION FORM (Light Strip + Real Validated MVC Form) -->
-<section class="sms-strip sms-strip-light" id="migration-form">
+<!-- 9. FINAL CTA BANNER (Light Outer + Gradient Banner) -->
+<section class="sms-strip sms-strip-light" id="migration-cta">
+    <div class="container">
+        <div class="sms-cta-banner">
+            <h2 class="mb-3">Ready to Migrate to Dedicated SMTP Infrastructure?</h2>
+            <p class="mb-4 mx-auto text-white text-opacity-90" style="max-width:660px;">
+                Make your move off shared ESPs with a clean warm-up and authentication plan. Tell us about your current sender setup, target volume, and timeline.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a id="cta-write-btn" class="btn sms-cta-btn-write" href="#migration-form">
+                    <i class="bi bi-envelope-fill" style="color:var(--sms-cyan-dark);"></i> Get in Touch
+                </a>
+                <a class="btn sms-cta-btn-wa" href="https://wa.me/917401666633?text=Hi%20SuperMailServers%20team%2C%20I%20would%20like%20to%20plan%20an%20ESP%20/%20SMTP%20Mail%20Migration%20and%20IP%20warm-up." target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-whatsapp" style="color:#25D366;"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 10. REQUEST MAIL MIGRATION FORM (White Strip + Real Validated MVC Form, Before Footer) -->
+<section class="sms-strip sms-strip-white" id="migration-form">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-9">
@@ -759,26 +793,6 @@
                         </div>
                     </form>
                 </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- 10. FINAL CTA BANNER (White Outer + Gradient Banner) -->
-<section class="sms-strip sms-strip-white" id="migration-cta">
-    <div class="container">
-        <div class="sms-cta-banner">
-            <h2 class="mb-3">Ready to Migrate to Dedicated SMTP Infrastructure?</h2>
-            <p class="mb-4 mx-auto text-white text-opacity-90" style="max-width:660px;">
-                Make your move off shared ESPs with a clean warm-up and authentication plan. Tell us about your current sender setup, target volume, and timeline.
-            </p>
-            <div class="d-flex flex-wrap justify-content-center gap-3">
-                <a id="cta-write-btn" class="btn sms-cta-btn-write" href="#migration-form">
-                    <i class="bi bi-envelope-fill" style="color:var(--sms-cyan-dark);"></i> Get in Touch
-                </a>
-                <a class="btn sms-cta-btn-wa" href="https://wa.me/917401666633?text=Hi%20SuperMailServers%20team%2C%20I%20would%20like%20to%20plan%20an%20ESP%20/%20SMTP%20Mail%20Migration%20and%20IP%20warm-up." target="_blank" rel="noopener noreferrer">
-                    <i class="bi bi-whatsapp" style="color:#25D366;"></i> WhatsApp Us
-                </a>
             </div>
         </div>
     </div>

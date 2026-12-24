@@ -22,10 +22,9 @@
     var activePlan = activePlatform.Packages.FirstOrDefault(p => p.IsHighlighted)
         ?? activePlatform.Packages.First();
 
+    var enIn = CultureInfo.GetCultureInfo("en-IN");
     var initRateInr = ParseMonthlyRate(activePlan.PriceDisplay);
     var initAnnualInr = initRateInr * 10m;
-    var initEffMonthlyInr = Math.Round(initAnnualInr / 12m);
-    var initSaveInr = (initRateInr * 12m) - initAnnualInr;
 
     var calcCatalog = new[]
     {
@@ -57,6 +56,17 @@
     <p class="sms-section-subtitle">
         Select your dedicated SMTP &amp; Campaign Mail Server tier and cluster node count to estimate your monthly and annual server investment.
     </p>
+</div>
+
+<div class="sms-billing-toggle-wrap sms-calc-billing-toggle-wrap">
+    <div class="sms-billing-toggle" role="group" aria-label="Calculator Billing Cycle">
+        <button type="button" class="sms-billing-btn" data-billing-cycle="monthly" aria-pressed="false">
+            Monthly Billing
+        </button>
+        <button type="button" class="sms-billing-btn active" data-billing-cycle="yearly" aria-pressed="true">
+            Yearly Billing
+        </button>
+    </div>
 </div>
 
 <div class="row justify-content-center">
@@ -91,7 +101,7 @@
                     </div>
 
                     <!-- 3. Dedicated Server Nodes Slider -->
-                    <div class="mb-3">
+                    <div class="mb-1">
                         <div class="d-flex justify-content-between align-items-center mb-1">
                             <label for="calc-servers-slider" class="fw-bold mb-0">
                                 <i class="bi bi-hdd-rack-fill text-info me-2"></i> Dedicated Mail Servers / Nodes
@@ -106,45 +116,18 @@
                             <span>10 Servers</span>
                         </div>
                     </div>
-
-                    <!-- 4. Monthly / Yearly Billing Toggle -->
-                    <div class="mb-1">
-                        <label class="fw-bold mb-1 d-block">
-                            <i class="bi bi-calendar2-check-fill text-info me-2"></i> Billing Cycle
-                        </label>
-                        <div class="btn-group w-100" role="group" aria-label="Calculator Billing Cycle">
-                            <button type="button" class="btn btn-outline-light fw-bold sms-billing-btn" data-billing-cycle="monthly" aria-pressed="false">
-                                Monthly
-                            </button>
-                            <button type="button" class="btn btn-info text-white fw-bold sms-billing-btn active" data-billing-cycle="yearly" aria-pressed="true">
-                                Yearly (Save 17% · 2 Months Free)
-                            </button>
-                        </div>
-                    </div>
                 </div>
 
                 <!-- Estimated Investment Summary Column -->
                 <div class="col-lg-5">
                     <div class="sms-estimator-summary text-center">
                         <span class="text-uppercase small fw-bold" style="color:#D8B4FE;letter-spacing:0.08em;">Estimated Investment</span>
-                        <div class="my-3" id="calc-price-wrap">
-                            <span class="fs-2 fw-bold" style="color:#D8B4FE;" id="calc-currency-symbol">₹</span>
-                            <span class="display-4 fw-bold text-white" id="calc-total-price">@initEffMonthlyInr.ToString("N0", CultureInfo.InvariantCulture)</span>
-                            <span class="small" style="color:#EDE9FE;" id="calc-period-label">/ month (annual)</span>
+                        <div class="my-4" id="calc-price-wrap">
+                            <span class="fs-2 fw-bold" style="color:#C084FC;" id="calc-currency-symbol">₹</span>
+                            <span class="display-4 fw-bold text-white" id="calc-total-price">@Math.Round(initAnnualInr).ToString("N0", enIn)</span>
+                            <span class="small" style="color:#EDE9FE;" id="calc-period-label">/ year</span>
                         </div>
-                        <div class="small fw-semibold mb-2" style="color:#D8B4FE;" id="calc-yearly-total">
-                            Billed ₹@Math.Round(initAnnualInr).ToString("N0", CultureInfo.InvariantCulture) / year (Save ₹@Math.Round(initSaveInr).ToString("N0", CultureInfo.InvariantCulture) — 2 months free)
-                        </div>
-                        <div class="badge sms-calc-plan-badge px-3 py-2 mb-3 mx-auto text-wrap" id="calc-rec-plan">
-                            @activePlatform.Name — @activePlan.Name
-                        </div>
-                        <p class="small mb-2" style="color:#EDE9FE;" id="calc-per-unit">
-                            Base rate: @activePlan.PriceDisplay · 1 server · @activePlan.ThroughputCapacity · @activePlan.StorageCapacity
-                        </p>
-                        <p class="small mb-4" style="color:#DDD6FE;">
-                            Includes unlimited subscribers, unlimited email lists, segmentation, bounce/unsubscribe handling, preconfigured SMTP &amp; REST API. Excl. 18% GST.
-                        </p>
-                        <a href="/contact?service=@activePlatform.Slug&package=@activePlan.Slug&servers=1#contact-form" class="btn btn-sms-primary w-100 justify-content-center" id="calc-apply-btn">
+                        <a href="/contact?service=@activePlatform.Slug&package=@activePlan.Slug&servers=1&billing=yearly#contact-form" class="btn btn-sms-primary w-100 justify-content-center" id="calc-apply-btn">
                             Start with This Plan <i class="bi bi-arrow-right"></i>
                         </a>
                     </div>

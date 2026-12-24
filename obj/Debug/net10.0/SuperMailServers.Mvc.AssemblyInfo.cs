@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SuperMailServers.Mvc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b8a34d4dd8dd55505c1e964124ddc505f3661575")]
 [assembly: System.Reflection.AssemblyProductAttribute("SuperMailServers.Mvc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SuperMailServers.Mvc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

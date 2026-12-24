@@ -50,7 +50,7 @@ public class MailMigrationViewModel
     public string? ApproximateListSize { get; set; }
 
     [Display(Name = "What would you like to migrate?")]
-    public List<string> SelectedDataTypes { get; set; } = ["Opt-in subscriber lists", "Suppression & bounce lists"];
+    public List<string> SelectedDataTypes { get; set; } = [];
 
     [StringLength(120)]
     [Display(Name = "Preferred Migration & Warm-Up Schedule")]

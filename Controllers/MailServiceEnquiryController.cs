@@ -1,4 +1,6 @@
+using System.Globalization;
 using System.Security.Cryptography;
+using System.Text.RegularExpressions;
 using Microsoft.AspNetCore.Mvc;
 using SuperMailServers.Mvc.Models;
 using SuperMailServers.Mvc.Services;
@@ -25,9 +27,9 @@ public class MailServiceEnquiryController : Controller
     }
 
     [HttpGet]
-    public IActionResult Index(string? service, string? package, int? servers)
+    public IActionResult Index(string? service, string? package, int? servers, string? billing)
     {
-        var vm = BuildViewModel(service, package, servers);
+        var vm = BuildViewModel(service, package, servers, billing);
 
         if (TempData["EnquirySuccess"] as bool? == true)
         {
@@ -50,13 +52,30 @@ public class MailServiceEnquiryController : Controller
             ModelState.AddModelError(nameof(model.SelectedServiceSlug), "The selected mail server solution is not valid.");
         }
 
+        // Support composite "slug|cycle" dropdown values emitted when both monthly & yearly groups are shown.
+        var rawPkgValue = model.SelectedPackageSlug;
+        var parsedPkgSlug = rawPkgValue;
+        var parsedBillingCycle = model.BillingCycle;
+        if (!string.IsNullOrWhiteSpace(rawPkgValue) && rawPkgValue.Contains('|'))
+        {
+            var parts = rawPkgValue.Split('|', 2, StringSplitOptions.TrimEntries);
+            parsedPkgSlug = parts[0];
+            if (string.Equals(parts[1], "monthly", StringComparison.OrdinalIgnoreCase)
+                || string.Equals(parts[1], "yearly", StringComparison.OrdinalIgnoreCase))
+            {
+                parsedBillingCycle = parts[1].ToLowerInvariant();
+            }
+        }
+        model.SelectedPackageSlug = parsedPkgSlug;
+        model.BillingCycle = parsedBillingCycle;
+
         var trustedPackage = trustedService is not null
-            ? (string.IsNullOrWhiteSpace(model.SelectedPackageSlug)
+            ? (string.IsNullOrWhiteSpace(parsedPkgSlug)
                 ? trustedService.Packages.First()
-                : _catalog.GetPackageBySlug(trustedService.Slug, model.SelectedPackageSlug))
+                : _catalog.GetPackageBySlug(trustedService.Slug, parsedPkgSlug))
             : null;
 
-        if (trustedService is not null && !string.IsNullOrWhiteSpace(model.SelectedPackageSlug) && trustedPackage is null)
+        if (trustedService is not null && !string.IsNullOrWhiteSpace(parsedPkgSlug) && trustedPackage is null)
         {
             ModelState.AddModelError(nameof(model.SelectedPackageSlug), "The selected pricing package is invalid or does not belong to the chosen solution.");
         }
@@ -66,6 +85,14 @@ public class MailServiceEnquiryController : Controller
             PopulateReferenceData(model, trustedService, trustedPackage);
             return View(model);
         }
+
+        var normalizedBilling = NormalizeBillingCycle(parsedBillingCycle);
+        if (normalizedBilling == "both")
+        {
+            normalizedBilling = "monthly";
+        }
+        model.BillingCycle = normalizedBilling;
+        var resolvedPricing = ResolvePackagePricing(trustedPackage, normalizedBilling);
 
         var referenceCode = GenerateReferenceCode();
         var entity = new MailServiceEnquiry
@@ -80,7 +107,7 @@ public class MailServiceEnquiryController : Controller
             SelectedServiceName = trustedService.Name,
             SelectedPackageSlug = trustedPackage.Slug,
             SelectedPackageName = trustedPackage.Name,
-            VerifiedPackagePrice = trustedPackage.PriceDisplay,
+            VerifiedPackagePrice = resolvedPricing.VerifiedPriceInr,
             ServersRequired = model.ServersRequired,
             AdditionalRequirements = model.AdditionalRequirements?.Trim(),
             ConsentAccepted = model.ConsentAccepted,
@@ -113,7 +140,7 @@ public class MailServiceEnquiryController : Controller
             return Redirect($"{model.ReturnUrl}#contact-enquiry");
         }
 
-        return RedirectToAction(nameof(Index), null, new { service = trustedService.Slug, package = trustedPackage.Slug }, "contact-form");
+        return RedirectToAction(nameof(Index), null, new { service = trustedService.Slug, package = trustedPackage.Slug, billing = normalizedBilling }, "contact-form");
     }
 
     internal static MailServiceEnquiryViewModel BuildEmbeddedViewModel(
@@ -125,22 +152,24 @@ public class MailServiceEnquiryController : Controller
         string returnUrl)
     {
         var selectedService = catalog.GetOfferingBySlug(serviceSlug) ?? catalog.GetMailServerOffering();
-        var defaultPackage = selectedService.Packages.FirstOrDefault(p => p.IsHighlighted)
-            ?? selectedService.Packages.First();
+        var defaultPackage = selectedService.Packages.First();
+        var defaultBilling = "both";
+        var pricing = ResolvePackagePricing(defaultPackage, "monthly");
 
         return new MailServiceEnquiryViewModel
         {
             SelectedServiceSlug = selectedService.Slug,
             SelectedPackageSlug = defaultPackage.Slug,
             ServersRequired = 1,
+            BillingCycle = defaultBilling,
             ReturnUrl = returnUrl,
-            HasPreselectedSolution = true,
+            HasPreselectedSolution = false,
             AvailableServices = [selectedService],
             ResolvedServiceName = selectedService.Name,
             ResolvedPackageName = defaultPackage.Name,
-            ResolvedPackagePrice = defaultPackage.PriceDisplay,
-            ResolvedPackageUsdPrice = defaultPackage.UsdPriceDisplay ?? defaultPackage.PriceDisplay,
-            ResolvedBillingPeriod = defaultPackage.BillingPeriod,
+            ResolvedPackagePrice = pricing.PriceInr,
+            ResolvedPackageUsdPrice = pricing.PriceUsd,
+            ResolvedBillingPeriod = pricing.PeriodInr,
             ResolvedInclusionBadge = defaultPackage.PlanInclusionBadge,
             IsSubmittedSuccessfully = isSubmitted == true,
             ReferenceCode = referenceCode,
@@ -148,7 +177,7 @@ public class MailServiceEnquiryController : Controller
         };
     }
 
-    private MailServiceEnquiryViewModel BuildViewModel(string? serviceSlug, string? packageSlug, int? servers = null)
+    private MailServiceEnquiryViewModel BuildViewModel(string? serviceSlug, string? packageSlug, int? servers = null, string? billing = null)
     {
         var selectedService = _catalog.GetOfferingBySlug(serviceSlug) ?? _catalog.GetMailServerOffering();
         var selectedPackage = _catalog.GetPackageBySlug(selectedService.Slug, packageSlug)
@@ -159,6 +188,7 @@ public class MailServiceEnquiryController : Controller
             SelectedServiceSlug = selectedService.Slug,
             SelectedPackageSlug = selectedPackage.Slug,
             ServersRequired = servers is >= 1 and <= 100 ? servers : 1,
+            BillingCycle = NormalizeBillingCycle(billing),
             HasPreselectedSolution = !string.IsNullOrWhiteSpace(serviceSlug) || !string.IsNullOrWhiteSpace(packageSlug)
         };
 
@@ -173,14 +203,93 @@ public class MailServiceEnquiryController : Controller
     {
         var fallbackService = trustedService ?? _catalog.GetMailServerOffering();
         var fallbackPackage = trustedPackage ?? fallbackService.Packages.First();
+        vm.BillingCycle = NormalizeBillingCycle(vm.BillingCycle);
+        var displayCycle = vm.BillingCycle == "both" ? "monthly" : vm.BillingCycle;
+        var pricing = ResolvePackagePricing(fallbackPackage, displayCycle);
 
         vm.AvailableServices = _catalog.GetAllOfferings();
         vm.ResolvedServiceName = fallbackService.Name;
         vm.ResolvedPackageName = fallbackPackage.Name;
-        vm.ResolvedPackagePrice = fallbackPackage.PriceDisplay;
-        vm.ResolvedPackageUsdPrice = fallbackPackage.UsdPriceDisplay ?? fallbackPackage.PriceDisplay;
-        vm.ResolvedBillingPeriod = fallbackPackage.BillingPeriod;
+        vm.ResolvedPackagePrice = pricing.PriceInr;
+        vm.ResolvedPackageUsdPrice = pricing.PriceUsd;
+        vm.ResolvedBillingPeriod = pricing.PeriodInr;
         vm.ResolvedInclusionBadge = fallbackPackage.PlanInclusionBadge;
+    }
+
+    internal static string NormalizeBillingCycle(string? raw)
+    {
+        var value = raw?.Trim();
+        if (string.Equals(value, "monthly", StringComparison.OrdinalIgnoreCase)) return "monthly";
+        if (string.Equals(value, "yearly", StringComparison.OrdinalIgnoreCase)) return "yearly";
+        return "both";
+    }
+
+    internal static decimal ParseMonthlyRate(string? raw)
+    {
+        if (string.IsNullOrWhiteSpace(raw)
+            || raw.Contains("Custom", StringComparison.OrdinalIgnoreCase)
+            || raw.Contains("Scoped", StringComparison.OrdinalIgnoreCase))
+        {
+            return 0m;
+        }
+
+        var m = Regex.Match(raw.Replace(",", ""), @"\d+(?:\.\d+)?");
+        return m.Success && decimal.TryParse(m.Value, NumberStyles.Any, CultureInfo.InvariantCulture, out var val)
+            ? val
+            : 0m;
+    }
+
+    internal static bool IsQuoteOnlyPrice(string? raw) =>
+        string.IsNullOrWhiteSpace(raw)
+        || raw.Contains("Custom", StringComparison.OrdinalIgnoreCase)
+        || raw.Contains("Scoped", StringComparison.OrdinalIgnoreCase);
+
+    internal static (string PriceInr, string PriceUsd, string PeriodInr, string OptionInr, string VerifiedPriceInr) ResolvePackagePricing(
+        MailPackagePlan pkg,
+        string billingCycle)
+    {
+        var usdRaw = !string.IsNullOrWhiteSpace(pkg.UsdPriceDisplay) ? pkg.UsdPriceDisplay : pkg.PriceDisplay;
+        if (IsQuoteOnlyPrice(pkg.PriceDisplay))
+        {
+            return (pkg.PriceDisplay, usdRaw, pkg.BillingPeriod, $"{pkg.Name} ({pkg.PriceDisplay})", pkg.PriceDisplay);
+        }
+
+        var monthlyInr = ParseMonthlyRate(pkg.PriceDisplay);
+        var enIn = CultureInfo.GetCultureInfo("en-IN");
+
+        if (NormalizeBillingCycle(billingCycle) == "yearly")
+        {
+            var annualInr = monthlyInr * 10m;
+            var saveInr = Math.Round(annualInr * 0.25m);
+            var strikeInr = annualInr + saveInr;
+            var annualInrText = annualInr.ToString("N0", enIn);
+            var strikeInrText = strikeInr.ToString("N0", enIn);
+            var saveInrText = saveInr.ToString("N0", enIn);
+            var priceInr = $"₹{annualInrText} / year";
+            var periodInr = $"Was ₹{strikeInrText} · Save ₹{saveInrText} (20% off)";
+            var optionInr = $"{pkg.Name} (₹{annualInrText} / year)";
+            var verifiedPriceInr = $"₹{annualInrText} / year (Was ₹{strikeInrText} · Save 20%)";
+
+            var annualUsd = Math.Round(annualInr / 75m, 2);
+            var annualUsdText = annualUsd.ToString("N2", CultureInfo.InvariantCulture);
+            var priceUsd = $"${annualUsdText} / year";
+
+            return (priceInr, priceUsd, periodInr, optionInr, verifiedPriceInr);
+        }
+
+        var saveMonthlyInr = Math.Round(monthlyInr * 0.25m);
+        var strikeMonthlyInr = monthlyInr + saveMonthlyInr;
+        var monthlyInrText = monthlyInr.ToString("N0", enIn);
+        var strikeMonthlyInrText = strikeMonthlyInr.ToString("N0", enIn);
+        var saveMonthlyInrText = saveMonthlyInr.ToString("N0", enIn);
+        var monthlyPeriodInr = $"Was ₹{strikeMonthlyInrText} · Save ₹{saveMonthlyInrText} (20% off)";
+        var monthlyUsdVal = Math.Round(monthlyInr / 75m, 2);
+        return (
+            $"₹{monthlyInrText} / month",
+            $"${monthlyUsdVal.ToString("N2", CultureInfo.InvariantCulture)} / month",
+            monthlyPeriodInr,
+            $"{pkg.Name} (₹{monthlyInrText} / month)",
+            $"₹{monthlyInrText} / month (Was ₹{strikeMonthlyInrText} · Save 20%)");
     }
 
     private static string GenerateReferenceCode()

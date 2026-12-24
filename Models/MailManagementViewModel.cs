@@ -30,7 +30,7 @@ public class MailManagementViewModel
 
     [Required(ErrorMessage = "Please select a support level.")]
     [Display(Name = "Support Level")]
-    public string SupportLevel { get; set; } = "Growth";
+    public string SupportLevel { get; set; } = string.Empty;
 
     [StringLength(2000)]
     [Display(Name = "Mail Server & Deliverability Notes")]

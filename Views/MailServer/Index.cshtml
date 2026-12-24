@@ -542,7 +542,9 @@
                                            asp-action="Index"
                                            asp-route-service="@Model.Service.Slug"
                                            asp-route-package="@pkg.Slug"
-                                           asp-fragment="contact-form">
+                                           asp-route-billing="yearly"
+                                           asp-fragment="contact-form"
+                                           data-billing-link="true">
                                             Choose Edition
                                         </a>
                                     </td>

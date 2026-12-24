@@ -44,6 +44,9 @@ public class MailServiceEnquiryViewModel
     [Display(Name = "Number of Server Nodes")]
     public int? ServersRequired { get; set; } = 1;
 
+    [StringLength(20)]
+    public string BillingCycle { get; set; } = "both";
+
     // Server-resolved read-only display fields (never bound/trusted on POST)
     [ValidateNever]
     public string ResolvedServiceName { get; set; } = string.Empty;

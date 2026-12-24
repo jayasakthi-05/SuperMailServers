@@ -1,18 +1,28 @@
 @using System.Text.Json
+@using SuperMailServers.Mvc.Controllers
 @model SuperMailServers.Mvc.Models.MailServiceEnquiryViewModel
 @{
+    var activeBillingCycle = MailServiceEnquiryController.NormalizeBillingCycle(Model.BillingCycle);
     var catalogPayload = Model.AvailableServices.Select(s => new
     {
         slug = s.Slug,
         name = s.Name,
-        packages = s.Packages.Select(p => new
+        packages = s.Packages.Select(p =>
         {
-            slug = p.Slug,
-            name = p.Name,
-            priceDisplay = p.PriceDisplay,
-            usdPriceDisplay = p.UsdPriceDisplay ?? p.PriceDisplay,
-            billingPeriod = p.BillingPeriod,
-            planInclusionBadge = p.PlanInclusionBadge
+            var usdRaw = p.UsdPriceDisplay ?? p.PriceDisplay;
+            var isQuoteOnly = MailServiceEnquiryController.IsQuoteOnlyPrice(p.PriceDisplay);
+            return new
+            {
+                slug = p.Slug,
+                name = p.Name,
+                priceDisplay = p.PriceDisplay,
+                usdPriceDisplay = usdRaw,
+                billingPeriod = p.BillingPeriod,
+                planInclusionBadge = p.PlanInclusionBadge,
+                rateInr = MailServiceEnquiryController.ParseMonthlyRate(p.PriceDisplay),
+                rateUsd = MailServiceEnquiryController.ParseMonthlyRate(usdRaw),
+                isQuoteOnly
+            };
         })
     });
     var selectedServiceObj = Model.AvailableServices.FirstOrDefault(s => s.Slug == Model.SelectedServiceSlug)
@@ -79,7 +89,6 @@
             <div class="col-md-4">
                 <small class="text-uppercase fw-bold d-block" style="color:var(--sms-cyan-dark);font-size:0.7rem;">@(showSelectedPrefix ? "Selected Package Price" : "Package Price")</small>
                 <span id="summary-package-price" class="fw-bold fs-6" style="color:var(--sms-navy);" data-inr="@Model.ResolvedPackagePrice" data-usd="@Model.ResolvedPackageUsdPrice">@Model.ResolvedPackagePrice</span>
-                <small id="summary-billing-period" class="d-block text-secondary">@Model.ResolvedBillingPeriod</small>
             </div>
         </div>
         <div class="mt-2 pt-2 border-top small fw-semibold" style="border-color:rgba(10,88,202,0.25) !important;color:var(--sms-success);">
@@ -93,6 +102,7 @@
         <input asp-for="ReturnUrl" type="hidden" />
         <input asp-for="HasPreselectedSolution" type="hidden" />
         <input asp-for="ServersRequired" type="hidden" />
+        <input asp-for="BillingCycle" type="hidden" id="BillingCycle" value="@activeBillingCycle" />
 
         <h3 class="h6 text-uppercase fw-bold mb-3" style="color:var(--sms-cyan-dark);letter-spacing:0.06em;">1. @(showSelectedPrefix ? "Selected Solution" : "Solution")</h3>
         <div class="row g-3 mb-4">
@@ -117,10 +127,40 @@
 
             <div class="col-md-6">
                 <label asp-for="SelectedPackageSlug" class="form-label fw-bold">@(showSelectedPrefix ? "Selected Pricing Package" : "Pricing Package")</label>
-                <select asp-for="SelectedPackageSlug" class="form-select" id="SelectedPackageSlug">
-                    @foreach (var pkg in selectedServiceObj.Packages)
+                @{
+                    var showSplitCycles = activeBillingCycle == "both"
+                        && selectedServiceObj.Packages.Any(p => !MailServiceEnquiryController.IsQuoteOnlyPrice(p.PriceDisplay));
+                    var activePkgSlug = !string.IsNullOrWhiteSpace(Model.SelectedPackageSlug)
+                        ? Model.SelectedPackageSlug
+                        : selectedServiceObj.Packages.First().Slug;
+                }
+                <select name="SelectedPackageSlug" class="form-select" id="SelectedPackageSlug">
+                    @if (showSplitCycles)
                     {
-                        <option value="@pkg.Slug">@pkg.Name (@pkg.PriceDisplay)</option>
+                        <optgroup label="Monthly Packages">
+                            @foreach (var pkg in selectedServiceObj.Packages)
+                            {
+                                var mPricing = MailServiceEnquiryController.ResolvePackagePricing(pkg, "monthly");
+                                var isSel = string.Equals(pkg.Slug, activePkgSlug, StringComparison.OrdinalIgnoreCase);
+                                <option value="@($"{pkg.Slug}|monthly")" selected="@isSel">@($"{pkg.Name} — Monthly ({mPricing.PriceInr})")</option>
+                            }
+                        </optgroup>
+                        <optgroup label="Yearly Packages">
+                            @foreach (var pkg in selectedServiceObj.Packages)
+                            {
+                                var yPricing = MailServiceEnquiryController.ResolvePackagePricing(pkg, "yearly");
+                                <option value="@($"{pkg.Slug}|yearly")">@($"{pkg.Name} — Yearly ({yPricing.PriceInr})")</option>
+                            }
+                        </optgroup>
+                    }
+                    else
+                    {
+                        @foreach (var pkg in selectedServiceObj.Packages)
+                        {
+                            var pkgPricing = MailServiceEnquiryController.ResolvePackagePricing(pkg, activeBillingCycle == "both" ? "yearly" : activeBillingCycle);
+                            var isSel = string.Equals(pkg.Slug, activePkgSlug, StringComparison.OrdinalIgnoreCase);
+                            <option value="@pkg.Slug" selected="@isSel">@pkgPricing.OptionInr</option>
+                        }
                     }
                 </select>
                 <span asp-validation-for="SelectedPackageSlug" class="text-danger small"></span>
