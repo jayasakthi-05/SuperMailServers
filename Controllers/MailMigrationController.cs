@@ -45,15 +45,18 @@ public class MailMigrationController : Controller
 
     private readonly IMailCatalogService _catalog;
     private readonly IEnquiryStorageService _storage;
+    private readonly IMailNotificationService _notifier;
     private readonly ILogger<MailMigrationController> _logger;
 
     public MailMigrationController(
         IMailCatalogService catalog,
         IEnquiryStorageService storage,
+        IMailNotificationService notifier,
         ILogger<MailMigrationController> logger)
     {
         _catalog = catalog;
         _storage = storage;
+        _notifier = notifier;
         _logger = logger;
     }
 
@@ -131,9 +134,13 @@ public class MailMigrationController : Controller
             return View(model);
         }
 
+        var emailSent = await _notifier.TrySendMigrationNotificationAsync(entity, cancellationToken);
+
         TempData["MigrationSuccess"] = true;
         TempData["MigrationRef"] = referenceCode;
-        TempData["MigrationMessage"] = "Thank you for your enquiry. Our deliverability team will review your sending volume and migration details and contact you to plan your cutover and IP warm-up.";
+        TempData["MigrationMessage"] = emailSent
+            ? "Thank you for your enquiry. Your migration request has been sent to our deliverability team to plan your cutover and IP warm-up."
+            : "Thank you for your enquiry. Our deliverability team will review your sending volume and migration details and contact you to plan your cutover and IP warm-up.";
 
         return Redirect($"{Url.Action(nameof(Index))}#migration-form");
     }

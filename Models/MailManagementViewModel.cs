@@ -26,7 +26,7 @@ public class MailManagementViewModel
 
     [Required(ErrorMessage = "Please select your current mail provider.")]
     [Display(Name = "Current Mail Provider")]
-    public string CurrentMailProvider { get; set; } = "SuperMailServers.com";
+    public string CurrentMailProvider { get; set; } = "SuperMailServers";
 
     [Required(ErrorMessage = "Please select a support level.")]
     [Display(Name = "Support Level")]

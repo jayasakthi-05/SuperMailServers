@@ -9,7 +9,7 @@ public class MailManagementController : Controller
 {
     private static readonly IReadOnlyList<string> ManagementProviders =
     [
-        "SuperMailServers.com",
+        "SuperMailServers",
         "Self-Hosted Postfix / Exim / PowerMTA",
         "MailWizz / Listmonk / Mautic",
         "SendGrid",
@@ -27,13 +27,16 @@ public class MailManagementController : Controller
     ];
 
     private readonly IEnquiryStorageService _storage;
+    private readonly IMailNotificationService _notifier;
     private readonly ILogger<MailManagementController> _logger;
 
     public MailManagementController(
         IEnquiryStorageService storage,
+        IMailNotificationService notifier,
         ILogger<MailManagementController> logger)
     {
         _storage = storage;
+        _notifier = notifier;
         _logger = logger;
     }
 
@@ -104,9 +107,13 @@ public class MailManagementController : Controller
             return View(model);
         }
 
+        var emailSent = await _notifier.TrySendManagementNotificationAsync(entity, cancellationToken);
+
         TempData["ManagementSuccess"] = true;
         TempData["ManagementRef"] = referenceCode;
-        TempData["ManagementMessage"] = $"Thank you. Your Managed Mail Server ({entity.SupportLevel}) onboarding request has been logged and an SMTP engineer will call you back shortly.";
+        TempData["ManagementMessage"] = emailSent
+            ? $"Thank you. Your Managed Mail Server ({entity.SupportLevel}) onboarding request has been sent to our SMTP engineering team."
+            : $"Thank you. Your Managed Mail Server ({entity.SupportLevel}) onboarding request has been logged and an SMTP engineer will call you back shortly.";
 
         return Redirect($"{Url.Action(nameof(Index))}#management-form");
     }

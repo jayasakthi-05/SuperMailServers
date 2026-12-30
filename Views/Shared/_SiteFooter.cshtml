@@ -1,3 +1,11 @@
+@{
+    var footerPath = (Context.Request.Path.Value ?? string.Empty).ToLowerInvariant();
+    var plansHref = footerPath.StartsWith("/mail-management") || footerPath.StartsWith("/mailmanagement")
+        ? "#support-levels"
+        : footerPath.StartsWith("/mail-migration") || footerPath.StartsWith("/mailmigration")
+            ? "#migration-pricing"
+            : "/#plans";
+}
 <footer class="sms-footer" role="contentinfo">
     <div class="container">
         <div class="row g-4 justify-content-between">
@@ -5,15 +13,15 @@
             <div class="col-lg-4 col-md-12 mb-3 mb-lg-0">
                 <a class="sms-brand text-white mb-3 d-inline-flex" asp-controller="Home" asp-action="Index">
                     <span class="sms-brand-mark">
-                        <img src="~/images/logo-mark.svg" alt="SuperMailServers.com logo" width="22" height="22" />
+                        <img src="~/images/logo-mark.svg" alt="SuperMailServers logo" width="22" height="22" />
                     </span>
                     <span class="sms-brand-text">
-                        <span class="sms-brand-title text-white">Super<em>Mail</em>Servers.com</span>
+                        <span class="sms-brand-title text-white">Super<em>Mail</em>Servers</span>
                         <span class="sms-brand-badge">Powered by CELEXSA</span>
                     </span>
                 </a>
                 <p class="mt-2 mb-0 small" style="color:#DDD6FE;max-width:350px;">
-                    SuperMailServers.com delivers dedicated SMTP and email campaign servers built around your sending domains, supported by guided IP warm-up, ongoing mail management, and planned mail migration.
+                    SuperMailServers delivers dedicated SMTP and email campaign servers built around your sending domains, supported by guided IP warm-up, ongoing mail management, and planned mail migration.
                 </p>
             </div>
 
@@ -46,17 +54,18 @@
                 <ul class="sms-footer-links">
                     <li><a href="/contact">Support</a></li>
                     <li><a href="/contact#contact-form">Contact</a></li>
-                    <li><a href="/#plans">Plans &amp; Pricing</a></li>
+                    <li><a href="@plansHref">Plans &amp; Pricing</a></li>
                     <li><a href="/privacy-policy">Privacy Policy</a></li>
                     <li><a href="/terms-and-conditions">Terms &amp; Conditions</a></li>
+                    <li><a href="https://shop.celexsa.com/support/legal.php" target="_blank" rel="noopener noreferrer">Legal Agreements</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="sms-footer-bottom">
-            <span>&copy; <span id="yr">@DateTime.UtcNow.Year</span> SuperMailServers.com. All rights reserved.</span>
+            <span>&copy; <span id="yr">@DateTime.UtcNow.Year</span> SuperMailServers. All rights reserved.</span>
             <div>
-                <span style="color:#DDD6FE;">Powered by <a href="https://www.celexsa.com/" target="_blank" rel="noopener" style="color:#C4B5FD;font-weight:700;">CELEXSA</a></span>
+                <a href="https://www.celexsa.com/" target="_blank" rel="noopener noreferrer" style="color:#DDD6FE;">Powered by <span style="color:#C4B5FD;font-weight:700;">CELEXSA</span></a>
             </div>
         </div>
     </div>
