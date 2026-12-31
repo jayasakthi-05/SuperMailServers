@@ -1,11 +1,291 @@
 {
   "version": 4,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "BouncyCastle.Cryptography/2.7.0": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/BouncyCastle.Cryptography.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/BouncyCastle.Cryptography.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "MailKit/5.2.1": {
+        "type": "package",
+        "dependencies": {
+          "MimeKit.Core": "5.2.1"
+        },
+        "compile": {
+          "lib/net10.0/MailKit.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/MailKit.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        }
+      },
+      "MimeKit/5.2.1": {
+        "type": "package",
+        "dependencies": {
+          "MimeKit.Core": "5.2.1",
+          "MimeKit.Cryptography": "5.2.1"
+        }
+      },
+      "MimeKit.Core/5.2.1": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/MimeKit.Core.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/MimeKit.Core.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        }
+      },
+      "MimeKit.Cryptography/5.2.1": {
+        "type": "package",
+        "dependencies": {
+          "BouncyCastle.Cryptography": "2.7.0",
+          "MimeKit.Core": "5.2.1",
+          "System.Security.Cryptography.Pkcs": "10.0.16"
+        },
+        "compile": {
+          "lib/net10.0/MimeKit.Cryptography.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/MimeKit.Cryptography.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/10.0.16": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "BouncyCastle.Cryptography/2.7.0": {
+      "sha512": "U+12df8UEWHgBi04YVf/Lgi2dy3SItlIYvHjjEVa/BngCQIzDCDRBk50DDByCfDvSbe5pRNFr3b7UrVK2kMcLw==",
+      "type": "package",
+      "path": "bouncycastle.cryptography/2.7.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "bouncycastle.cryptography.2.7.0.nupkg.sha512",
+        "bouncycastle.cryptography.nuspec",
+        "lib/net461/BouncyCastle.Cryptography.dll",
+        "lib/net461/BouncyCastle.Cryptography.xml",
+        "lib/net6.0/BouncyCastle.Cryptography.dll",
+        "lib/net6.0/BouncyCastle.Cryptography.xml",
+        "lib/netstandard2.0/BouncyCastle.Cryptography.dll",
+        "lib/netstandard2.0/BouncyCastle.Cryptography.xml",
+        "packageIcon.png"
+      ]
+    },
+    "MailKit/5.2.1": {
+      "sha512": "z9+SvfkJUUMVZLJNZAFcNX/LXmaVpTui96o0CqNS+4oIh+hU0jlZMqLxpMxoAwwcrYYA6iWZNAmY7ZcAHbY6bQ==",
+      "type": "package",
+      "path": "mailkit/5.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/ExchangeOAuth2.md",
+        "docs/FAQ.md",
+        "docs/GMailOAuth2.md",
+        "docs/PortingGuide.md",
+        "docs/README.md",
+        "icons/mailkit-50.png",
+        "lib/net10.0/MailKit.dll",
+        "lib/net10.0/MailKit.dll.config",
+        "lib/net10.0/MailKit.pdb",
+        "lib/net10.0/MailKit.xml",
+        "lib/net462/MailKit.dll",
+        "lib/net462/MailKit.pdb",
+        "lib/net462/MailKit.xml",
+        "lib/net47/MailKit.dll",
+        "lib/net47/MailKit.pdb",
+        "lib/net47/MailKit.xml",
+        "lib/net48/MailKit.dll",
+        "lib/net48/MailKit.pdb",
+        "lib/net48/MailKit.xml",
+        "lib/net8.0/MailKit.dll",
+        "lib/net8.0/MailKit.dll.config",
+        "lib/net8.0/MailKit.pdb",
+        "lib/net8.0/MailKit.xml",
+        "lib/netstandard2.0/MailKit.dll",
+        "lib/netstandard2.0/MailKit.pdb",
+        "lib/netstandard2.0/MailKit.xml",
+        "lib/netstandard2.1/MailKit.dll",
+        "lib/netstandard2.1/MailKit.dll.config",
+        "lib/netstandard2.1/MailKit.pdb",
+        "lib/netstandard2.1/MailKit.xml",
+        "mailkit.5.2.1.nupkg.sha512",
+        "mailkit.nuspec"
+      ]
+    },
+    "MimeKit/5.2.1": {
+      "sha512": "JE76xclixFWEugM6ejcAHBn7u+GdmjxUHKtP5Uy8rdzL1se/hjVFTT6gXV+BJQMCkxgztkwEI+bYdmU5Xt4ZlA==",
+      "type": "package",
+      "path": "mimekit/5.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/README.md",
+        "icons/mimekit-50.png",
+        "mimekit.5.2.1.nupkg.sha512",
+        "mimekit.nuspec"
+      ]
+    },
+    "MimeKit.Core/5.2.1": {
+      "sha512": "iMtY/O8Y68iLcd7zLmdMDyB/KVzzBpqbkWR9n65j5SykDRZG5zGt+iHDREuIw4wjLgGDauA1N3n9WDN23rlVVQ==",
+      "type": "package",
+      "path": "mimekit.core/5.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/FAQ.md",
+        "docs/README.md",
+        "icons/mimekit-50.png",
+        "lib/net10.0/MimeKit.Core.dll",
+        "lib/net10.0/MimeKit.Core.dll.config",
+        "lib/net10.0/MimeKit.Core.pdb",
+        "lib/net10.0/MimeKit.Core.xml",
+        "lib/net462/MimeKit.Core.dll",
+        "lib/net462/MimeKit.Core.pdb",
+        "lib/net462/MimeKit.Core.xml",
+        "lib/net47/MimeKit.Core.dll",
+        "lib/net47/MimeKit.Core.pdb",
+        "lib/net47/MimeKit.Core.xml",
+        "lib/net48/MimeKit.Core.dll",
+        "lib/net48/MimeKit.Core.pdb",
+        "lib/net48/MimeKit.Core.xml",
+        "lib/net8.0/MimeKit.Core.dll",
+        "lib/net8.0/MimeKit.Core.dll.config",
+        "lib/net8.0/MimeKit.Core.pdb",
+        "lib/net8.0/MimeKit.Core.xml",
+        "lib/netstandard2.0/MimeKit.Core.dll",
+        "lib/netstandard2.0/MimeKit.Core.pdb",
+        "lib/netstandard2.0/MimeKit.Core.xml",
+        "lib/netstandard2.1/MimeKit.Core.dll",
+        "lib/netstandard2.1/MimeKit.Core.dll.config",
+        "lib/netstandard2.1/MimeKit.Core.pdb",
+        "lib/netstandard2.1/MimeKit.Core.xml",
+        "mimekit.core.5.2.1.nupkg.sha512",
+        "mimekit.core.nuspec"
+      ]
+    },
+    "MimeKit.Cryptography/5.2.1": {
+      "sha512": "6un4KL40qoxTI4foQjTijN8I/X9VZB3Qexqi3sfMYF0ACp6/FXsd3C1mYx9R2mhI3mBqt4wAD7zzrenMBPvcIw==",
+      "type": "package",
+      "path": "mimekit.cryptography/5.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/FAQ.md",
+        "docs/README.md",
+        "icons/mimekit-50.png",
+        "lib/net10.0/MimeKit.Cryptography.dll",
+        "lib/net10.0/MimeKit.Cryptography.dll.config",
+        "lib/net10.0/MimeKit.Cryptography.pdb",
+        "lib/net10.0/MimeKit.Cryptography.xml",
+        "lib/net462/MimeKit.Cryptography.dll",
+        "lib/net462/MimeKit.Cryptography.pdb",
+        "lib/net462/MimeKit.Cryptography.xml",
+        "lib/net47/MimeKit.Cryptography.dll",
+        "lib/net47/MimeKit.Cryptography.pdb",
+        "lib/net47/MimeKit.Cryptography.xml",
+        "lib/net48/MimeKit.Cryptography.dll",
+        "lib/net48/MimeKit.Cryptography.pdb",
+        "lib/net48/MimeKit.Cryptography.xml",
+        "lib/net8.0/MimeKit.Cryptography.dll",
+        "lib/net8.0/MimeKit.Cryptography.dll.config",
+        "lib/net8.0/MimeKit.Cryptography.pdb",
+        "lib/net8.0/MimeKit.Cryptography.xml",
+        "lib/netstandard2.0/MimeKit.Cryptography.dll",
+        "lib/netstandard2.0/MimeKit.Cryptography.pdb",
+        "lib/netstandard2.0/MimeKit.Cryptography.xml",
+        "lib/netstandard2.1/MimeKit.Cryptography.dll",
+        "lib/netstandard2.1/MimeKit.Cryptography.dll.config",
+        "lib/netstandard2.1/MimeKit.Cryptography.pdb",
+        "lib/netstandard2.1/MimeKit.Cryptography.xml",
+        "mimekit.cryptography.5.2.1.nupkg.sha512",
+        "mimekit.cryptography.nuspec"
+      ]
+    },
+    "System.Security.Cryptography.Pkcs/10.0.16": {
+      "sha512": "gRnExUQuTqqhqKjmluyrH+oALicoAA+2wXWgT4zEIwOdLkNdcZwnUh4nEjyNh1HjhFEQLDwA2fCibQaNbMPKag==",
+      "type": "package",
+      "path": "system.security.cryptography.pkcs/10.0.16",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.Security.Cryptography.Pkcs.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/System.Security.Cryptography.Pkcs.targets",
+        "lib/net10.0/System.Security.Cryptography.Pkcs.dll",
+        "lib/net10.0/System.Security.Cryptography.Pkcs.xml",
+        "lib/net462/System.Security.Cryptography.Pkcs.dll",
+        "lib/net462/System.Security.Cryptography.Pkcs.xml",
+        "lib/net8.0/System.Security.Cryptography.Pkcs.dll",
+        "lib/net8.0/System.Security.Cryptography.Pkcs.xml",
+        "lib/net9.0/System.Security.Cryptography.Pkcs.dll",
+        "lib/net9.0/System.Security.Cryptography.Pkcs.xml",
+        "lib/netstandard2.0/System.Security.Cryptography.Pkcs.dll",
+        "lib/netstandard2.0/System.Security.Cryptography.Pkcs.xml",
+        "lib/netstandard2.1/System.Security.Cryptography.Pkcs.dll",
+        "lib/netstandard2.1/System.Security.Cryptography.Pkcs.xml",
+        "runtimes/win/lib/net10.0/System.Security.Cryptography.Pkcs.dll",
+        "runtimes/win/lib/net10.0/System.Security.Cryptography.Pkcs.xml",
+        "runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll",
+        "runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.xml",
+        "runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.dll",
+        "runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.xml",
+        "system.security.cryptography.pkcs.10.0.16.nupkg.sha512",
+        "system.security.cryptography.pkcs.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "MailKit >= 5.2.1",
+      "MimeKit >= 5.2.1"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\SAKTHI\\.nuget\\packages\\": {},
@@ -14,9 +294,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.Mvc.csproj",
-      "projectName": "SuperMailServers.Mvc",
-      "projectPath": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.Mvc.csproj",
+      "projectUniqueName": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.csproj",
+      "projectName": "SuperMailServers",
+      "projectPath": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.csproj",
       "packagesPath": "C:\\Users\\SAKTHI\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\obj\\",
       "projectStyle": "PackageReference",
@@ -58,6 +338,16 @@
       "net10.0": {
         "framework": "net10.0",
         "targetAlias": "net10.0",
+        "dependencies": {
+          "MailKit": {
+            "target": "Package",
+            "version": "[5.2.1, )"
+          },
+          "MimeKit": {
+            "target": "Package",
+            "version": "[5.2.1, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",

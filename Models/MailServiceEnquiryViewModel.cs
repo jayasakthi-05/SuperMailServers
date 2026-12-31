@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using Microsoft.AspNetCore.Mvc.ModelBinding.Validation;
 
-namespace SuperMailServers.Mvc.Models;
+namespace SuperMailServers.Models;
 
 /// <summary>
 /// ViewModel for the common /contact (/MailServiceEnquiry) contact and enquiry form.

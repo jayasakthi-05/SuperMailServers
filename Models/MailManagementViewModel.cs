@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using Microsoft.AspNetCore.Mvc.ModelBinding.Validation;
 
-namespace SuperMailServers.Mvc.Models;
+namespace SuperMailServers.Models;
 
 /// <summary>
 /// ViewModel for the /mail-management page including FAQs and the onboarding callback form.
@@ -35,6 +35,9 @@ public class MailManagementViewModel
     [StringLength(2000)]
     [Display(Name = "Mail Server & Deliverability Notes")]
     public string? WorkloadNotes { get; set; }
+
+    [Display(Name = "Consent")]
+    public bool ConsentAccepted { get; set; }
 
     [ValidateNever]
     public IReadOnlyList<string> ProviderOptions { get; set; } = [];

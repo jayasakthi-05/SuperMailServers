@@ -1,0 +1,131 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SuperMailServers/1.0.0": {
+        "dependencies": {
+          "MailKit": "5.2.1",
+          "MimeKit": "5.2.1"
+        },
+        "runtime": {
+          "SuperMailServers.dll": {}
+        }
+      },
+      "BouncyCastle.Cryptography/2.7.0": {
+        "runtime": {
+          "lib/net6.0/BouncyCastle.Cryptography.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.7.0.16391"
+          }
+        }
+      },
+      "MailKit/5.2.1": {
+        "dependencies": {
+          "MimeKit.Core": "5.2.1"
+        },
+        "runtime": {
+          "lib/net10.0/MailKit.dll": {
+            "assemblyVersion": "5.2.0.0",
+            "fileVersion": "5.2.1.0"
+          }
+        }
+      },
+      "MimeKit/5.2.1": {
+        "dependencies": {
+          "MimeKit.Core": "5.2.1",
+          "MimeKit.Cryptography": "5.2.1"
+        }
+      },
+      "MimeKit.Core/5.2.1": {
+        "runtime": {
+          "lib/net10.0/MimeKit.Core.dll": {
+            "assemblyVersion": "5.2.0.0",
+            "fileVersion": "5.2.1.0"
+          }
+        }
+      },
+      "MimeKit.Cryptography/5.2.1": {
+        "dependencies": {
+          "BouncyCastle.Cryptography": "2.7.0",
+          "MimeKit.Core": "5.2.1",
+          "System.Security.Cryptography.Pkcs": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/MimeKit.Cryptography.dll": {
+            "assemblyVersion": "5.2.0.0",
+            "fileVersion": "5.2.1.0"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/10.0.16": {
+        "runtime": {
+          "lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1626.57010"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SuperMailServers/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BouncyCastle.Cryptography/2.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-U+12df8UEWHgBi04YVf/Lgi2dy3SItlIYvHjjEVa/BngCQIzDCDRBk50DDByCfDvSbe5pRNFr3b7UrVK2kMcLw==",
+      "path": "bouncycastle.cryptography/2.7.0",
+      "hashPath": "bouncycastle.cryptography.2.7.0.nupkg.sha512"
+    },
+    "MailKit/5.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-z9+SvfkJUUMVZLJNZAFcNX/LXmaVpTui96o0CqNS+4oIh+hU0jlZMqLxpMxoAwwcrYYA6iWZNAmY7ZcAHbY6bQ==",
+      "path": "mailkit/5.2.1",
+      "hashPath": "mailkit.5.2.1.nupkg.sha512"
+    },
+    "MimeKit/5.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JE76xclixFWEugM6ejcAHBn7u+GdmjxUHKtP5Uy8rdzL1se/hjVFTT6gXV+BJQMCkxgztkwEI+bYdmU5Xt4ZlA==",
+      "path": "mimekit/5.2.1",
+      "hashPath": "mimekit.5.2.1.nupkg.sha512"
+    },
+    "MimeKit.Core/5.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iMtY/O8Y68iLcd7zLmdMDyB/KVzzBpqbkWR9n65j5SykDRZG5zGt+iHDREuIw4wjLgGDauA1N3n9WDN23rlVVQ==",
+      "path": "mimekit.core/5.2.1",
+      "hashPath": "mimekit.core.5.2.1.nupkg.sha512"
+    },
+    "MimeKit.Cryptography/5.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6un4KL40qoxTI4foQjTijN8I/X9VZB3Qexqi3sfMYF0ACp6/FXsd3C1mYx9R2mhI3mBqt4wAD7zzrenMBPvcIw==",
+      "path": "mimekit.cryptography/5.2.1",
+      "hashPath": "mimekit.cryptography.5.2.1.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gRnExUQuTqqhqKjmluyrH+oALicoAA+2wXWgT4zEIwOdLkNdcZwnUh4nEjyNh1HjhFEQLDwA2fCibQaNbMPKag==",
+      "path": "system.security.cryptography.pkcs/10.0.16",
+      "hashPath": "system.security.cryptography.pkcs.10.0.16.nupkg.sha512"
+    }
+  }
+}

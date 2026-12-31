@@ -1,4 +1,4 @@
-namespace SuperMailServers.Mvc.Models;
+namespace SuperMailServers.Models;
 
 public class ErrorViewModel
 {

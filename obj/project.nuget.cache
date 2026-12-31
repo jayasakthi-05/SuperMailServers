@@ -1,8 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "xDjJce8N3rw=",
+  "dgSpecHash": "ZghVx2LxIAg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.Mvc.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SAKTHI\\.nuget\\packages\\bouncycastle.cryptography\\2.7.0\\bouncycastle.cryptography.2.7.0.nupkg.sha512",
+    "C:\\Users\\SAKTHI\\.nuget\\packages\\mailkit\\5.2.1\\mailkit.5.2.1.nupkg.sha512",
+    "C:\\Users\\SAKTHI\\.nuget\\packages\\mimekit\\5.2.1\\mimekit.5.2.1.nupkg.sha512",
+    "C:\\Users\\SAKTHI\\.nuget\\packages\\mimekit.core\\5.2.1\\mimekit.core.5.2.1.nupkg.sha512",
+    "C:\\Users\\SAKTHI\\.nuget\\packages\\mimekit.cryptography\\5.2.1\\mimekit.cryptography.5.2.1.nupkg.sha512",
+    "C:\\Users\\SAKTHI\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.16\\system.security.cryptography.pkcs.10.0.16.nupkg.sha512"
+  ],
   "logs": []
 }

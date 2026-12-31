@@ -1,9 +1,11 @@
 using System.Security.Cryptography;
+using Celexsa.Utilities.Integrations;
 using Microsoft.AspNetCore.Mvc;
-using SuperMailServers.Mvc.Models;
-using SuperMailServers.Mvc.Services;
+using Microsoft.AspNetCore.RateLimiting;
+using SuperMailServers.Models;
+using SuperMailServers.Services;
 
-namespace SuperMailServers.Mvc.Controllers;
+namespace SuperMailServers.Controllers;
 
 public class MailManagementController : Controller
 {
@@ -63,8 +65,13 @@ public class MailManagementController : Controller
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [EnableRateLimiting("InquiryLimit")]
     public async Task<IActionResult> Index(MailManagementViewModel model, CancellationToken cancellationToken)
     {
+        // Reject malformed or malicious input before anything is saved or emailed.
+        ModelState.CheckContact(model.FullName, model.BusinessEmail, model.ContactNumber);
+        ModelState.CheckMessage(nameof(model.WorkloadNotes), model.WorkloadNotes);
+
         if (!ManagementProviders.Contains(model.CurrentMailProvider))
         {
             ModelState.AddModelError(nameof(model.CurrentMailProvider), "Please select a valid current mail provider.");
@@ -91,6 +98,7 @@ public class MailManagementController : Controller
             CurrentMailProvider = model.CurrentMailProvider.Trim(),
             SupportLevel = model.SupportLevel.Trim(),
             WorkloadNotes = model.WorkloadNotes?.Trim(),
+            ConsentAccepted = model.ConsentAccepted,
             CreatedAtUtc = DateTime.UtcNow,
             ClientIpAddress = HttpContext.Connection.RemoteIpAddress?.ToString()
         };

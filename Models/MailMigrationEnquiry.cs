@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace SuperMailServers.Mvc.Models;
+namespace SuperMailServers.Models;
 
 /// <summary>
 /// Persistent record storing SMTP / campaign mail migration enquiries.

@@ -1,7 +1,7 @@
 using System.Text.Json;
-using SuperMailServers.Mvc.Models;
+using SuperMailServers.Models;
 
-namespace SuperMailServers.Mvc.Services;
+namespace SuperMailServers.Services;
 
 /// <summary>
 /// Persists verified service and migration enquiries locally in App_Data.

@@ -1,4 +1,4 @@
-@model SuperMailServers.Mvc.Models.MailManagementViewModel
+@model SuperMailServers.Models.MailManagementViewModel
 @{
     ViewData["Title"] = "Mail Server Management Services | SuperMailServers.com";
     ViewData["Description"] = "Keep your dedicated SMTP and campaign mail servers healthy, authenticated, and running smoothly. Ongoing IP pool tuning, DKIM rotation, RBL monitoring, and MTA support.";
@@ -583,6 +583,13 @@
                                 <textarea asp-for="WorkloadNotes" class="form-control" rows="4" placeholder="MTA or campaign app (if any), number of mail server nodes/IPs, sending domains, or urgent deliverability pain points..."></textarea>
                                 <span asp-validation-for="WorkloadNotes" class="text-danger small"></span>
                             </div>
+                        </div>
+
+                        <div class="form-check mb-4">
+                            <input asp-for="ConsentAccepted" class="form-check-input" type="checkbox" id="ManagementConsent" />
+                            <label class="form-check-label small" for="ManagementConsent">
+                                I would like to be contacted about my enquiry, and to receive service updates from SuperMailServers by email and WhatsApp.
+                            </label>
                         </div>
 
                         <div class="d-grid d-md-flex justify-content-md-center">

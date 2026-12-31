@@ -1,6 +1,6 @@
 @using System.Text.Json
-@using SuperMailServers.Mvc.Controllers
-@model SuperMailServers.Mvc.Models.MailServiceEnquiryViewModel
+@using SuperMailServers.Controllers
+@model SuperMailServers.Models.MailServiceEnquiryViewModel
 @{
     var activeBillingCycle = MailServiceEnquiryController.NormalizeBillingCycle(Model.BillingCycle);
     var catalogPayload = Model.AvailableServices.Select(s => new

@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
-using SuperMailServers.Mvc.Models;
-using SuperMailServers.Mvc.Services;
+using SuperMailServers.Models;
+using SuperMailServers.Services;
 
-namespace SuperMailServers.Mvc.Controllers;
+namespace SuperMailServers.Controllers;
 
 public class MailServerController : Controller
 {

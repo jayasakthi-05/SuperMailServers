@@ -1,11 +1,13 @@
 using System.Globalization;
 using System.Security.Cryptography;
 using System.Text.RegularExpressions;
+using Celexsa.Utilities.Integrations;
 using Microsoft.AspNetCore.Mvc;
-using SuperMailServers.Mvc.Models;
-using SuperMailServers.Mvc.Services;
+using Microsoft.AspNetCore.RateLimiting;
+using SuperMailServers.Models;
+using SuperMailServers.Services;
 
-namespace SuperMailServers.Mvc.Controllers;
+namespace SuperMailServers.Controllers;
 
 public class MailServiceEnquiryController : Controller
 {
@@ -43,8 +45,15 @@ public class MailServiceEnquiryController : Controller
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [EnableRateLimiting("InquiryLimit")]
     public async Task<IActionResult> Index(MailServiceEnquiryViewModel model, CancellationToken cancellationToken)
     {
+        // Reject malformed or malicious input before anything is saved or emailed.
+        ModelState.CheckContact(model.FullName, model.BusinessEmail, model.ContactNumber);
+        ModelState.CheckLine(nameof(model.CompanyName), model.CompanyName);
+        ModelState.CheckLine(nameof(model.Country), model.Country);
+        ModelState.CheckMessage(nameof(model.AdditionalRequirements), model.AdditionalRequirements);
+
         // Always resolve trusted service & package strictly server-side; never trust client-submitted price.
         var trustedService = _catalog.GetOfferingBySlug(model.SelectedServiceSlug);
         if (trustedService is null)

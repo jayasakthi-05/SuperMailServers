@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace SuperMailServers.Mvc.Models;
+namespace SuperMailServers.Models;
 
 /// <summary>
 /// Persistent record storing Managed Mail Server onboarding callback requests.
@@ -26,6 +26,8 @@ public class MailManagementEnquiry
 
     [MaxLength(2000)]
     public string? WorkloadNotes { get; set; }
+
+    public bool ConsentAccepted { get; set; }
 
     public DateTime CreatedAtUtc { get; set; } = DateTime.UtcNow;
 

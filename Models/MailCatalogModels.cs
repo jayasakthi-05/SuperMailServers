@@ -1,4 +1,4 @@
-namespace SuperMailServers.Mvc.Models;
+namespace SuperMailServers.Models;
 
 /// <summary>
 /// Represents an icon + title + description card used across Mail Server page sections.

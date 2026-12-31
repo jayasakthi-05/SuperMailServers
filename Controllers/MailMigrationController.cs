@@ -1,9 +1,11 @@
 using System.Security.Cryptography;
+using Celexsa.Utilities.Integrations;
 using Microsoft.AspNetCore.Mvc;
-using SuperMailServers.Mvc.Models;
-using SuperMailServers.Mvc.Services;
+using Microsoft.AspNetCore.RateLimiting;
+using SuperMailServers.Models;
+using SuperMailServers.Services;
 
-namespace SuperMailServers.Mvc.Controllers;
+namespace SuperMailServers.Controllers;
 
 public class MailMigrationController : Controller
 {
@@ -78,8 +80,18 @@ public class MailMigrationController : Controller
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [EnableRateLimiting("InquiryLimit")]
     public async Task<IActionResult> Index(MailMigrationViewModel model, CancellationToken cancellationToken)
     {
+        // Reject malformed or malicious input before anything is saved or emailed.
+        ModelState.CheckContact(model.FullName, model.BusinessEmail, model.ContactNumber);
+        ModelState.CheckLine(nameof(model.CompanyName), model.CompanyName);
+        ModelState.CheckLine(nameof(model.Country), model.Country);
+        ModelState.CheckLine(nameof(model.MonthlyEmailVolume), model.MonthlyEmailVolume);
+        ModelState.CheckOption(nameof(model.ApproximateListSize), model.ApproximateListSize, ListSizes);
+        ModelState.CheckOption(nameof(model.PreferredSchedule), model.PreferredSchedule, ScheduleChoices);
+        ModelState.CheckMessage(nameof(model.AdditionalRequirements), model.AdditionalRequirements);
+
         if (!_catalog.GetExistingSmtpProviderOptions().Contains(model.CurrentSmtpProvider))
         {
             ModelState.AddModelError(nameof(model.CurrentSmtpProvider), "Please select a valid current ESP or SMTP provider.");

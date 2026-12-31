@@ -1,12 +1,720 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231190028194-b48fd8bbdade49f59f177364a3379b2e.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231190028194-b48fd8bbdade49f59f177364a3379b2e.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231184907536-7a3db7ccfe3043db816484f376beb317.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231184907536-7a3db7ccfe3043db816484f376beb317.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231184907604-7bab5e483b56410ab7ec7de8dfe76a50.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231184907604-7bab5e483b56410ab7ec7de8dfe76a50.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\EmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Integrations\\EmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Controllers\\MailManagementController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\MailManagementController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\CommonFuncs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Integrations\\CommonFuncs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SuperMailServers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Templates\\Email_Inquiry_Company.htm||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Templates\\Email_Inquiry_Company.htm||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\appsettings.Production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appsettings.Production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\InputValidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Integrations\\InputValidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\bin\\Debug\\net10.0\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net10.0\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\obj\\SuperMailServers.Mvc.csproj.nuget.g.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\SuperMailServers.Mvc.csproj.nuget.g.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231174026562-9db88678ad414c2082c4ea51413a9f6a.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231174026562-9db88678ad414c2082c4ea51413a9f6a.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231173823208-8c5d77583efc456ca8ba1fa70ef74f6c.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231173823208-8c5d77583efc456ca8ba1fa70ef74f6c.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171856357-10383cf96baf48c2a187ec8e1f70dc99.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231171856357-10383cf96baf48c2a187ec8e1f70dc99.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171508306-3d5dee6d2095463bb95359fb5e7ae198.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231171508306-3d5dee6d2095463bb95359fb5e7ae198.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171137267-db17eac9a8654718bdd7a1263bb23837.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231171137267-db17eac9a8654718bdd7a1263bb23837.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171045413-d45b7f196a2746e787c4ed30e0aa648d.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231171045413-d45b7f196a2746e787c4ed30e0aa648d.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Models\\MailManagementViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\MailManagementViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Services\\SmtpEmailNotificationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\SmtpEmailNotificationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\bin\\Debug\\net10.0\\Templates\\Email_Inquiry_Company.htm||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net10.0\\Templates\\Email_Inquiry_Company.htm||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Models\\MailManagementEnquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\MailManagementEnquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Views\\MailManagement\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\MailManagement\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231164007051-5ff5984d577d421280d1966dc7cef958.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231164007051-5ff5984d577d421280d1966dc7cef958.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231154949945-8238e38def4e4b5eb6fbdbdbb6e8612d.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231154949945-8238e38def4e4b5eb6fbdbdbb6e8612d.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231164007134-84a9245f1b464500aee8ed2db9fb9801.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231164007134-84a9245f1b464500aee8ed2db9fb9801.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231163304657-82750a46606542c2a3797a41e2269740.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231163304657-82750a46606542c2a3797a41e2269740.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160609859-fccf251fb94d4793bbd79c5857545140.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231160609859-fccf251fb94d4793bbd79c5857545140.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160334395-196294da57064dcd8ab06d5374218ea7.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231160334395-196294da57064dcd8ab06d5374218ea7.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160030547-09b498024eb3463fae9d9a53b33a30e9.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231160030547-09b498024eb3463fae9d9a53b33a30e9.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160030536-a782e01f65c64198ac8ff8ad5d447b2a.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231160030536-a782e01f65c64198ac8ff8ad5d447b2a.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231155810394-a2f45957d61d4a15bb28dd11eed85280.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231155810394-a2f45957d61d4a15bb28dd11eed85280.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231154950032-2cffdee080364bb2a56d9f9d8de41c3d.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231154950032-2cffdee080364bb2a56d9f9d8de41c3d.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231155810491-ba33a343600a4f04898a1ee6bce2cf01.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\Emails\\20261231155810491-ba33a343600a4f04898a1ee6bce2cf01.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\mail-service-enquiries.jsonl||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App_Data\\mail-service-enquiries.jsonl||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Controllers\\MailServiceEnquiryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\MailServiceEnquiryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Controllers\\MailMigrationController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\MailMigrationController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Templates\\Email_ThankYou_Customer.htm||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Templates\\Email_ThankYou_Customer.htm||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\bin\\Debug\\net10.0\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net10.0\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\AppConstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Integrations\\AppConstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261231190028194-b48fd8bbdade49f59f177364a3379b2e.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231190028194-b48fd8bbdade49f59f177364a3379b2e.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231190028194-b48fd8bbdade49f59f177364a3379b2e.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231190028194-b48fd8bbdade49f59f177364a3379b2e.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231190028194-b48fd8bbdade49f59f177364a3379b2e.html",
+              "ViewState": "AgIAAFUAAAAAAAAAAAD4v18AAAAqBAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T13:30:33.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20261231184907604-7bab5e483b56410ab7ec7de8dfe76a50.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231184907604-7bab5e483b56410ab7ec7de8dfe76a50.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231184907604-7bab5e483b56410ab7ec7de8dfe76a50.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231184907604-7bab5e483b56410ab7ec7de8dfe76a50.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231184907604-7bab5e483b56410ab7ec7de8dfe76a50.html",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T13:19:30.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20261231184907536-7a3db7ccfe3043db816484f376beb317.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231184907536-7a3db7ccfe3043db816484f376beb317.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231184907536-7a3db7ccfe3043db816484f376beb317.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231184907536-7a3db7ccfe3043db816484f376beb317.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231184907536-7a3db7ccfe3043db816484f376beb317.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T13:19:17.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CommonFuncs.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\CommonFuncs.cs",
+              "RelativeDocumentMoniker": "Integrations\\CommonFuncs.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\CommonFuncs.cs",
+              "RelativeToolTip": "Integrations\\CommonFuncs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8GAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T09:23:23.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MailManagementController.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Controllers\\MailManagementController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MailManagementController.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Controllers\\MailManagementController.cs",
+              "RelativeToolTip": "Controllers\\MailManagementController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T09:12:23.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\EmailService.cs",
+              "RelativeDocumentMoniker": "Integrations\\EmailService.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\EmailService.cs",
+              "RelativeToolTip": "Integrations\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T06:47:25.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SuperMailServers.csproj",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.csproj",
+              "RelativeDocumentMoniker": "SuperMailServers.csproj",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.csproj",
+              "RelativeToolTip": "SuperMailServers.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-31T13:02:58.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-31T12:43:57.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\bin\\Debug\\net10.0\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "bin\\Debug\\net10.0\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\bin\\Debug\\net10.0\\appsettings.Development.json",
+              "RelativeToolTip": "bin\\Debug\\net10.0\\appsettings.Development.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-31T09:15:27.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "appsettings.Production.json",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\appsettings.Production.json",
+              "RelativeToolTip": "appsettings.Production.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-31T09:38:55.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Email_Inquiry_Company.htm",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Templates\\Email_Inquiry_Company.htm",
+              "RelativeDocumentMoniker": "Templates\\Email_Inquiry_Company.htm",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Templates\\Email_Inquiry_Company.htm",
+              "RelativeToolTip": "Templates\\Email_Inquiry_Company.htm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T08:52:47.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SuperMailServers.Mvc.csproj.nuget.g.targets",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\obj\\SuperMailServers.Mvc.csproj.nuget.g.targets",
+              "RelativeDocumentMoniker": "obj\\SuperMailServers.Mvc.csproj.nuget.g.targets",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\obj\\SuperMailServers.Mvc.csproj.nuget.g.targets",
+              "RelativeToolTip": "obj\\SuperMailServers.Mvc.csproj.nuget.g.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-31T12:17:17.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InputValidator.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\InputValidator.cs",
+              "RelativeDocumentMoniker": "Integrations\\InputValidator.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\InputValidator.cs",
+              "RelativeToolTip": "Integrations\\InputValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T06:48:12.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-31T08:13:31.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20261231171856357-10383cf96baf48c2a187ec8e1f70dc99.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171856357-10383cf96baf48c2a187ec8e1f70dc99.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231171856357-10383cf96baf48c2a187ec8e1f70dc99.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171856357-10383cf96baf48c2a187ec8e1f70dc99.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231171856357-10383cf96baf48c2a187ec8e1f70dc99.html",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T11:49:00.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20261231173823208-8c5d77583efc456ca8ba1fa70ef74f6c.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231173823208-8c5d77583efc456ca8ba1fa70ef74f6c.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231173823208-8c5d77583efc456ca8ba1fa70ef74f6c.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231173823208-8c5d77583efc456ca8ba1fa70ef74f6c.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231173823208-8c5d77583efc456ca8ba1fa70ef74f6c.html",
+              "ViewState": "AgIAAFgAAAAAAAAAAAArwGYAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T12:08:30.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20261231174026562-9db88678ad414c2082c4ea51413a9f6a.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231174026562-9db88678ad414c2082c4ea51413a9f6a.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231174026562-9db88678ad414c2082c4ea51413a9f6a.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231174026562-9db88678ad414c2082c4ea51413a9f6a.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231174026562-9db88678ad414c2082c4ea51413a9f6a.html",
+              "ViewState": "AgIAAFUAAAAAAAAAAAArwGcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T12:10:31.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20261231171508306-3d5dee6d2095463bb95359fb5e7ae198.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171508306-3d5dee6d2095463bb95359fb5e7ae198.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231171508306-3d5dee6d2095463bb95359fb5e7ae198.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171508306-3d5dee6d2095463bb95359fb5e7ae198.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231171508306-3d5dee6d2095463bb95359fb5e7ae198.html",
+              "ViewState": "AgIAAFgAAAAAAAAAAAArwGUAAACwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T11:45:20.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20261231171137267-db17eac9a8654718bdd7a1263bb23837.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171137267-db17eac9a8654718bdd7a1263bb23837.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231171137267-db17eac9a8654718bdd7a1263bb23837.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171137267-db17eac9a8654718bdd7a1263bb23837.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231171137267-db17eac9a8654718bdd7a1263bb23837.html",
+              "ViewState": "AgIAAFgAAAAAAAAAAAArwGgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T11:41:42.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20261231171045413-d45b7f196a2746e787c4ed30e0aa648d.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171045413-d45b7f196a2746e787c4ed30e0aa648d.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231171045413-d45b7f196a2746e787c4ed30e0aa648d.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231171045413-d45b7f196a2746e787c4ed30e0aa648d.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231171045413-d45b7f196a2746e787c4ed30e0aa648d.html",
+              "ViewState": "AgIAAFgAAAAAAAAAAAArwGUAAACuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T11:40:55.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SmtpEmailNotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Services\\SmtpEmailNotificationService.cs",
+              "RelativeDocumentMoniker": "Services\\SmtpEmailNotificationService.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Services\\SmtpEmailNotificationService.cs",
+              "RelativeToolTip": "Services\\SmtpEmailNotificationService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAApwEAAAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T09:05:46.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Email_Inquiry_Company.htm",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\bin\\Debug\\net10.0\\Templates\\Email_Inquiry_Company.htm",
+              "RelativeDocumentMoniker": "bin\\Debug\\net10.0\\Templates\\Email_Inquiry_Company.htm",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\bin\\Debug\\net10.0\\Templates\\Email_Inquiry_Company.htm",
+              "RelativeToolTip": "bin\\Debug\\net10.0\\Templates\\Email_Inquiry_Company.htm",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAwwFwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T11:26:08.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MailManagementViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Models\\MailManagementViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\MailManagementViewModel.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Models\\MailManagementViewModel.cs",
+              "RelativeToolTip": "Models\\MailManagementViewModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwC0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T10:42:56.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20261231164007051-5ff5984d577d421280d1966dc7cef958.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231164007051-5ff5984d577d421280d1966dc7cef958.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231164007051-5ff5984d577d421280d1966dc7cef958.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231164007051-5ff5984d577d421280d1966dc7cef958.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231164007051-5ff5984d577d421280d1966dc7cef958.html",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAwwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T11:11:08.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20261231154949945-8238e38def4e4b5eb6fbdbdbb6e8612d.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231154949945-8238e38def4e4b5eb6fbdbdbb6e8612d.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231154949945-8238e38def4e4b5eb6fbdbdbb6e8612d.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231154949945-8238e38def4e4b5eb6fbdbdbb6e8612d.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231154949945-8238e38def4e4b5eb6fbdbdbb6e8612d.html",
+              "ViewState": "AgIAAFcAAAAAAAAAAAD4v2QAAACwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T10:20:02.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MailManagementEnquiry.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Models\\MailManagementEnquiry.cs",
+              "RelativeDocumentMoniker": "Models\\MailManagementEnquiry.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Models\\MailManagementEnquiry.cs",
+              "RelativeToolTip": "Models\\MailManagementEnquiry.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T10:40:40.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Views\\MailManagement\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\MailManagement\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Views\\MailManagement\\Index.cshtml",
+              "RelativeToolTip": "Views\\MailManagement\\Index.cshtml",
+              "ViewState": "AgIAAD4CAAAAAAAAAAAAAFACAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-31T10:44:50.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20261231164007134-84a9245f1b464500aee8ed2db9fb9801.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231164007134-84a9245f1b464500aee8ed2db9fb9801.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231164007134-84a9245f1b464500aee8ed2db9fb9801.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231164007134-84a9245f1b464500aee8ed2db9fb9801.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231164007134-84a9245f1b464500aee8ed2db9fb9801.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T11:11:18.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20261231163304657-82750a46606542c2a3797a41e2269740.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231163304657-82750a46606542c2a3797a41e2269740.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231163304657-82750a46606542c2a3797a41e2269740.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231163304657-82750a46606542c2a3797a41e2269740.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231163304657-82750a46606542c2a3797a41e2269740.html",
+              "ViewState": "AgIAAFgAAAAAAAAAAAD4v2cAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T11:03:11.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20261231160609859-fccf251fb94d4793bbd79c5857545140.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160609859-fccf251fb94d4793bbd79c5857545140.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231160609859-fccf251fb94d4793bbd79c5857545140.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160609859-fccf251fb94d4793bbd79c5857545140.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231160609859-fccf251fb94d4793bbd79c5857545140.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T10:36:13.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20261231160030547-09b498024eb3463fae9d9a53b33a30e9.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160030547-09b498024eb3463fae9d9a53b33a30e9.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231160030547-09b498024eb3463fae9d9a53b33a30e9.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160030547-09b498024eb3463fae9d9a53b33a30e9.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231160030547-09b498024eb3463fae9d9a53b33a30e9.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T10:34:28.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20261231155810394-a2f45957d61d4a15bb28dd11eed85280.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231155810394-a2f45957d61d4a15bb28dd11eed85280.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231155810394-a2f45957d61d4a15bb28dd11eed85280.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231155810394-a2f45957d61d4a15bb28dd11eed85280.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231155810394-a2f45957d61d4a15bb28dd11eed85280.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T10:28:27.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20261231160334395-196294da57064dcd8ab06d5374218ea7.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160334395-196294da57064dcd8ab06d5374218ea7.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231160334395-196294da57064dcd8ab06d5374218ea7.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160334395-196294da57064dcd8ab06d5374218ea7.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231160334395-196294da57064dcd8ab06d5374218ea7.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T10:33:38.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20261231154950032-2cffdee080364bb2a56d9f9d8de41c3d.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231154950032-2cffdee080364bb2a56d9f9d8de41c3d.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231154950032-2cffdee080364bb2a56d9f9d8de41c3d.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231154950032-2cffdee080364bb2a56d9f9d8de41c3d.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231154950032-2cffdee080364bb2a56d9f9d8de41c3d.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T10:20:30.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20261231160030536-a782e01f65c64198ac8ff8ad5d447b2a.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160030536-a782e01f65c64198ac8ff8ad5d447b2a.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231160030536-a782e01f65c64198ac8ff8ad5d447b2a.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231160030536-a782e01f65c64198ac8ff8ad5d447b2a.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231160030536-a782e01f65c64198ac8ff8ad5d447b2a.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T10:30:38.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20261231155810491-ba33a343600a4f04898a1ee6bce2cf01.html",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231155810491-ba33a343600a4f04898a1ee6bce2cf01.html",
+              "RelativeDocumentMoniker": "App_Data\\Emails\\20261231155810491-ba33a343600a4f04898a1ee6bce2cf01.html",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\Emails\\20261231155810491-ba33a343600a4f04898a1ee6bce2cf01.html",
+              "RelativeToolTip": "App_Data\\Emails\\20261231155810491-ba33a343600a4f04898a1ee6bce2cf01.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T10:28:36.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "mail-service-enquiries.jsonl",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\mail-service-enquiries.jsonl",
+              "RelativeDocumentMoniker": "App_Data\\mail-service-enquiries.jsonl",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\App_Data\\mail-service-enquiries.jsonl",
+              "RelativeToolTip": "App_Data\\mail-service-enquiries.jsonl",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-31T10:07:00.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "MailServiceEnquiryController.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Controllers\\MailServiceEnquiryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MailServiceEnquiryController.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Controllers\\MailServiceEnquiryController.cs",
+              "RelativeToolTip": "Controllers\\MailServiceEnquiryController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T08:17:42.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T06:17:09.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MailMigrationController.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Controllers\\MailMigrationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MailMigrationController.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Controllers\\MailMigrationController.cs",
+              "RelativeToolTip": "Controllers\\MailMigrationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T09:13:21.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Email_ThankYou_Customer.htm",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Templates\\Email_ThankYou_Customer.htm",
+              "RelativeDocumentMoniker": "Templates\\Email_ThankYou_Customer.htm",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Templates\\Email_ThankYou_Customer.htm",
+              "RelativeToolTip": "Templates\\Email_ThankYou_Customer.htm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-31T08:57:42.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\bin\\Debug\\net10.0\\appsettings.json",
+              "RelativeDocumentMoniker": "bin\\Debug\\net10.0\\appsettings.json",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\bin\\Debug\\net10.0\\appsettings.json",
+              "RelativeToolTip": "bin\\Debug\\net10.0\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-31T09:04:18.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AppConstants.cs",
+              "DocumentMoniker": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\AppConstants.cs",
+              "RelativeDocumentMoniker": "Integrations\\AppConstants.cs",
+              "ToolTip": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\Integrations\\AppConstants.cs",
+              "RelativeToolTip": "Integrations\\AppConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T06:45:02.428Z"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

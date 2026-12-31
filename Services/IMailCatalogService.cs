@@ -1,6 +1,6 @@
-using SuperMailServers.Mvc.Models;
+using SuperMailServers.Models;
 
-namespace SuperMailServers.Mvc.Services;
+namespace SuperMailServers.Services;
 
 /// <summary>
 /// Provides server-side SMTP and Email Campaign Server definitions, packages, and FAQs.
