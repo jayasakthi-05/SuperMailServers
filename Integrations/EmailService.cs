@@ -1,4 +1,4 @@
-﻿using MailKit.Net.Smtp;
+using MailKit.Net.Smtp;
 using MailKit.Security;
 using Microsoft.Extensions.Options;
 using MimeKit;
@@ -118,8 +118,7 @@ public class SmtpEmailService(
                 Directory.CreateDirectory(outputFolder);
                 var fileName = $"{DateTime.Now:yyyyMMddHHmmssfff}-{Guid.NewGuid():N}.html";
                 var filePath = Path.Combine(outputFolder, fileName);
-                await using var file = new FileStream(filePath, FileMode.CreateNew, FileAccess.Write, FileShare.None, 4096, useAsync: true);
-                await message.WriteToAsync(file);
+                await File.WriteAllTextAsync(filePath, htmlBody, System.Text.Encoding.UTF8);
                 logger.LogInformation("Saved development email '{Subject}' to {FilePath}.", subject, filePath);
                 return false;
             }

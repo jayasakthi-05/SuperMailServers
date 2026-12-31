@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SuperMailServers")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dfbbb376146cc5ad3e7a5b2b6bdbdd8716f1cbf0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d1f8cec0bbc196b3b85300569ce5a3f1496d78a")]
 [assembly: System.Reflection.AssemblyProductAttribute("SuperMailServers")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SuperMailServers")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

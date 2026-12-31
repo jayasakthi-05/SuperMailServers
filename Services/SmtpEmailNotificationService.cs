@@ -149,9 +149,9 @@ public class SmtpEmailNotificationService : IMailNotificationService
         {
             if (string.IsNullOrWhiteSpace(value)) continue;
             rows.Append("<tr>")
-                .Append("<td valign=\"top\" style=\"padding:10px 14px;font-size:13px;font-weight:600;color:#4B3A6E;background-color:#F6F3FE;border-bottom:1px solid #E4D7FC;\">")
+                .Append("<td style=\"background:#F6F3FE; border:1px solid #E4D7FC;\"><strong>")
                 .Append(WebUtility.HtmlEncode(label))
-                .Append("</td><td valign=\"top\" style=\"padding:10px 14px;font-size:13px;color:#1E0F3D;border-bottom:1px solid #E4D7FC;\">")
+                .Append("</strong></td><td style=\"border:1px solid #E4D7FC;\">")
                 .Append(WebUtility.HtmlEncode(value))
                 .Append("</td></tr>");
         }

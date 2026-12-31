@@ -105,3 +105,15 @@ C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj
 C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.pdb
 C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\SuperMailServers.genruntimeconfig.cache
 C:\Users\SAKTHI\.gemini\antigravity\scratch\Antigravity IDE\SuperMailServers\obj\Debug\net10.0\ref\SuperMailServers.dll
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\appsettings.Development.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\appsettings.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\appsettings.Production.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\Templates\Email_Inquiry_Company.htm
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\Templates\Email_ThankYou_Customer.htm
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\SuperMailServers.staticwebassets.runtime.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\SuperMailServers.staticwebassets.endpoints.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\SuperMailServers.exe
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\SuperMailServers.deps.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\SuperMailServers.runtimeconfig.json
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\SuperMailServers.dll
+C:\Users\SAKTHI\.gemini\antigravity\brain\d193c2ff-50a0-4b86-a4e5-83595bc46942\scratch\verify_build\SuperMailServers.pdb
