@@ -49,7 +49,7 @@ public class MailServiceEnquiryController : Controller
     public async Task<IActionResult> Index(MailServiceEnquiryViewModel model, CancellationToken cancellationToken)
     {
         // Reject malformed or malicious input before anything is saved or emailed.
-        ModelState.CheckContact(model.FullName, model.BusinessEmail, model.ContactNumber);
+        ModelState.CheckContact(model.FullName, model.BusinessEmail, model.ContactNumber, model.CountryCode, model.PhoneNational);
         ModelState.CheckLine(nameof(model.CompanyName), model.CompanyName);
         ModelState.CheckLine(nameof(model.Country), model.Country);
         ModelState.CheckMessage(nameof(model.AdditionalRequirements), model.AdditionalRequirements);
@@ -110,8 +110,8 @@ public class MailServiceEnquiryController : Controller
             FullName = model.FullName.Trim(),
             CompanyName = string.IsNullOrWhiteSpace(model.CompanyName) ? "Not Specified" : model.CompanyName.Trim(),
             BusinessEmail = model.BusinessEmail.Trim(),
-            ContactNumber = model.ContactNumber.Trim(),
-            Country = string.IsNullOrWhiteSpace(model.Country) ? "India" : model.Country.Trim(),
+            ContactNumber = InputValidator.FormatFullPhoneNumber(model.CountryCode, model.ContactNumber),
+            Country = string.IsNullOrWhiteSpace(model.Country) ? string.Empty : model.Country.Trim(),
             SelectedServiceSlug = trustedService.Slug,
             SelectedServiceName = trustedService.Name,
             SelectedPackageSlug = trustedPackage.Slug,

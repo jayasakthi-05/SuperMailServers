@@ -550,9 +550,25 @@
                             </div>
 
                             <div class="col-md-6">
-                                <label asp-for="ContactNumber" class="form-label fw-bold">Phone Number <span class="text-danger">*</span></label>
-                                <input asp-for="ContactNumber" type="tel" class="form-control" autocomplete="tel" required />
-                                <span asp-validation-for="ContactNumber" class="text-danger small"></span>
+                                <label for="@Html.IdFor(m => m.PhoneNational)" class="form-label fw-bold">Phone Number <span class="text-danger">*</span></label>
+                                <div class="sms-phone-group" data-sms-phone-group>
+                                    <input asp-for="CountryCode" type="hidden" class="sms-phone-iso" />
+                                    <input asp-for="ContactNumber" type="hidden" class="sms-phone-e164" />
+                                    <div class="sms-country-picker" data-sms-country-picker>
+                                        <button type="button" class="form-select sms-phone-code sms-country-toggle" aria-haspopup="listbox" aria-expanded="false" aria-label="Select country code">
+                                            <span class="sms-country-toggle-label">India (+91)</span>
+                                        </button>
+                                        <div class="sms-country-menu d-none" role="dialog" aria-label="Choose country calling code">
+                                            <div class="sms-country-search-wrap">
+                                                <i class="bi bi-search sms-country-search-icon" aria-hidden="true"></i>
+                                                <input type="text" class="form-control sms-country-search" placeholder="Search country or code..." autocomplete="off" aria-label="Search country or code" />
+                                            </div>
+                                            <div class="sms-country-list" role="listbox"></div>
+                                        </div>
+                                    </div>
+                                    <input asp-for="PhoneNational" type="tel" class="form-control sms-phone-input" autocomplete="tel-national" inputmode="tel" maxlength="25" placeholder="98765 43210" required />
+                                </div>
+                                <span asp-validation-for="ContactNumber" class="text-danger small d-block mt-1" data-sms-phone-error></span>
                             </div>
 
                             <div class="col-md-6">

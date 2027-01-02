@@ -1,5 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using Microsoft.AspNetCore.Mvc.ModelBinding.Validation;
+using SuperMailServers.Validation;
 
 namespace SuperMailServers.Models;
 
@@ -23,9 +24,19 @@ public class MailMigrationViewModel
     [Display(Name = "Email")]
     public string BusinessEmail { get; set; } = string.Empty;
 
+    [Required(ErrorMessage = "Please select a country code.")]
+    [StringLength(10)]
+    [Display(Name = "Country Code")]
+    public string CountryCode { get; set; } = "IN";
+
+    [StringLength(30)]
+    [Display(Name = "Phone Number")]
+    public string? PhoneNational { get; set; }
+
     [Required(ErrorMessage = "Please enter your phone number.")]
-    [RegularExpression(@"^[+\d\s\-()]{7,25}$", ErrorMessage = "Please enter a valid phone number.")]
-    [Display(Name = "Phone")]
+    [InternationalPhone(ErrorMessage = "Please enter a valid phone number for the selected country.")]
+    [StringLength(25, ErrorMessage = "Please enter a valid phone number for the selected country.")]
+    [Display(Name = "Phone Number")]
     public string ContactNumber { get; set; } = string.Empty;
 
     [StringLength(100)]
@@ -42,6 +53,7 @@ public class MailMigrationViewModel
 
     [Required(ErrorMessage = "Please enter your estimated monthly email volume.")]
     [StringLength(80)]
+    [RegularExpression(@"^(?!.*@)(?:[Uu]nder|[Oo]ver|[Aa]round|[Aa]pprox\.?|[Uu]p\s+to)?\s*[<>~]?\s*\d[\d,.]*(?:\s*[KkMm]|\s*[Mm]illion|\s*[Tt]housand)?(?:\s*[-–]\s*\d[\d,.]*(?:\s*[KkMm]|\s*[Mm]illion|\s*[Tt]housand)?)?\s*\+?\s*(?:[Ee]mails?|[Mm]sgs?|[Mm]essages?)?(?:\s*(?:/|[Pp]er)\s*(?:[Mm]o|[Mm]onth))?\s*$", ErrorMessage = "Please enter a valid monthly email volume (e.g. 500,000 or 500,000 emails / month).")]
     [Display(Name = "Estimated Monthly Email Volume")]
     public string MonthlyEmailVolume { get; set; } = string.Empty;
 

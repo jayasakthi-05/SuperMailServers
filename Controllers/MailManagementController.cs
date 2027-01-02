@@ -69,7 +69,7 @@ public class MailManagementController : Controller
     public async Task<IActionResult> Index(MailManagementViewModel model, CancellationToken cancellationToken)
     {
         // Reject malformed or malicious input before anything is saved or emailed.
-        ModelState.CheckContact(model.FullName, model.BusinessEmail, model.ContactNumber);
+        ModelState.CheckContact(model.FullName, model.BusinessEmail, model.ContactNumber, model.CountryCode, model.PhoneNational);
         ModelState.CheckMessage(nameof(model.WorkloadNotes), model.WorkloadNotes);
 
         if (!ManagementProviders.Contains(model.CurrentMailProvider))
@@ -94,7 +94,7 @@ public class MailManagementController : Controller
             ReferenceCode = referenceCode,
             FullName = model.FullName.Trim(),
             BusinessEmail = model.BusinessEmail.Trim(),
-            ContactNumber = model.ContactNumber.Trim(),
+            ContactNumber = InputValidator.FormatFullPhoneNumber(model.CountryCode, model.ContactNumber),
             CurrentMailProvider = model.CurrentMailProvider.Trim(),
             SupportLevel = model.SupportLevel.Trim(),
             WorkloadNotes = model.WorkloadNotes?.Trim(),

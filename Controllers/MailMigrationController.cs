@@ -84,7 +84,7 @@ public class MailMigrationController : Controller
     public async Task<IActionResult> Index(MailMigrationViewModel model, CancellationToken cancellationToken)
     {
         // Reject malformed or malicious input before anything is saved or emailed.
-        ModelState.CheckContact(model.FullName, model.BusinessEmail, model.ContactNumber);
+        ModelState.CheckContact(model.FullName, model.BusinessEmail, model.ContactNumber, model.CountryCode, model.PhoneNational);
         ModelState.CheckLine(nameof(model.CompanyName), model.CompanyName);
         ModelState.CheckLine(nameof(model.Country), model.Country);
         ModelState.CheckLine(nameof(model.MonthlyEmailVolume), model.MonthlyEmailVolume);
@@ -120,8 +120,8 @@ public class MailMigrationController : Controller
             FullName = model.FullName.Trim(),
             CompanyName = string.IsNullOrWhiteSpace(model.CompanyName) ? "Not Specified" : model.CompanyName.Trim(),
             BusinessEmail = model.BusinessEmail.Trim(),
-            ContactNumber = model.ContactNumber.Trim(),
-            Country = string.IsNullOrWhiteSpace(model.Country) ? "India" : model.Country.Trim(),
+            ContactNumber = InputValidator.FormatFullPhoneNumber(model.CountryCode, model.ContactNumber),
+            Country = string.IsNullOrWhiteSpace(model.Country) ? string.Empty : model.Country.Trim(),
             CurrentSmtpProvider = model.CurrentSmtpProvider.Trim(),
             DestinationMailService = model.DestinationMailService.Trim(),
             MonthlyEmailVolume = model.MonthlyEmailVolume.Trim(),

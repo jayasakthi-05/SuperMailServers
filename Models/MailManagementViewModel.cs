@@ -1,5 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using Microsoft.AspNetCore.Mvc.ModelBinding.Validation;
+using SuperMailServers.Validation;
 
 namespace SuperMailServers.Models;
 
@@ -19,8 +20,18 @@ public class MailManagementViewModel
     [Display(Name = "Email")]
     public string BusinessEmail { get; set; } = string.Empty;
 
+    [Required(ErrorMessage = "Please select a country code.")]
+    [StringLength(10)]
+    [Display(Name = "Country Code")]
+    public string CountryCode { get; set; } = "IN";
+
+    [StringLength(30)]
+    [Display(Name = "Phone Number")]
+    public string? PhoneNational { get; set; }
+
     [Required(ErrorMessage = "Please enter your phone number.")]
-    [RegularExpression(@"^[+\d\s\-()]{7,25}$", ErrorMessage = "Please enter a valid phone number.")]
+    [InternationalPhone(ErrorMessage = "Please enter a valid phone number for the selected country.")]
+    [StringLength(25, ErrorMessage = "Please enter a valid phone number for the selected country.")]
     [Display(Name = "Phone Number")]
     public string ContactNumber { get; set; } = string.Empty;
 

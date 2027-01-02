@@ -709,5 +709,403 @@
         }
       });
     });
+
+    // Searchable international phone input (libphonenumber-js + strict no-manual-prefix + E.164 output)
+    var MANUAL_PREFIX_MSG = 'Please select your country code from the dropdown and enter only your phone number.';
+    var phoneCountries = Array.isArray(window.SMS_PHONE_COUNTRIES) && window.SMS_PHONE_COUNTRIES.length > 0
+      ? window.SMS_PHONE_COUNTRIES
+      : [
+          { iso: 'IN', name: 'India', dial: '91', sample: '98765 43210' },
+          { iso: 'US', name: 'United States', dial: '1', sample: '(201) 555-0123' },
+          { iso: 'GB', name: 'United Kingdom', dial: '44', sample: '20 7946 0958' }
+        ];
+
+    function findCountryByIso(iso) {
+      var upper = (iso || 'IN').toUpperCase();
+      return phoneCountries.find(function (c) { return c.iso === upper; })
+        || phoneCountries.find(function (c) { return c.iso === 'IN'; })
+        || phoneCountries[0];
+    }
+
+    function evaluateNationalPhone(country, rawValue, isSubmit) {
+      var raw = (rawValue || '').trim();
+      if (!raw) {
+        return { valid: false, message: isSubmit ? 'Please enter your phone number.' : '', e164: '', hadManualPrefix: false };
+      }
+
+      if (raw.charAt(0) === '+') {
+        return { valid: false, message: MANUAL_PREFIX_MSG, e164: '', hadManualPrefix: true };
+      }
+
+      if (raw.indexOf('+') !== -1) {
+        return { valid: false, message: MANUAL_PREFIX_MSG, e164: '', hadManualPrefix: true };
+      }
+
+      if (!/^[\d \-()]+$/.test(raw)) {
+        return { valid: false, message: 'Please enter a valid phone number for ' + country.name + '.', e164: '', hadManualPrefix: false };
+      }
+
+      var digits = raw.replace(/\D/g, '');
+      if (raw.indexOf('00' + country.dial) === 0) {
+        return { valid: false, message: MANUAL_PREFIX_MSG, e164: '', hadManualPrefix: true };
+      }
+
+      if (window.libphonenumber && typeof window.libphonenumber.parsePhoneNumberFromString === 'function') {
+        var parsed = window.libphonenumber.parsePhoneNumberFromString(raw, { defaultCountry: country.iso, extract: false });
+        if (parsed && parsed.isValid()) {
+          if (parsed.country && parsed.country !== country.iso && parsed.countryCallingCode !== country.dial) {
+            return { valid: false, message: MANUAL_PREFIX_MSG, e164: '', hadManualPrefix: true };
+          }
+          if (digits === country.dial + parsed.nationalNumber) {
+            return { valid: false, message: MANUAL_PREFIX_MSG, e164: '', hadManualPrefix: true };
+          }
+          return { valid: true, message: '', e164: parsed.number, hadManualPrefix: false };
+        }
+        return {
+          valid: false,
+          message: isSubmit ? 'Please enter a valid phone number for ' + country.name + '.' : '',
+          e164: '',
+          hadManualPrefix: false
+        };
+      }
+
+      // Fallback only if libphonenumber-js script failed to load
+      if (digits.length >= 6 && digits.length <= 14) {
+        return { valid: true, message: '', e164: '+' + country.dial + digits, hadManualPrefix: false };
+      }
+      return { valid: false, message: isSubmit ? 'Please enter a valid phone number for ' + country.name + '.' : '', e164: '', hadManualPrefix: false };
+    }
+
+    var hasJqValidator = !!(window.jQuery && window.jQuery.validator);
+    if (hasJqValidator) {
+      window.jQuery.validator.addMethod('smsphone', function (value, element) {
+        var group = element.closest('[data-sms-phone-group]');
+        if (!group || typeof group._smsValidatePhone !== 'function') return true;
+        var res = group._smsValidatePhone(true);
+        if (!res.valid) {
+          this.settings.messages[element.name] = this.settings.messages[element.name] || {};
+          this.settings.messages[element.name].smsphone = res.message;
+          return false;
+        }
+        return true;
+      }, 'Please enter a valid phone number for the selected country.');
+    }
+
+    document.querySelectorAll('[data-sms-phone-group]').forEach(function (group) {
+      var isoInput = group.querySelector('.sms-phone-iso');
+      var e164Input = group.querySelector('.sms-phone-e164');
+      var picker = group.querySelector('[data-sms-country-picker]');
+      var toggleBtn = group.querySelector('.sms-country-toggle');
+      var toggleLabel = group.querySelector('.sms-country-toggle-label');
+      var menu = group.querySelector('.sms-country-menu');
+      var searchInput = group.querySelector('.sms-country-search');
+      var listEl = group.querySelector('.sms-country-list');
+      var phoneInput = group.querySelector('.sms-phone-input');
+      var errorEl = group.parentElement ? group.parentElement.querySelector('[data-sms-phone-error]') : null;
+      var form = group.closest('form');
+      if (!isoInput || !e164Input || !picker || !toggleBtn || !menu || !searchInput || !listEl || !phoneInput) return;
+
+      var selectedCountry = findCountryByIso(isoInput.value || 'IN');
+      var manualPrefixBlocked = false;
+      var activeIndex = -1;
+      var visibleCountries = [];
+
+      function setPhoneError(message) {
+        if (message) {
+          phoneInput.classList.add('is-invalid');
+          phoneInput.setAttribute('aria-invalid', 'true');
+          phoneInput.setCustomValidity(message);
+          if (errorEl) {
+            errorEl.textContent = message;
+            errorEl.classList.remove('field-validation-valid');
+            errorEl.classList.add('field-validation-error');
+          }
+        } else {
+          phoneInput.classList.remove('is-invalid');
+          phoneInput.setAttribute('aria-invalid', 'false');
+          phoneInput.setCustomValidity('');
+          if (errorEl) {
+            errorEl.textContent = '';
+            errorEl.classList.remove('field-validation-error');
+            errorEl.classList.add('field-validation-valid');
+          }
+        }
+      }
+
+      function stripLeadingPlusIfPresent() {
+        var val = phoneInput.value || '';
+        if (/^\s*\+/.test(val)) {
+          phoneInput.value = val.replace(/^\s*\++/, '');
+          return true;
+        }
+        return false;
+      }
+
+      function applyCountry(country, revalidate) {
+        selectedCountry = country;
+        isoInput.value = country.iso;
+        if (toggleLabel) {
+          toggleLabel.textContent = country.name + ' (+' + country.dial + ')';
+        }
+        phoneInput.setAttribute('placeholder', country.sample || 'Enter phone number');
+        if (revalidate && (phoneInput.value.trim() || manualPrefixBlocked)) {
+          validatePhone(true);
+        }
+      }
+
+      function renderCountryList(query) {
+        var q = (query || '').trim().toLowerCase();
+        var qDigits = q.replace(/^\+/, '');
+        visibleCountries = phoneCountries.filter(function (c) {
+          if (!q) return true;
+          return c.name.toLowerCase().indexOf(q) !== -1
+            || c.iso.toLowerCase().indexOf(q) !== -1
+            || c.dial.indexOf(qDigits) === 0
+            || ('+' + c.dial).indexOf(q) === 0;
+        });
+
+        listEl.innerHTML = '';
+        activeIndex = -1;
+
+        if (visibleCountries.length === 0) {
+          var empty = document.createElement('div');
+          empty.className = 'sms-country-empty';
+          empty.textContent = 'No matching country';
+          listEl.appendChild(empty);
+          return;
+        }
+
+        visibleCountries.forEach(function (country, idx) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'sms-country-option';
+          btn.setAttribute('role', 'option');
+          btn.setAttribute('data-iso', country.iso);
+          var isSel = country.iso === selectedCountry.iso;
+          btn.setAttribute('aria-selected', isSel ? 'true' : 'false');
+          if (isSel) {
+            btn.classList.add('is-selected');
+            activeIndex = idx;
+          }
+          btn.textContent = country.name + ' (+' + country.dial + ')';
+          btn.addEventListener('click', function () {
+            applyCountryChange(country);
+            closeMenu();
+            phoneInput.focus();
+          });
+          listEl.appendChild(btn);
+        });
+      }
+
+      function highlightOption(idx) {
+        var btns = listEl.querySelectorAll('.sms-country-option');
+        if (!btns.length) return;
+        activeIndex = (idx + btns.length) % btns.length;
+        btns.forEach(function (b, i) { b.classList.toggle('is-active', i === activeIndex); });
+        btns[activeIndex].scrollIntoView({ block: 'nearest' });
+      }
+
+      function openMenu() {
+        picker.classList.add('is-open');
+        menu.classList.remove('d-none');
+        toggleBtn.setAttribute('aria-expanded', 'true');
+        searchInput.value = '';
+        renderCountryList('');
+        setTimeout(function () {
+          searchInput.focus();
+          var selEl = listEl.querySelector('.sms-country-option.is-selected');
+          if (selEl) selEl.scrollIntoView({ block: 'nearest' });
+        }, 0);
+      }
+
+      function closeMenu() {
+        picker.classList.remove('is-open');
+        menu.classList.add('d-none');
+        toggleBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      function validatePhone(isSubmit) {
+        var strippedPlus = stripLeadingPlusIfPresent();
+        if (strippedPlus) {
+          manualPrefixBlocked = true;
+          e164Input.value = '';
+          setPhoneError(MANUAL_PREFIX_MSG);
+          return { valid: false, message: MANUAL_PREFIX_MSG, e164: '' };
+        }
+
+        var result = evaluateNationalPhone(selectedCountry, phoneInput.value, isSubmit);
+        if (result.hadManualPrefix) {
+          manualPrefixBlocked = true;
+          e164Input.value = '';
+          setPhoneError(MANUAL_PREFIX_MSG);
+          return { valid: false, message: MANUAL_PREFIX_MSG, e164: '' };
+        }
+
+        if (manualPrefixBlocked) {
+          if (!phoneInput.value.trim()) {
+            e164Input.value = '';
+            setPhoneError(isSubmit ? 'Please enter your phone number.' : MANUAL_PREFIX_MSG);
+            return { valid: false, message: isSubmit ? 'Please enter your phone number.' : MANUAL_PREFIX_MSG, e164: '' };
+          }
+          if (!isSubmit && result.valid) {
+            manualPrefixBlocked = false;
+          } else {
+            e164Input.value = '';
+            setPhoneError(MANUAL_PREFIX_MSG);
+            return { valid: false, message: MANUAL_PREFIX_MSG, e164: '' };
+          }
+        }
+
+        if (result.valid) {
+          e164Input.value = result.e164;
+          setPhoneError('');
+        } else {
+          e164Input.value = '';
+          setPhoneError(result.message);
+        }
+        return result;
+      }
+
+      group._smsValidatePhone = validatePhone;
+
+      applyCountry(selectedCountry, false);
+
+      // Re-display clean national number if server returned validation error on another field
+      if (!phoneInput.value.trim() && e164Input.value.trim() && window.libphonenumber && typeof window.libphonenumber.parsePhoneNumberFromString === 'function') {
+        var initialParsed = window.libphonenumber.parsePhoneNumberFromString(e164Input.value.trim());
+        if (initialParsed && initialParsed.isValid()) {
+          if (initialParsed.country) applyCountry(findCountryByIso(initialParsed.country), false);
+          phoneInput.value = initialParsed.nationalNumber;
+        }
+      }
+
+      if (hasJqValidator && form && window.jQuery(form).data('validator')) {
+        var jqValidator = window.jQuery(form).data('validator');
+        var origErrorPlacement = jqValidator.settings.errorPlacement;
+        jqValidator.settings.errorPlacement = function (err, el) {
+          if (el[0] === phoneInput && errorEl) {
+            errorEl.textContent = err.text();
+            errorEl.classList.remove('field-validation-valid');
+            errorEl.classList.add('field-validation-error');
+            return;
+          }
+          if (typeof origErrorPlacement === 'function') {
+            origErrorPlacement.call(this, err, el);
+          } else {
+            err.insertAfter(el);
+          }
+        };
+        var origSuccess = jqValidator.settings.success;
+        jqValidator.settings.success = function (label, el) {
+          if (el === phoneInput) {
+            return;
+          }
+          if (typeof origSuccess === 'function') {
+            origSuccess.call(this, label, el);
+          }
+        };
+        window.jQuery(phoneInput).rules('add', { smsphone: true });
+      }
+
+      toggleBtn.addEventListener('click', function () {
+        if (menu.classList.contains('d-none')) openMenu();
+        else closeMenu();
+      });
+
+      searchInput.addEventListener('input', function () {
+        renderCountryList(searchInput.value);
+      });
+
+      searchInput.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          highlightOption(activeIndex + 1);
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          highlightOption(activeIndex - 1);
+        } else if (e.key === 'Enter') {
+          e.preventDefault();
+          if (activeIndex >= 0 && visibleCountries[activeIndex]) {
+            applyCountryChange(visibleCountries[activeIndex]);
+            closeMenu();
+            phoneInput.focus();
+          } else if (visibleCountries.length === 1) {
+            applyCountryChange(visibleCountries[0]);
+            closeMenu();
+            phoneInput.focus();
+          }
+        } else if (e.key === 'Escape') {
+          e.preventDefault();
+          closeMenu();
+          toggleBtn.focus();
+        }
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!picker.contains(e.target)) closeMenu();
+      });
+
+      phoneInput.addEventListener('keydown', function (e) {
+        if (e.key === '+') {
+          e.preventDefault();
+          manualPrefixBlocked = true;
+          e164Input.value = '';
+          setPhoneError(MANUAL_PREFIX_MSG);
+        }
+      });
+
+      function applyCountryChange(country) {
+        manualPrefixBlocked = false;
+        applyCountry(country, true);
+      }
+
+      phoneInput.addEventListener('paste', function (e) {
+        var pasted = (e.clipboardData || window.clipboardData)?.getData('text') || '';
+        if (/^\s*\+/.test(pasted) || pasted.indexOf('+') !== -1) {
+          e.preventDefault();
+          phoneInput.value = pasted.replace(/^\s*\++/, '').replace(/\+/g, '');
+          manualPrefixBlocked = true;
+          e164Input.value = '';
+          setPhoneError(MANUAL_PREFIX_MSG);
+        }
+      });
+
+      phoneInput.addEventListener('input', function () {
+        if (stripLeadingPlusIfPresent()) {
+          manualPrefixBlocked = true;
+          e164Input.value = '';
+          setPhoneError(MANUAL_PREFIX_MSG);
+          return;
+        }
+        if (!phoneInput.value.trim()) {
+          manualPrefixBlocked = false;
+          e164Input.value = '';
+          setPhoneError('');
+          return;
+        }
+        validatePhone(false);
+      });
+
+      phoneInput.addEventListener('blur', function () {
+        if (phoneInput.value.trim() || manualPrefixBlocked) {
+          validatePhone(true);
+        }
+      });
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          var res = validatePhone(true);
+          if (!res.valid) {
+            if (!hasJqValidator) {
+              e.preventDefault();
+              e.stopPropagation();
+              phoneInput.focus();
+            } else {
+              phoneInput.classList.add('is-invalid');
+            }
+          }
+        });
+      }
+    });
   });
 })();

@@ -1,6 +1,8 @@
-﻿using System.Net.Mail;
+using System.Net.Mail;
 using System.Text.RegularExpressions;
 using Microsoft.AspNetCore.Mvc.ModelBinding;
+using PhoneNumbers;
+using SuperMailServers.Validation;
 
 namespace Celexsa.Utilities.Integrations
 {
@@ -12,7 +14,15 @@ namespace Celexsa.Utilities.Integrations
             @"<\s*/?\s*(script|iframe|object|embed|svg|style|link|meta|img|form)\b|javascript\s*:|vbscript\s*:|data\s*:\s*text/html|\bon(error|load|click|mouseover|focus|submit)\s*=",
             RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
-        public static void CheckContact(this ModelStateDictionary state, string? fullName, string? email, string? phone)
+        private const string ManualPrefixError = "Please select your country code from the dropdown and enter only your phone number.";
+
+        public static void CheckContact(
+            this ModelStateDictionary state,
+            string? fullName,
+            string? email,
+            string? phone,
+            string? countryIso = null,
+            string? phoneNational = null)
         {
             var name = fullName?.Trim() ?? string.Empty;
             if (name.Length > 0 && (name.Length < 2 || name.Length > 100 || !Regex.IsMatch(name, @"^[\p{L}\p{M} .,'’-]+$")))
@@ -25,10 +35,75 @@ namespace Celexsa.Utilities.Integrations
                     || !Regex.IsMatch(mail, @"^[^@\s]+@[^@\s]+\.[^@\s]{2,}$")))
                 Add(state, "BusinessEmail", "Please enter a valid email address.");
 
+            var national = phoneNational?.Trim() ?? string.Empty;
+            if (national.StartsWith('+'))
+            {
+                Add(state, "ContactNumber", ManualPrefixError);
+                return;
+            }
+
+            if (!string.IsNullOrWhiteSpace(countryIso))
+            {
+                var iso = countryIso.Trim().ToUpperInvariant();
+                if (!InternationalPhoneAttribute.IsSupportedRegion(iso))
+                {
+                    Add(state, "ContactNumber", "Please select a valid country code from the dropdown.");
+                    return;
+                }
+
+                if (national.Length > 0)
+                {
+                    var phoneUtil = PhoneNumberUtil.GetInstance();
+                    var dialCode = phoneUtil.GetCountryCodeForRegion(iso).ToString();
+                    var digits = new string(national.Where(char.IsDigit).ToArray());
+
+                    if (national.StartsWith("00" + dialCode, StringComparison.Ordinal))
+                    {
+                        Add(state, "ContactNumber", ManualPrefixError);
+                        return;
+                    }
+
+                    if (!InternationalPhoneAttribute.TryNormalizeToE164(national, iso, out _))
+                    {
+                        Add(state, "ContactNumber", "Please enter a valid phone number for the selected country.");
+                        return;
+                    }
+
+                    try
+                    {
+                        var parsedNat = phoneUtil.Parse(national, iso);
+                        if (digits == dialCode + parsedNat.NationalNumber.ToString())
+                        {
+                            Add(state, "ContactNumber", ManualPrefixError);
+                            return;
+                        }
+                    }
+                    catch (NumberParseException)
+                    {
+                        Add(state, "ContactNumber", "Please enter a valid phone number for the selected country.");
+                        return;
+                    }
+                }
+            }
+
             var number = phone?.Trim() ?? string.Empty;
-            var digits = number.Count(char.IsDigit);
-            if (number.Length > 0 && (number.Length > 25 || digits < 7 || digits > 15 || !Regex.IsMatch(number, @"^[+\d \-()]+$")))
-                Add(state, "ContactNumber", "Please enter a valid phone number (7 to 15 digits).");
+            if (number.Length == 0)
+                return;
+
+            var regionHint = !string.IsNullOrWhiteSpace(countryIso) && InternationalPhoneAttribute.IsSupportedRegion(countryIso)
+                ? countryIso.Trim().ToUpperInvariant()
+                : null;
+
+            if (!InternationalPhoneAttribute.TryNormalizeToE164(number, regionHint, out _))
+                Add(state, "ContactNumber", "Please enter a valid phone number for the selected country.");
+        }
+
+        public static string FormatFullPhoneNumber(string? countryIso, string? phone)
+        {
+            if (InternationalPhoneAttribute.TryNormalizeToE164(phone, countryIso, out var e164))
+                return e164;
+
+            return phone?.Trim() ?? string.Empty;
         }
 
         /// Single-line text: no control characters, no angle brackets, no script content.

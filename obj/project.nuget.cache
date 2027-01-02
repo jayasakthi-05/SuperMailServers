@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "ZghVx2LxIAg=",
+  "dgSpecHash": "+v8HHHC8fCQ=",
   "success": true,
   "projectFilePath": "C:\\Users\\SAKTHI\\.gemini\\antigravity\\scratch\\Antigravity IDE\\SuperMailServers\\SuperMailServers.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\SAKTHI\\.nuget\\packages\\bouncycastle.cryptography\\2.7.0\\bouncycastle.cryptography.2.7.0.nupkg.sha512",
+    "C:\\Users\\SAKTHI\\.nuget\\packages\\libphonenumber-csharp\\9.0.46\\libphonenumber-csharp.9.0.46.nupkg.sha512",
     "C:\\Users\\SAKTHI\\.nuget\\packages\\mailkit\\5.2.1\\mailkit.5.2.1.nupkg.sha512",
     "C:\\Users\\SAKTHI\\.nuget\\packages\\mimekit\\5.2.1\\mimekit.5.2.1.nupkg.sha512",
     "C:\\Users\\SAKTHI\\.nuget\\packages\\mimekit.core\\5.2.1\\mimekit.core.5.2.1.nupkg.sha512",

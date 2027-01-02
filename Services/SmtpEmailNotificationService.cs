@@ -54,7 +54,6 @@ public class SmtpEmailNotificationService : IMailNotificationService
             "Mail Server Enquiry", e.ReferenceCode, e.FullName, e.BusinessEmail, e.ContactNumber,
             e.CompanyName, e.AdditionalRequirements, e.ConsentAccepted ? "Yes" : "No",
             [
-                ("Country", e.Country),
                 ("Mail Solution", e.SelectedServiceName),
                 ("Pricing Package", e.SelectedPackageName),
                 ("Package Price", e.VerifiedPackagePrice),
@@ -77,7 +76,6 @@ public class SmtpEmailNotificationService : IMailNotificationService
             "Mail Migration Request", e.ReferenceCode, e.FullName, e.BusinessEmail, e.ContactNumber,
             e.CompanyName, e.AdditionalRequirements, e.ConsentAccepted ? "Yes" : "No",
             [
-                ("Country", e.Country),
                 ("Current ESP / SMTP Provider", e.CurrentSmtpProvider),
                 ("Destination Tier", e.DestinationMailService),
                 ("Monthly Email Volume", e.MonthlyEmailVolume),
